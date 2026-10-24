@@ -97,7 +97,7 @@ _3 verses containing HATCH_
 * `Mth 5:44` But I say to you, love your enemies, bless those who curse you, do good to those who *_hate_* you, and pray for those who despitefully use you and persecute you,
 * `Mth 6:24` "No man can serve two masters, for either he will *_hate_* one and love the other, or else he will hold to one and despise the other. You cannot serve God and mammon.
 * `Mth 24:10` And then many will be offended, will betray one another, and will *_hate_* one another.
-* `Luk 1:71` That we should be 'saved from our enemies, and from the hand of all who *_hate_* us,'
+* `Luk 1:71` That we should be 'saved from our enemies and from the hand of all who *_hate_* us,'
 * `Luk 6:22` Blessed are you when men *_hate_* you and when they separate you from their company, reproach you, and cast out your name as evil on account of the Son of man.
 * `Luk 6:27` "But I say to you who hear, love your enemies, do good to those who *_hate_* you,
 * `Luk 14:26` "If any man comes to me and does not *_hate_* his father, mother, wife, children, brothers, sisters, and even his own life also, he cannot be my disciple.
@@ -2542,7 +2542,7 @@ _523 verses containing HEAR_
 * `Mrk 15:35` And some of those who stood by, when they *_heard_* it, said, "Behold, he calls Elijah."
 * `Mrk 16:11` And they, when they had *_heard_* that he was alive and had been seen by her, did not believe.
 * `Luk 1:13` But the angel said to him, "Do not fear, Zechariah, for your prayer is *_heard_*. Your wife Elizabeth shall bear you a son, and you shall call his name John.
-* `Luk 1:41` And it came to pass, that when Elizabeth *_heard_* the salutation of Mary, the baby leaped in her womb, and Elizabeth was filled with the Holy Spirit.
+* `Luk 1:41` And it came to pass when Elizabeth *_heard_* the salutation of Mary, that the baby leaped in her womb, and Elizabeth was filled with the Holy Spirit.
 * `Luk 1:58` And her neighbors and her cousins *_heard_* that the Lord had shown great mercy upon her, and they rejoiced with her.
 * `Luk 1:66` And all those who had *_heard_* them laid them up in their hearts, saying, "What manner of child this will be!" And the hand of the Lord was with him.
 * `Luk 2:18` And all those who *_heard_* it wondered at those things which were told to them by the shepherds.
@@ -2766,7 +2766,7 @@ _4 verses containing HEARERS_
 * `Mth 13:14` And in them the prophecy of Isaiah is fulfilled, which says, 'By *_hearing_* you shall hear and shall not understand, and seeing you shall see and shall not perceive.
 * `Mth 13:15` For this people's heart has become callous, their ears are dull of *_hearing_*, and their eyes they have closed, or else perhaps they should see with their eyes, hear with their ears, and should understand with their heart and should be converted, and I should heal them.'
 * `Mrk 4:12` So that 'seeing they may see and not perceive, and *_hearing_* they may hear and not understand, lest at any time they should be converted and their sins should be forgiven.'"
-* `Luk 2:46` And it came to pass, that after three days they found him in the temple sitting in the midst of the teachers, both *_hearing_* them and asking them questions.
+* `Luk 2:46` And it came to pass after three days, that they found him in the temple sitting in the midst of the teachers, both *_hearing_* them and asking them questions.
 * `Luk 8:10` And he said, "To you it is given to know the mysteries of the kingdom of God, but to others in parables so that 'seeing they may not see, and *_hearing_* they may not understand.'
 * `Luk 18:36` And *_hearing_* the multitude passing by, he asked what it meant.
 * `Act 5:5` And Ananias, *_hearing_* these words, fell down and expired. And great fear came on all those who heard these things.
@@ -3550,7 +3550,7 @@ _56 verses containing HEARS_
 * `Mrk 12:33` And to love him with all the *_heart_*, with all the understanding, with all the soul, and with all the strength, and to love his neighbor as himself, is more than all whole burnt-offerings and sacrifices."
 * `Mrk 16:14` Afterward, he appeared to the eleven as they sat at the table and rebuked them for their unbelief and hardness of *_heart_* because they did not believe those who had seen him after he was risen.
 * `Luk 2:19` But Mary kept all these things and pondered them in her *_heart_*.
-* `Luk 2:51` And he went down with them and came to Nazareth, and was subject to them. But his mother kept all these sayings in her *_heart_*.
+* `Luk 2:51` And he went down with them and came to Nazareth and was subject to them. But his mother kept all these sayings in her *_heart_*.
 * `Luk 6:45` A good man out of the good treasure of his *_heart_* brings forth that which is good, and an evil man out of the evil treasure of his *_heart_* brings forth that which is evil. For from the abundance of the *_heart_* his mouth speaks.
 * `Luk 8:15` But those on the good ground are those, who, in an honest and good *_heart_*, having heard the word, keep it and bring forth fruit with patience.
 * `Luk 9:47` And Jesus perceiving the thought of their *_heart_*, took a child and set him by him,
@@ -4440,7 +4440,7 @@ _1 verse containing HEAVED_
 * `Mrk 13:32` But of that day and that hour no man knows, not even the angels which are in *_heaven_*, neither the Son, but the Father.
 * `Mrk 14:62` And Jesus said, "I am. And you shall see the Son of man sitting on the right hand of power and 'coming in the clouds of *_heaven_*.'"
 * `Mrk 16:19` So then after the Lord had spoken to them, he was received up into *_heaven_* and sat on the right hand of God.
-* `Luk 2:15` And it came to pass, when the angels had departed from them into *_heaven_*, the shepherds said to one another, "Let us now go even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
+* `Luk 2:15` And it came to pass when the angels had departed from them into *_heaven_*, that the shepherds said to one another, "Let us now go even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
 * `Luk 3:21` Now when all the people were baptized, it came to pass, as Jesus had also been baptized and was praying, that the *_heaven_* was opened,
 * `Luk 3:22` And the Holy Spirit descended in a bodily shape like a dove upon him, and a voice came from *_heaven_*, which said, "You are my beloved Son. In you I am well pleased."
 * `Luk 4:25` But I tell you in truth, many widows were in Israel in the days of Elijah when the *_heaven_* was shut three years and six months when great famine was throughout all the land.
@@ -4603,7 +4603,7 @@ _545 verses containing HEAVEN_
 * `Mth 6:32` For after all these things the Gentiles seek, and your *_heavenly_* Father knows that you have need of all these things.
 * `Mth 15:13` But he answered and said, "Every plant which my *_heavenly_* Father has not planted shall be uprooted.
 * `Mth 18:35` So my *_heavenly_* Father shall do likewise to you, if each of you from your hearts do not forgive his brother for his trespasses."
-* `Luk 2:13` And suddenly there was with the angel a multitude of the *_heavenly_* host praising God, and saying,
+* `Luk 2:13` And suddenly there was with the angel a multitude of the *_heavenly_* host praising God and saying,
 * `Luk 11:13` If you then, being evil, know how to give good gifts to your children, how much more will your *_heavenly_* Father give the Holy Spirit to those who ask him?"
 * `Jhn 3:12` If I have told you earthly things and you do not believe, how will you believe if I tell you *_heavenly_* things?
 * `Act 26:19` "Upon which, O king Agrippa, I was not disobedient to the *_heavenly_* vision,

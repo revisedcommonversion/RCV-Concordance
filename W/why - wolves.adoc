@@ -1332,7 +1332,7 @@ _1 verse containing WIDTH_
 * `Mrk 12:19` "Master, Moses wrote to us, 'If a man's brother dies and leaves his *_wife_* and leaves no children, his brother should take his *_wife_* and raise children for his brother.'
 * `Mrk 12:20` Now there were seven brothers: the first took a *_wife_*, and dying left no children;
 * `Mrk 12:23` In the resurrection therefore, when they rise, whose *_wife_* shall she be of them? For the seven had her for a *_wife_*."
-* `Luk 1:5` There was in the days of Herod the king of Judea, a certain priest named Zechariah, of the course of Abia. And his *_wife_* was of the daughters of Aaron, and her name was Elizabeth.
+* `Luk 1:5` There was in the days of Herod the king of Judea a certain priest named Zechariah, of the course of Abia. And his *_wife_* was of the daughters of Aaron, and her name was Elizabeth.
 * `Luk 1:13` But the angel said to him, "Do not fear, Zechariah, for your prayer is heard. Your *_wife_* Elizabeth shall bear you a son, and you shall call his name John.
 * `Luk 1:18` And Zechariah said to the angel, "By what shall I know this? For I am an old man and my *_wife_* is far advanced in years."
 * `Luk 1:24` And after those days his *_wife_* Elizabeth conceived and secluded herself five months, saying,
@@ -7204,7 +7204,7 @@ _161 verses containing WITHIN_
 * `Mrk 4:34` But *_without_* a parable he did not speak to them. And when they were alone, he expounded all things to his disciples.
 * `Mrk 6:4` But Jesus said to them, "A prophet is not *_without_* honor, except in his own country, among his own kindred, and in his own house."
 * `Mrk 14:58` "We heard him say, 'I will destroy this temple that is made with hands, and within three days I will build another made *_without_* hands.'"
-* `Luk 1:74` That he would grant to us, that we, being delivered out of the hand of our enemies, might serve him *_without_* fear,
+* `Luk 1:74` That he would grant to us, that we, being delivered out of the hand of our enemies, might serve him *_without_* fear
 * `Luk 6:49` But he who hears and does not do, is like a man who built a house on the earth *_without_* a foundation, against which the stream beat vehemently and immediately it fell, and the ruin of that house was great."
 * `Luk 20:28` Saying, "Master, Moses wrote to us that 'if any man's brother should die, having a wife, and he should die *_without_* children, that his brother should take his wife, and raise up children for his brother.'
 * `Luk 20:29` There were therefore seven brothers: the first took a wife and died *_without_* children,

@@ -948,7 +948,7 @@ _172 verses containing SAVE_
 * `Mrk 13:20` And unless the Lord had shortened those days, no flesh would be *_saved_*. But for the elect's sake, whom he has chosen, he has shortened the days.
 * `Mrk 15:31` Likewise, the chief priests, also mocking, said among themselves with the scribes, "He *_saved_* others, but he cannot save himself.
 * `Mrk 16:16` He who believes and is baptized shall be *_saved_*, but he who does not believe shall be condemned.
-* `Luk 1:71` That we should be '*_saved_* from our enemies, and from the hand of all who hate us,'
+* `Luk 1:71` That we should be '*_saved_* from our enemies and from the hand of all who hate us,'
 * `Luk 7:50` And he said to the woman, "Your faith has *_saved_* you. Go in peace."
 * `Luk 8:12` Those by the wayside are those who hear, and then the devil comes and takes away the word out of their hearts, lest they should believe and be *_saved_*.
 * `Luk 13:23` Then someone said to him, "Lord, are there few who are *_saved_*?" And he said to them,
@@ -3872,10 +3872,10 @@ _1010 verses containing SAY_
 * `Mrk 15:36` And someone ran and filled a sponge full of vinegar, put it on a reed, and gave it to him to drink, *_saying_*, "Wait. Let us see whether Elijah will come to take him down."
 * `Luk 1:24` And after those days his wife Elizabeth conceived and secluded herself five months, *_saying_*,
 * `Luk 1:29` And when she saw him, she was troubled at his *_saying_* and considered what kind of salutation this might be.
-* `Luk 1:63` And he asked for a writing-tablet, and wrote, *_saying_*, "His name is John." And they all wondered.
+* `Luk 1:63` And he asked for a writing-tablet and wrote, *_saying_*, "His name is John." And they all wondered.
 * `Luk 1:66` And all those who had heard them laid them up in their hearts, *_saying_*, "What manner of child this will be!" And the hand of the Lord was with him.
 * `Luk 1:67` And his father Zechariah was filled with the Holy Spirit and prophesied, *_saying_*,
-* `Luk 2:13` And suddenly there was with the angel a multitude of the heavenly host praising God, and *_saying_*,
+* `Luk 2:13` And suddenly there was with the angel a multitude of the heavenly host praising God and *_saying_*,
 * `Luk 2:17` And when they had seen it, they made known abroad the *_saying_* which was told to them concerning this child.
 * `Luk 2:50` And they did not understand the *_saying_* which he spoke to them.
 * `Luk 3:4` As it is written in the book of the words of Isaiah the prophet, *_saying_*, "The voice of one crying in the wilderness, 'Prepare the way of the Lord. Make his paths straight.
@@ -4173,7 +4173,7 @@ _1415 verses containing SAYING_
 * `Mth 19:1` And it came to pass when Jesus had finished these *_sayings_*, that he departed from Galilee and came into the borders of Judea, beyond the Jordan.
 * `Mth 26:1` And it came to pass when Jesus had finished all these *_sayings_*, that he said to his disciples,
 * `Luk 1:65` And fear came on all who dwelt around them, and all these *_sayings_* were noised abroad throughout all the hill-country of Judea.
-* `Luk 2:51` And he went down with them and came to Nazareth, and was subject to them. But his mother kept all these *_sayings_* in her heart.
+* `Luk 2:51` And he went down with them and came to Nazareth and was subject to them. But his mother kept all these *_sayings_* in her heart.
 * `Luk 6:47` Whoever comes to me, hears my *_sayings_*, and does them, I will show you to whom he is like.
 * `Luk 7:1` Now when he had ended all his *_sayings_* in the audience of the people, he entered into Capernaum.
 * `Luk 9:28` And it came to pass, about eight days after these *_sayings_*, he took Peter, John, and James and went up upon a mountain to pray.

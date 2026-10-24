@@ -463,10 +463,10 @@ _1 verse containing JESURUN_
 * `Mrk 15:43` Joseph of Arimathea, an honorable counselor, who also waited for the kingdom of God, came and went in boldly to Pilate and petitioned for the body of *_Jesus_*.
 * `Mrk 16:6` And he says to them, "Do not be frightened. You seek *_Jesus_* of Nazareth, who was crucified. He has risen. He is not here. Behold the place where they laid him.
 * `Mrk 16:9` Now when *_Jesus_* had risen early on the first day of the week, he appeared first to Mary Magdalene, out of whom he had cast seven demons.
-* `Luk 1:31` And behold, you shall conceive in your womb and bring forth a son, and shall call his name *_JESUS_*.
+* `Luk 1:31` And behold, you shall conceive in your womb and bring forth a son, and you shall call his name *_JESUS_*.
 * `Luk 2:21` And when eight days were accomplished for the circumcising of the child, his name was called *_JESUS_*, who was thus named by the angel before he was conceived in the womb.
 * `Luk 2:27` And he came by the Spirit into the temple. And when the parents brought in the child *_Jesus_*, to do for him after the custom of the law,
-* `Luk 2:43` And when they had fulfilled the days, as they returned, the child *_Jesus_* stayed behind in Jerusalem, and Joseph and his mother did not know of it.
+* `Luk 2:43` And when they had fulfilled the days, as they returned, the child *_Jesus_* stayed behind in Jerusalem, and Joseph and his mother did not know about it.
 * `Luk 2:52` And *_Jesus_* increased in wisdom and stature and in favor with God and man.
 * `Luk 3:21` Now when all the people were baptized, it came to pass, as *_Jesus_* had also been baptized and was praying, that the heaven was opened,
 * `Luk 3:23` And *_Jesus_* himself began to be about thirty years of age, being (as was supposed) the son of Joseph, who was the son of Heli,
@@ -3194,7 +3194,7 @@ _27 verses containing JOHANAN_
 * `Mrk 14:33` And he takes with him Peter, James, and *_John_* and began to be greatly amazed and to be very heavy,
 * `Luk 1:13` But the angel said to him, "Do not fear, Zechariah, for your prayer is heard. Your wife Elizabeth shall bear you a son, and you shall call his name *_John_*.
 * `Luk 1:60` And his mother answered and said, "Not so, but he shall be called *_John_*."
-* `Luk 1:63` And he asked for a writing-tablet, and wrote, saying, "His name is *_John_*." And they all wondered.
+* `Luk 1:63` And he asked for a writing-tablet and wrote, saying, "His name is *_John_*." And they all wondered.
 * `Luk 3:2` Annas and Caiaphas being the high priests, the word of God came to *_John_* the son of Zechariah in the wilderness.
 * `Luk 3:15` And as the people were in expectation and all men mused in their hearts concerning *_John_*, whether he was the Christ or not,
 * `Luk 3:16` *_John_* answered, saying to them all, "I indeed baptize you with water, but one mightier than I comes, the latchet of whose shoes I am not worthy to unloose. He will baptize you with the Holy Spirit and with fire,

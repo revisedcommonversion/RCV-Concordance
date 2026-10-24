@@ -457,7 +457,7 @@ _30 verses containing CALF_
 * `Mrk 10:18` And Jesus said to him, "Why do you *_call_* me good? No one is good, but one: God.
 * `Mrk 15:12` And Pilate answered and said again to them, "What do you wish then that I do to him whom you *_call_* the King of the Jews?"
 * `Luk 1:13` But the angel said to him, "Do not fear, Zechariah, for your prayer is heard. Your wife Elizabeth shall bear you a son, and you shall *_call_* his name John.
-* `Luk 1:31` And behold, you shall conceive in your womb and bring forth a son, and shall *_call_* his name JESUS.
+* `Luk 1:31` And behold, you shall conceive in your womb and bring forth a son, and you shall *_call_* his name JESUS.
 * `Luk 1:48` For he has regarded the low estate of his servant. For behold, from now on all generations will *_call_* me blessed.
 * `Luk 5:32` I did not come to *_call_* the righteous, but sinners to repentance."
 * `Luk 6:46` "And why do you *_call_* me 'Lord, Lord,' and do not do the things which I say?
@@ -925,14 +925,14 @@ _183 verses containing CALL_
 * `Luk 1:32` He will be great and will be *_called_* the Son of the Highest, and the Lord God will give to him the throne of his father David.
 * `Luk 1:35` And the angel answered and said to her, "The Holy Spirit will come upon you, and the power of the Highest will overshadow you; therefore also, the holy one being born shall be *_called_* the Son of God.
 * `Luk 1:36` And behold, your cousin Elizabeth, she has also conceived a son in her old age, and this is the sixth month with her who was *_called_* barren.
-* `Luk 1:59` And it came to pass, that on the eighth day they came to circumcise the child, and they *_called_* him Zechariah, after the name of his father.
+* `Luk 1:59` And it came to pass on the eighth day, that they came to circumcise the child, and they *_called_* him Zechariah, after the name of his father.
 * `Luk 1:60` And his mother answered and said, "Not so, but he shall be *_called_* John."
 * `Luk 1:61` And they said to her, "There is no one of your kindred who is *_called_* by this name."
 * `Luk 1:62` And they made signs to his father, how he would have him *_called_*.
 * `Luk 1:76` And you, child, shall be *_called_* the prophet of the Highest, for you shall 'go before the face of the Lord to prepare his ways,'
 * `Luk 2:4` And Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to the city of David, which is *_called_* Bethlehem (because he was of the house and lineage of David),
 * `Luk 2:21` And when eight days were accomplished for the circumcising of the child, his name was *_called_* JESUS, who was thus named by the angel before he was conceived in the womb.
-* `Luk 2:23` (As it is written in the law of the Lord, "Every male who is the first-born of his mother shall be *_called_* holy to the Lord"),
+* `Luk 2:23` (As it is written in the law of the Lord, "Every male who is the first-born of his mother shall be *_called_* holy to the Lord")
 * `Luk 6:13` And when it was day, he *_called_* his disciples to him, and from them he chose twelve, whom he also named Apostles:
 * `Luk 6:15` Matthew and Thomas, James the son of Alpheus, Simon *_called_* Zelotes,
 * `Luk 7:11` And it came to pass the day after, that he went into a city *_called_* Nain, and many of his disciples went with him, along with many people.
@@ -2830,19 +2830,20 @@ _25 verses containing CALVES_
 * `Mrk 16:2` And very early in the morning, the first day of the week, they *_came_* to the sepulcher at the rising of the sun.
 * `Luk 1:8` And it *_came_* to pass, that, while he executed the priest's office before God in the order of his course,
 * `Luk 1:22` And when he *_came_* out, he could not speak to them. And they perceived that he had seen a vision in the temple, for he beckoned to them and remained speechless.
-* `Luk 1:23` And it *_came_* to pass, that as soon as the days of his ministration were accomplished, he departed to his own house.
-* `Luk 1:28` And the angel *_came_* to her, and said, "Hail, you who are highly favored. The Lord is with you. Blessed are you among women."
-* `Luk 1:41` And it *_came_* to pass, that when Elizabeth heard the salutation of Mary, the baby leaped in her womb, and Elizabeth was filled with the Holy Spirit.
+* `Luk 1:23` And it *_came_* to pass as soon as the days of his ministration were accomplished, that he departed to his own house.
+* `Luk 1:28` And the angel *_came_* to her and said, "Hail, you who are highly favored. The Lord is with you. Blessed are you among women."
+* `Luk 1:41` And it *_came_* to pass when Elizabeth heard the salutation of Mary, that the baby leaped in her womb, and Elizabeth was filled with the Holy Spirit.
 * `Luk 1:57` Now Elizabeth's full time *_came_* that she should deliver, and she brought forth a son.
-* `Luk 1:59` And it *_came_* to pass, that on the eighth day they *_came_* to circumcise the child, and they called him Zechariah, after the name of his father.
+* `Luk 1:59` And it *_came_* to pass on the eighth day, that they *_came_* to circumcise the child, and they called him Zechariah, after the name of his father.
 * `Luk 1:65` And fear *_came_* on all who dwelt around them, and all these sayings were noised abroad throughout all the hill-country of Judea.
 * `Luk 2:1` And it *_came_* to pass in those days, that there went out a decree from Caesar Augustus that all the world should be taxed.
+* `Luk 2:6` And it *_came_* to pass while they were there, that the days were accomplished that she should deliver.
 * `Luk 2:9` And behold, the angel of the Lord *_came_* upon them and the glory of the Lord shone around them, and they were in great fear.
-* `Luk 2:15` And it *_came_* to pass, when the angels had departed from them into heaven, the shepherds said to one another, "Let us now go even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
+* `Luk 2:15` And it *_came_* to pass when the angels had departed from them into heaven, that the shepherds said to one another, "Let us now go even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
 * `Luk 2:16` And they *_came_* with haste and found Mary and Joseph, and the baby lying in a manger.
 * `Luk 2:27` And he *_came_* by the Spirit into the temple. And when the parents brought in the child Jesus, to do for him after the custom of the law,
-* `Luk 2:46` And it *_came_* to pass, that after three days they found him in the temple sitting in the midst of the teachers, both hearing them and asking them questions.
-* `Luk 2:51` And he went down with them and *_came_* to Nazareth, and was subject to them. But his mother kept all these sayings in her heart.
+* `Luk 2:46` And it *_came_* to pass after three days, that they found him in the temple sitting in the midst of the teachers, both hearing them and asking them questions.
+* `Luk 2:51` And he went down with them and *_came_* to Nazareth and was subject to them. But his mother kept all these sayings in her heart.
 * `Luk 3:2` Annas and Caiaphas being the high priests, the word of God *_came_* to John the son of Zechariah in the wilderness.
 * `Luk 3:3` And he *_came_* into all the country around the Jordan preaching the baptism of repentance for the remission of sins,
 * `Luk 3:7` Then he said to the multitude who *_came_* forth to be baptized by him, "O generation of vipers, who has warned you to flee from the wrath to come?
@@ -3148,7 +3149,7 @@ _25 verses containing CALVES_
 * `Rev 20:9` And they went up on the breadth of the earth and encompassed the camp of the saints and the beloved city. And fire *_came_* down from God out of heaven and devoured them.
 * `Rev 21:9` And there *_came_* to me one of the seven angels who had the seven vials full of the seven last plagues and talked with me, saying, "Come here. I will show you the bride, the Lamb's wife."
 
-_1908 verses containing CAME_
+_1909 verses containing CAME_
 
 == CAMEL
 

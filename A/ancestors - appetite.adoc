@@ -223,16 +223,16 @@ _1 verse containing ANETOTHITE_
 * `Luk 1:11` And there appeared to him an *_angel_* of the Lord standing on the right side of the altar of incense.
 * `Luk 1:13` But the *_angel_* said to him, "Do not fear, Zechariah, for your prayer is heard. Your wife Elizabeth shall bear you a son, and you shall call his name John.
 * `Luk 1:18` And Zechariah said to the *_angel_*, "By what shall I know this? For I am an old man and my wife is far advanced in years."
-* `Luk 1:19` And the *_angel_*, answering, said to him, "I am Gabriel, who stands in the presence of God, and am sent to speak to you and to show you these glad tidings.
+* `Luk 1:19` And the *_angel_*, answering, said to him, "I am Gabriel, who stands in the presence of God, and I have been sent to speak to you and to show you these glad tidings.
 * `Luk 1:26` And in the sixth month, the *_angel_* Gabriel was sent from God to a city of Galilee, named Nazareth,
-* `Luk 1:28` And the *_angel_* came to her, and said, "Hail, you who are highly favored. The Lord is with you. Blessed are you among women."
+* `Luk 1:28` And the *_angel_* came to her and said, "Hail, you who are highly favored. The Lord is with you. Blessed are you among women."
 * `Luk 1:30` And the *_angel_* said to her, "Do not fear, Mary, for you have found favor with God.
 * `Luk 1:34` Then Mary said to the *_angel_*, "How shall this be, seeing I do not know a man?"
 * `Luk 1:35` And the *_angel_* answered and said to her, "The Holy Spirit will come upon you, and the power of the Highest will overshadow you; therefore also, the holy one being born shall be called the Son of God.
 * `Luk 1:38` And Mary said, "Behold the servant of the Lord, may it be done to me according to your word." And the *_angel_* departed from her.
 * `Luk 2:9` And behold, the *_angel_* of the Lord came upon them and the glory of the Lord shone around them, and they were in great fear.
 * `Luk 2:10` And the *_angel_* said to them, "Do not fear, for behold, I bring you good tidings of great joy which shall be for all people.
-* `Luk 2:13` And suddenly there was with the *_angel_* a multitude of the heavenly host praising God, and saying,
+* `Luk 2:13` And suddenly there was with the *_angel_* a multitude of the heavenly host praising God and saying,
 * `Luk 2:21` And when eight days were accomplished for the circumcising of the child, his name was called JESUS, who was thus named by the *_angel_* before he was conceived in the womb.
 * `Luk 22:43` And there appeared to him an *_angel_* from heaven, strengthening him.
 * `Jhn 5:4` For an *_angel_* went down at a certain season into the pool and agitated the water. Then whoever stepped in first after the stirring of the water was cured of whatever disease he had.
@@ -349,7 +349,7 @@ _194 verses containing ANGEL_
 * `Mrk 12:25` For when they rise from the dead, they neither marry nor are given in marriage, but are as the *_angels_* who are in heaven.
 * `Mrk 13:27` And then he will send his *_angels_* and will assemble his elect from the four winds, 'from the uttermost part of the earth to the uttermost part of heaven.'
 * `Mrk 13:32` But of that day and that hour no man knows, not even the *_angels_* which are in heaven, neither the Son, but the Father.
-* `Luk 2:15` And it came to pass, when the *_angels_* had departed from them into heaven, the shepherds said to one another, "Let us now go even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
+* `Luk 2:15` And it came to pass when the *_angels_* had departed from them into heaven, that the shepherds said to one another, "Let us now go even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
 * `Luk 4:10` For it is written, '"He will give his *_angels_* charge over you, to keep you."
 * `Luk 9:26` For whoever is ashamed of me and of my words, the Son of man will be ashamed of him when he comes in his own glory, and in that of his Father and of the holy *_angels_*.
 * `Luk 12:8` "Also I say to you, whoever confesses me before men, the Son of man will also confess him before the *_angels_* of God.
@@ -1322,7 +1322,7 @@ _1 verse containing ANOINTS_
 * `Mrk 14:19` And they began to be sorrowful and to say to him one by one, "Is it I?" And *_another_* said, "Is it I?"
 * `Mrk 14:58` "We heard him say, 'I will destroy this temple that is made with hands, and within three days I will build *_another_* made without hands.'"
 * `Mrk 16:12` After that, he appeared in *_another_* form to two of them as they were walking and going into the country.
-* `Luk 2:15` And it came to pass, when the angels had departed from them into heaven, the shepherds said to one *_another_*, "Let us now go even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
+* `Luk 2:15` And it came to pass when the angels had departed from them into heaven, that the shepherds said to one *_another_*, "Let us now go even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
 * `Luk 6:6` And it also came to pass on *_another_* sabbath, that he entered into the synagogue and taught. And there was a man whose right hand was withered.
 * `Luk 6:11` And they were filled with madness and discussed with one *_another_* what they might do to Jesus.
 * `Luk 7:8` For I also am a man set under authority and have under me soldiers. And I say to one, 'Go,' and he goes, and to *_another_*, 'Come,' and he comes, and to my servant, 'Do this,' and he does it."
@@ -2136,7 +2136,7 @@ _486 verses containing ANSWERED_
 * `Mrk 13:2` And Jesus *_answering_* said to him, "Do you see these great buildings? There shall not be left one stone upon another that shall not be thrown down."
 * `Mrk 13:5` And Jesus *_answering_* them, began to say, "Take heed lest any man deceive you.
 * `Mrk 15:2` And Pilate asked him, "Are you the King of the Jews?" And he, *_answering_*, said to him, "You say it."
-* `Luk 1:19` And the angel, *_answering_*, said to him, "I am Gabriel, who stands in the presence of God, and am sent to speak to you and to show you these glad tidings.
+* `Luk 1:19` And the angel, *_answering_*, said to him, "I am Gabriel, who stands in the presence of God, and I have been sent to speak to you and to show you these glad tidings.
 * `Luk 4:12` And Jesus, *_answering_*, said to him, "It is said, 'You shall not test the Lord your God.'"
 * `Luk 5:5` And Simon, *_answering_*, said to him, "Master, we have toiled all the night and have taken nothing. Nevertheless, at your word I will let down the net."
 * `Luk 5:22` But when Jesus perceived their thoughts, he, *_answering_*, said to them, "What do you reason in your hearts?

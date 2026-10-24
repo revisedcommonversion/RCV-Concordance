@@ -1860,7 +1860,7 @@ _1 verse containing GNAWED_
 * `Mrk 16:15` And he said to them, "*_Go_* into all the world and preach the gospel to every creature.
 * `Luk 1:17` And he shall *_go_* before him in the spirit and power of Elijah to 'turn the hearts of the fathers to the children' and the disobedient to the wisdom of the just, to make ready a people prepared for the Lord."
 * `Luk 1:76` And you, child, shall be called the prophet of the Highest, for you shall '*_go_* before the face of the Lord to prepare his ways,'
-* `Luk 2:15` And it came to pass, when the angels had departed from them into heaven, the shepherds said to one another, "Let us now *_go_* even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
+* `Luk 2:15` And it came to pass when the angels had departed from them into heaven, that the shepherds said to one another, "Let us now *_go_* even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
 * `Luk 5:14` And he charged him, "Tell no man. But *_go_*, show yourself to the priest, and offer for your cleansing according as Moses commanded for a testimony to them."
 * `Luk 5:24` But so that you may know that the Son of man has power upon earth to forgive sins"—he said to the paralytic—"I say to you, arise, take up your bed, and *_go_* into your house."
 * `Luk 7:8` For I also am a man set under authority and have under me soldiers. And I say to one, '*_Go_*,' and he goes, and to another, 'Come,' and he comes, and to my servant, 'Do this,' and he does it."
@@ -4987,7 +4987,7 @@ _1 verse containing GOBLET_
 * `Luk 1:6` And they were both righteous before *_God_*, walking blamelessly in all the commandments and ordinances of the Lord.
 * `Luk 1:8` And it came to pass, that, while he executed the priest's office before *_God_* in the order of his course,
 * `Luk 1:16` And many of the children of Israel he shall turn to the Lord their *_God_*.
-* `Luk 1:19` And the angel, answering, said to him, "I am Gabriel, who stands in the presence of *_God_*, and am sent to speak to you and to show you these glad tidings.
+* `Luk 1:19` And the angel, answering, said to him, "I am Gabriel, who stands in the presence of *_God_*, and I have been sent to speak to you and to show you these glad tidings.
 * `Luk 1:26` And in the sixth month, the angel Gabriel was sent from *_God_* to a city of Galilee, named Nazareth,
 * `Luk 1:30` And the angel said to her, "Do not fear, Mary, for you have found favor with *_God_*.
 * `Luk 1:32` He will be great and will be called the Son of the Highest, and the Lord *_God_* will give to him the throne of his father David.
@@ -4996,11 +4996,11 @@ _1 verse containing GOBLET_
 * `Luk 1:47` And my spirit has rejoiced in *_God_* my Savior,
 * `Luk 1:64` And his mouth was opened immediately and his tongue loosened, and he spoke and praised *_God_*.
 * `Luk 1:68` "Blessed be the Lord *_God_* of Israel, for he has visited and redeemed his people.
-* `Luk 1:78` Through the tender mercy of our *_God_*, by which the day-spring from on high has visited us,
-* `Luk 2:13` And suddenly there was with the angel a multitude of the heavenly host praising *_God_*, and saying,
+* `Luk 1:78` Through the tender mercy of our *_God_*, by which the day-spring from on high has visited us
+* `Luk 2:13` And suddenly there was with the angel a multitude of the heavenly host praising *_God_* and saying,
 * `Luk 2:14` "Glory to *_God_* in the highest, and on earth peace, good will toward men."
 * `Luk 2:20` And the shepherds returned, glorifying and praising *_God_* for all the things that they had heard and seen, as it was told to them.
-* `Luk 2:28` He took him up in his arms and blessed *_God_*, and said,
+* `Luk 2:28` He took him up in his arms and blessed *_God_* and said,
 * `Luk 2:37` And she was a widow of about eighty-four years. She did not depart from the temple, but served *_God_* with fastings and prayers night and day.
 * `Luk 2:40` And the child grew and became strong in spirit, filled with wisdom. And the grace of *_God_* was upon him.
 * `Luk 2:52` And Jesus increased in wisdom and stature and in favor with *_God_* and man.
@@ -8820,7 +8820,7 @@ _1 verse containing GRANDMOTHER_
 * `Psa 140:8` Do not *_grant_*, O LORD, the desires of the wicked. Do not further his wicked device, lest they exalt themselves. [Selah.]
 * `Mth 20:21` And he said to her, "What do you wish?" She says to him, "*_Grant_* that these two sons of mine may sit, one on your right hand and the other on your left, in your kingdom."
 * `Mrk 10:37` They said to him, "*_Grant_* to us that we may sit, one on your right hand and the other on your left hand in your glory."
-* `Luk 1:74` That he would *_grant_* to us, that we, being delivered out of the hand of our enemies, might serve him without fear,
+* `Luk 1:74` That he would *_grant_* to us, that we, being delivered out of the hand of our enemies, might serve him without fear
 * `Act 4:29` And now, Lord, behold their threatenings and *_grant_* to your servants that with all boldness they may speak your word,
 * `Rom 15:5` Now may the God of patience and consolation *_grant_* you to be like-minded toward one another according to Christ Jesus,
 * `Eph 3:16` That he would *_grant_* you according to the riches of his glory to be strengthened with might by his Spirit in the inner man,
