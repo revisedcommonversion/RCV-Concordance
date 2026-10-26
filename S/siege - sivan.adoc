@@ -1238,7 +1238,7 @@ _1 verse containing SIMILITUDES_
 * `Luk 6:15` Matthew and Thomas, James the son of Alpheus, *_Simon_* called Zelotes,
 * `Luk 7:40` And Jesus, answering, said to him, "*_Simon_*, I have something to say to you." And he says, "Master, speak."
 * `Luk 7:43` *_Simon_* answered and said, "I suppose the one whom he forgave most." And he said to him, "You have rightly judged."
-* `Luk 7:44` And he turned to the woman, and said to *_Simon_*, "Do you see this woman? I entered into your house and you gave me no water for my feet, but she has washed my feet with tears and wiped them with the hair of her head.
+* `Luk 7:44` And he turned to the woman and said to *_Simon_*, "Do you see this woman? I entered into your house, and you gave me no water for my feet, but she has washed my feet with tears and wiped them with the hair of her head.
 * `Luk 22:31` And the Lord said, "*_Simon_*, *_Simon_*, behold, Satan has desired to have you so that he may sift you as wheat.
 * `Luk 23:26` And as they led him away, they laid hold upon one, *_Simon_*, a Cyrenian, coming out of the country, and on him they laid the cross so that he might bear it after Jesus.
 * `Luk 24:34` Saying, "The Lord has risen indeed and has appeared to *_Simon_*."
@@ -2439,7 +2439,7 @@ _114 verses containing SINNED_
 * `Ecc 9:2` All things come alike to all. There is one event to the righteous, to the wicked, to the good, to the clean, to the unclean, to him who sacrifices, and to him who does not sacrifice. As is the good, so is the *_sinner_*. As is he who swears, so is he who fears an oath.
 * `Ecc 9:18` Wisdom is better than weapons of war, but one *_sinner_* destroys much good.
 * `Isa 65:20` No longer shall there be from there an infant of days nor an old man who has not filled his days. For the child shall die at a hundred years old, but the *_sinner_* being a hundred years old shall be accursed.
-* `Luk 7:37` And behold, a woman in the city who was a *_sinner_*, when she knew that Jesus sat at the table in the Pharisee's house, brought an alabaster vial of ointment,
+* `Luk 7:37` And behold, a woman in the city who was a *_sinner_*, when she knew that Jesus sat at the table in the Pharisee's house, she brought an alabaster vial of ointment.
 * `Luk 7:39` Now when the Pharisee who had invited him saw it, he spoke within himself, saying, "This man, if he were a prophet, would have known who and what manner of woman this is who touches him, for she is a *_sinner_*."
 * `Luk 15:7` I say to you, that likewise, joy shall be in heaven over one *_sinner_* who repents, more than over ninety-nine just persons who need no repentance.
 * `Luk 15:10` Likewise, I say to you, there is joy in the presence of the angels of God over one *_sinner_* who repents."
@@ -3155,10 +3155,10 @@ _43 verses containing SITS_
 * `Mrk 14:62` And Jesus said, "I am. And you shall see the Son of man *_sitting_* on the right hand of power and 'coming in the clouds of heaven.'"
 * `Mrk 16:5` And entering into the sepulcher, they saw a young man *_sitting_* on the right side, clothed in a long white garment, and they were frightened.
 * `Luk 2:46` And it came to pass after three days, that they found him in the temple *_sitting_* in the midst of the teachers, both hearing them and asking them questions.
-* `Luk 5:17` And it came to pass on a certain day, as he was teaching, that there were Pharisees and teachers of the law *_sitting_* by, who had come out of every town of Galilee, Judea, and Jerusalem. And the power of the Lord was present to heal [the sick].
+* `Luk 5:17` And it came to pass on a certain day as he was teaching, that there were Pharisees and teachers of the law *_sitting_* by who had come out of every town of Galilee, Judea, and Jerusalem. And the power of the Lord was present to heal [the sick].
 * `Luk 5:27` And after these things, he went forth and saw a tax collector named Levi *_sitting_* at the receipt of custom. And he said to him, "Follow me."
-* `Luk 7:32` They are like children *_sitting_* in the market-place and calling to one another, and saying, 'We have piped to you and you have not danced. We have mourned to you and you have not wept.'
-* `Luk 8:35` Then they went out to see what was done, and came to Jesus and found the man out of whom the demons had departed, *_sitting_* at the feet of Jesus, clothed and in his right mind, and they were afraid.
+* `Luk 7:32` They are like children *_sitting_* in the market-place and calling to one another, saying, 'We have piped to you and you have not danced. We have mourned to you and you have not wept.'
+* `Luk 8:35` Then they went out to see what was done. And they came to Jesus and found the man out of whom the demons had departed, *_sitting_* at the feet of Jesus, clothed and in his right mind, and they were afraid.
 * `Luk 10:13` "Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works had been done in Tyre and Sidon which have been done in you, they would have a great while ago repented, *_sitting_* in sackcloth and ashes.
 * `Jhn 2:14` And he found in the temple those who sold oxen, sheep, and doves, and the changers of money *_sitting_*.
 * `Jhn 6:11` And Jesus took the loaves, and when he had given thanks, he distributed to the disciples, and the disciples to those who were *_sitting_* down, and likewise with the fish, as much as they wished.

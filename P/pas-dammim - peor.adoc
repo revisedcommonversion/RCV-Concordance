@@ -779,17 +779,17 @@ _12 verses containing PASHUR_
 * `Luk 2:6` And it came to *_pass_* while they were there, that the days were accomplished that she should deliver.
 * `Luk 2:15` And it came to *_pass_* when the angels had departed from them into heaven, that the shepherds said to one another, "Let us now go even to Bethlehem and see this thing which has come to *_pass_*, which the Lord has made known to us."
 * `Luk 2:46` And it came to *_pass_* after three days, that they found him in the temple sitting in the midst of the teachers, both hearing them and asking them questions.
-* `Luk 3:21` Now when all the people were baptized, it came to *_pass_*, as Jesus had also been baptized and was praying, that the heaven was opened,
-* `Luk 5:1` And it came to *_pass_*, that as the people pressed upon him to hear the word of God, he stood by the lake of Gennesaret,
-* `Luk 5:12` And it came to *_pass_*, when he was in a certain city, behold, a man full of leprosy, who, seeing Jesus, fell on his face and implored him, saying, "Lord, if you are willing, you can make me clean."
-* `Luk 5:17` And it came to *_pass_* on a certain day, as he was teaching, that there were Pharisees and teachers of the law sitting by, who had come out of every town of Galilee, Judea, and Jerusalem. And the power of the Lord was present to heal [the sick].
+* `Luk 3:21` Now when all the people were baptized, it came to *_pass_* as Jesus had also been baptized and was praying, that the heaven was opened,
+* `Luk 5:1` And it came to *_pass_* as the people pressed upon him to hear the word of God, that he stood by the lake of Gennesaret
+* `Luk 5:12` And it came to *_pass_* when he was in a certain city, that behold, a man full of leprosy, who, seeing Jesus, fell on his face and implored him, saying, "Lord, if you are willing, you can make me clean."
+* `Luk 5:17` And it came to *_pass_* on a certain day as he was teaching, that there were Pharisees and teachers of the law sitting by who had come out of every town of Galilee, Judea, and Jerusalem. And the power of the Lord was present to heal [the sick].
 * `Luk 6:1` And it came to *_pass_* on the second sabbath after the first, that he went through grain-fields, and his disciples plucked the heads of grain and ate, rubbing them in their hands.
 * `Luk 6:6` And it also came to *_pass_* on another sabbath, that he entered into the synagogue and taught. And there was a man whose right hand was withered.
 * `Luk 6:12` And it came to *_pass_* in those days, that he went out to a mountain to pray and continued all night in prayer to God.
 * `Luk 7:11` And it came to *_pass_* the day after, that he went into a city called Nain, and many of his disciples went with him, along with many people.
 * `Luk 8:1` And it came to *_pass_* afterward, that he went throughout every city and village preaching and showing the glad tidings of the kingdom of God. And the twelve were with him,
 * `Luk 8:22` Now it came to *_pass_* on a certain day, that he went into a boat with his disciples, and he said to them, "Let us go over to the other side of the lake." And they launched forth.
-* `Luk 8:40` And it came to *_pass_*, that when Jesus had returned, the people gladly received him, for they were all waiting for him.
+* `Luk 8:40` And it came to *_pass_* when Jesus had returned, that the people gladly received him, for they were all waiting for him.
 * `Luk 9:18` And it came to *_pass_*, as he was alone praying, his disciples were with him, and he asked them, saying, "Who do the people say that I am?"
 * `Luk 9:28` And it came to *_pass_*, about eight days after these sayings, he took Peter, John, and James and went up upon a mountain to pray.
 * `Luk 9:33` And it came to *_pass_*, as they departed from him, Peter said to Jesus, "Master, it is good for us to be here. Let us make three tabernacles: one for you, one for Moses, and one for Elijah," not knowing what he said.
@@ -4445,9 +4445,9 @@ _2 verses containing PENURY_
 * `Luk 3:10` And the *_people_* asked him, saying, "What shall we do then?"
 * `Luk 3:15` And as the *_people_* were in expectation and all men mused in their hearts concerning John, whether he was the Christ or not,
 * `Luk 3:18` And many other things in his exhortation he preached to the *_people_*.
-* `Luk 3:21` Now when all the *_people_* were baptized, it came to pass, as Jesus had also been baptized and was praying, that the heaven was opened,
+* `Luk 3:21` Now when all the *_people_* were baptized, it came to pass as Jesus had also been baptized and was praying, that the heaven was opened,
 * `Luk 4:42` And when it was day, he departed and went into a desolate place. And the *_people_* sought him, came to him, and wanted to keep him so that he would not depart from them.
-* `Luk 5:1` And it came to pass, that as the *_people_* pressed upon him to hear the word of God, he stood by the lake of Gennesaret,
+* `Luk 5:1` And it came to pass as the *_people_* pressed upon him to hear the word of God, that he stood by the lake of Gennesaret
 * `Luk 5:3` And he entered into one of the boats, which was Simon's, and prayed him that he would thrust out a little from the land. And he sat down and taught the *_people_* out of the boat.
 * `Luk 6:17` And he came down with them and stood in the plain, with the company of his disciples and a great multitude of *_people_* out of all Judea, Jerusalem, and from the sea coast of Tyre and Sidon, who came to hear him and to be healed of their diseases,
 * `Luk 7:1` Now when he had ended all his sayings in the audience of the *_people_*, he entered into Capernaum.
@@ -4458,7 +4458,7 @@ _2 verses containing PENURY_
 * `Luk 7:24` And when the messengers of John had departed, he began to speak to the *_people_* concerning John, "What did you go out into the wilderness to see? A reed shaken with the wind?
 * `Luk 7:29` And all the *_people_* and the tax collectors who heard him justified God, being baptized with the baptism of John.
 * `Luk 8:4` And when many *_people_* were collected and had come to him out of every city, he spoke by a parable:
-* `Luk 8:40` And it came to pass, that when Jesus had returned, the *_people_* gladly received him, for they were all waiting for him.
+* `Luk 8:40` And it came to pass when Jesus had returned, that the *_people_* gladly received him, for they were all waiting for him.
 * `Luk 8:42` For he had only one daughter, about twelve years of age, and she lay dying. But as he was going, the *_people_* thronged him.
 * `Luk 8:47` And when the woman saw that she was not hid, she came trembling, and falling down before him, she declared to him before all the *_people_* for what cause she had touched him and how she was healed immediately.
 * `Luk 9:11` And the *_people_*, when they knew it, followed him. And he received them and spoke to them about the kingdom of God and healed those who had need of healing.

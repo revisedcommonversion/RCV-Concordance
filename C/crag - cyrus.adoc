@@ -453,7 +453,7 @@ _1 verse containing CRICKET_
 * `Mrk 15:39` And when the centurion who stood over against him saw that he thus *_cried_* out and expired, he said, "Truly this man was the Son of God."
 * `Luk 4:33` And in the synagogue there was a man who had a spirit of an unclean demon, and he *_cried_* out with a loud voice,
 * `Luk 8:8` And others fell on good ground, sprang up, and bore fruit one hundred-fold." And when he had said these things, he *_cried_*, "He who has ears to hear, let him hear."
-* `Luk 8:28` When he saw Jesus, he *_cried_* out and fell down before him, and with a loud voice said, "What have I to do with you, Jesus, Son of God most high? I implore you to not torment me."
+* `Luk 8:28` When he saw Jesus, he *_cried_* out, fell down before him, and with a loud voice said, "What have I to do with you, Jesus, Son of God most high? I implore you to not torment me."
 * `Luk 9:38` And behold, a man of the company *_cried_* out, saying, "Master, I implore you to look upon my son, for he is my only child.
 * `Luk 16:24` And he *_cried_*, and said, 'Father Abraham, have mercy on me, and send Lazarus so that he may dip the tip of his finger in water and cool my tongue, for I am tormented in this flame.'
 * `Luk 18:38` And he *_cried_*, saying, "Jesus, son of David, have mercy on me."
@@ -1143,7 +1143,7 @@ _173 verses containing CRY_
 * `Mrk 5:5` And always, night and day, he was on the mountains and in the tombs *_crying_* and cutting himself with stones.
 * `Mrk 15:8` And the multitude *_crying_* aloud, began to desire him to do as he had always done for them.
 * `Luk 3:4` As it is written in the book of the words of Isaiah the prophet, saying, "The voice of one *_crying_* in the wilderness, 'Prepare the way of the Lord. Make his paths straight.
-* `Luk 4:41` And demons also came out of many, *_crying_* out, and saying, "You are Christ the Son of God." And rebuking them, he did not allow them to speak, for they knew that he was Christ.
+* `Luk 4:41` And demons also came out of many, *_crying_* out and saying, "You are Christ the Son of God." And rebuking them, he did not allow them to speak, for they knew that he was Christ.
 * `Jhn 1:23` He said, "I am 'the voice of one *_crying_* in the wilderness, "Make straight the way of the Lord,"' as the prophet Isaiah said."
 * `Act 8:7` For unclean spirits, *_crying_* with loud voice, came out of many who were possessed, and many who were paralyzed and who were lame were healed.
 * `Act 14:14` But when the apostles Barnabas and Paul heard of it, they rent their clothes and ran in among the people, *_crying_* out,

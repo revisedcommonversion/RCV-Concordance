@@ -280,7 +280,7 @@ _41 verses containing WAITED_
 * `Num 8:25` And from the age of fifty years they shall cease *_waiting_* upon its service and shall serve no more,
 * `Pro 8:34` Blessed is the man who hears me, watching daily at my gates, *_waiting_* at the posts of my doors.
 * `Luk 2:25` And behold, there was a man in Jerusalem whose name was Simeon, and the same man was just and devout, *_waiting_* for the consolation of Israel. And the Holy Spirit was upon him.
-* `Luk 8:40` And it came to pass, that when Jesus had returned, the people gladly received him, for they were all *_waiting_* for him.
+* `Luk 8:40` And it came to pass when Jesus had returned, that the people gladly received him, for they were all *_waiting_* for him.
 * `Jhn 5:3` In these lay a great multitude of those who were sick, blind, lame, and withered, *_waiting_* for the moving of the water.
 * `Rom 8:23` And not only they, but ourselves also, who have the first-fruits of the Spirit, even we ourselves groan within ourselves *_waiting_* for the adoption, namely, the redemption of our body.
 * `1Co 1:7` So that you are not lacking in any gift, *_waiting_* for the coming of our Lord Jesus Christ,
@@ -1646,7 +1646,7 @@ _14 verses containing WARS_
 * `Mth 15:2` "Why do your disciples transgress the tradition of the elders? For they do not *_wash_* their hands when they eat bread."
 * `Mrk 7:3` For the Pharisees and all the Jews do not eat unless they *_wash_* their hands often, holding the tradition of the elders.
 * `Mrk 7:4` And when they come from the market, they do not eat unless they *_wash_*. And there are many other things which they have received to hold, as the washing of cups, pots, brazen vessels, and tables.
-* `Luk 7:38` And stood at his feet behind him weeping and began to *_wash_* his feet with tears, then wiped them with the hair of her head, kissed his feet, and anointed them with the ointment.
+* `Luk 7:38` And she stood at his feet behind him weeping, and began to *_wash_* his feet with tears. Then she wiped them with the hair of her head, kissed his feet, and anointed them with the ointment.
 * `Jhn 9:7` And said to him, "Go, *_wash_* in the pool of Siloam," (which is by interpretation, Sent). He went therefore and washed and came seeing.
 * `Jhn 9:11` He answered and said, "A man who is called Jesus made clay, anointed my eyes, and said to me, 'Go to the pool of Siloam and *_wash_*.' And I went and washed and I received sight."
 * `Jhn 13:5` After that, he poured water into a basin and began to *_wash_* the disciples' feet and to wipe them with the towel with which he was girded.
@@ -1696,7 +1696,7 @@ _2 verses containing WASH-POT_
 * `Ezk 23:40` "And furthermore, you have even sent for men to come from far, to whom a messenger was sent, and behold, they came. For them you *_washed_* yourself, painted your eyes, decked yourself with ornaments,
 * `Ezk 40:38` And the chambers and its entries were by the posts of the gates, where they *_washed_* the burnt-offering.
 * `Mth 27:24` When Pilate saw that he could not prevail at all, but that rather a tumult was made, he took water and *_washed_* his hands before the multitude, saying, "I am innocent of the blood of this just person. See to it yourselves."
-* `Luk 7:44` And he turned to the woman, and said to Simon, "Do you see this woman? I entered into your house and you gave me no water for my feet, but she has *_washed_* my feet with tears and wiped them with the hair of her head.
+* `Luk 7:44` And he turned to the woman and said to Simon, "Do you see this woman? I entered into your house, and you gave me no water for my feet, but she has *_washed_* my feet with tears and wiped them with the hair of her head.
 * `Luk 11:38` And when the Pharisee saw it, he marveled that he had not first *_washed_* before dinner.
 * `Jhn 9:7` And said to him, "Go, wash in the pool of Siloam," (which is by interpretation, Sent). He went therefore and *_washed_* and came seeing.
 * `Jhn 9:11` He answered and said, "A man who is called Jesus made clay, anointed my eyes, and said to me, 'Go to the pool of Siloam and wash.' And I went and *_washed_* and I received sight."
@@ -2390,8 +2390,8 @@ _12 verses containing WATCHMEN_
 * `Mrk 1:10` And immediately coming up out of the *_water_*, he saw the heavens opened and the Spirit like a dove descending upon him.
 * `Mrk 9:41` For whoever gives you a cup of *_water_* to drink in my name, because you belong to Christ, truly I say to you, he shall not lose his reward.
 * `Mrk 14:13` And he sends two of his disciples, and says to them, "Go into the city, and there a man shall meet you bearing a pitcher of *_water_*. Follow him.
-* `Luk 3:16` John answered, saying to them all, "I indeed baptize you with *_water_*, but one mightier than I comes, the latchet of whose shoes I am not worthy to unloose. He will baptize you with the Holy Spirit and with fire,
-* `Luk 7:44` And he turned to the woman, and said to Simon, "Do you see this woman? I entered into your house and you gave me no *_water_* for my feet, but she has washed my feet with tears and wiped them with the hair of her head.
+* `Luk 3:16` John answered, saying to them all, "I indeed baptize you with *_water_*, but one mightier than I comes, the latchet of whose shoes I am not worthy to unloose. He will baptize you with the Holy Spirit and with fire.
+* `Luk 7:44` And he turned to the woman and said to Simon, "Do you see this woman? I entered into your house, and you gave me no *_water_* for my feet, but she has washed my feet with tears and wiped them with the hair of her head.
 * `Luk 8:23` But as they sailed, he fell asleep. And there came down a storm of wind on the lake, and they were filled with *_water_* and were in jeopardy.
 * `Luk 8:24` And they came to him and awoke him, saying, "Master, master, we perish." Then he arose and rebuked the wind and the raging of the *_water_*. Then they ceased, and there was a calm.
 * `Luk 8:25` And he said to them, "Where is your faith?" And they, being afraid, wondered, saying to one another, "What manner of man is this? For he commands even the winds and *_water_*, and they obey him."

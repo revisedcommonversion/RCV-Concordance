@@ -278,8 +278,8 @@ _2 verses containing EXCELS_
 * `Mrk 6:8` And he commanded them that they should take nothing for their journey, *_except_* a staff only—no bag, no bread, no money in their purse—
 * `Mrk 9:8` And suddenly, when they had looked around, they saw no one with them anymore, *_except_* Jesus only.
 * `Mrk 9:29` And he said to them, "This kind can come forth by nothing, *_except_* by prayer and fasting."
-* `Luk 4:26` But Elijah was sent to none of them, *_except_* to Zarephath, a city of Sidon, to a woman who was a widow.
-* `Luk 4:27` And many lepers were in Israel in the time of Elisha the prophet, and not one of them was cleansed, *_except_* Naaman the Syrian."
+* `Luk 4:26` But Elijah was sent to none of them *_except_* to Zarephath, a city of Sidon, to a woman who was a widow.
+* `Luk 4:27` And many lepers were in Israel in the time of Elisha the prophet, and not one of them was cleansed *_except_* Naaman the Syrian."
 * `Luk 8:51` And when he came into the house, he allowed no man to go in *_except_* Peter, James, John, and the father and the mother of the girl.
 * `Luk 17:18` There was no one found returning to give glory to God, *_except_* this stranger."
 * `Luk 18:19` And Jesus said to him, "Why do you call me good? No one is good, *_except_* one: God.
@@ -1595,7 +1595,7 @@ _9 verses containing EYELIDS_
 * `Mrk 14:40` And when he returned, he found them asleep again (for their *_eyes_* were heavy), neither did they know what to answer him.
 * `Luk 2:30` For my *_eyes_* have seen your salvation,
 * `Luk 4:20` And he closed the book, gave it back to the minister, and sat down. And the *_eyes_* of all those who were in the synagogue were fastened on him.
-* `Luk 6:20` And he lifted up his *_eyes_* to his disciples, and said, "Blessed are you who are poor, for yours is the kingdom of God.
+* `Luk 6:20` And he lifted up his *_eyes_* to his disciples and said, "Blessed are you who are poor, for yours is the kingdom of God.
 * `Luk 10:23` And he turned himself to his disciples, and said privately, "Blessed are the *_eyes_* which see the things that you see.
 * `Luk 16:23` And in hell he lifted up his *_eyes_*, being in torments, and sees Abraham afar off with Lazarus in his bosom.
 * `Luk 18:13` And the tax collector, standing afar off, would not lift up so much as his *_eyes_* to heaven, but smote upon his chest, saying, 'God be merciful to me a sinner.'

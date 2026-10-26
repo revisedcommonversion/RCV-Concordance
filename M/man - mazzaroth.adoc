@@ -1739,13 +1739,13 @@
 * `Luk 4:4` And Jesus answered him, saying, "It is written, '*_Man_* shall not live by bread alone, but by every word of God.'"
 * `Luk 4:33` And in the synagogue there was a *_man_* who had a spirit of an unclean demon, and he cried out with a loud voice,
 * `Luk 5:8` When Simon Peter saw it, he fell down at Jesus' knees, saying, "Depart from me, for I am a sinful *_man_*, O Lord."
-* `Luk 5:12` And it came to pass, when he was in a certain city, behold, a *_man_* full of leprosy, who, seeing Jesus, fell on his face and implored him, saying, "Lord, if you are willing, you can make me clean."
+* `Luk 5:12` And it came to pass when he was in a certain city, that behold, a *_man_* full of leprosy, who, seeing Jesus, fell on his face and implored him, saying, "Lord, if you are willing, you can make me clean."
 * `Luk 5:14` And he charged him, "Tell no *_man_*. But go, show yourself to the priest, and offer for your cleansing according as Moses commanded for a testimony to them."
 * `Luk 5:18` And behold, men brought on a bed a *_man_* who was paralyzed. And they sought means to bring him in and to lay him before him.
 * `Luk 5:20` And when he saw their faith, he said to him, "*_Man_*, your sins are forgiven."
 * `Luk 5:24` But so that you may know that the Son of *_man_* has power upon earth to forgive sins"—he said to the paralytic—"I say to you, arise, take up your bed, and go into your house."
 * `Luk 5:36` And he also spoke a parable to them: "No *_man_* puts a patch of a new garment upon an old, or else the new makes a rent and the piece that was taken out of the new does not agree with the old.
-* `Luk 5:37` And no *_man_* puts new wine into old bottles, or else the new wine will burst the bottles and be spilled and the bottles will perish.
+* `Luk 5:37` And no *_man_* puts new wine into old bottles, or else the new wine will burst the bottles and be spilled, and the bottles will perish.
 * `Luk 5:39` No *_man_* also having drank old wine immediately desires new, because he says, 'The old is better.'"
 * `Luk 6:5` And he said to them, "The Son of *_man_* is Lord also of the sabbath."
 * `Luk 6:6` And it also came to pass on another sabbath, that he entered into the synagogue and taught. And there was a *_man_* whose right hand was withered.
@@ -1767,7 +1767,7 @@
 * `Luk 8:27` And when he went forth to land, there met him out of the city a certain *_man_* who had demons for a long time and wore no clothes, neither stayed in any house, but in the tombs.
 * `Luk 8:29` (For he had commanded the unclean spirit to come out of the *_man_*. For often it had caught him, and he was kept bound with chains and in fetters, and he broke the bonds and was driven by the demon into the wilderness.)
 * `Luk 8:33` Then the demons went out of the *_man_* and entered into the swine. And the herd ran violently down a steep place into the lake and were choked.
-* `Luk 8:35` Then they went out to see what was done, and came to Jesus and found the *_man_* out of whom the demons had departed, sitting at the feet of Jesus, clothed and in his right mind, and they were afraid.
+* `Luk 8:35` Then they went out to see what was done. And they came to Jesus and found the *_man_* out of whom the demons had departed, sitting at the feet of Jesus, clothed and in his right mind, and they were afraid.
 * `Luk 8:38` Now the *_man_* out of whom the demons had departed implored him that he might be with him. But Jesus sent him away, saying,
 * `Luk 8:41` And behold, there came a *_man_* named Jairus, and he was a ruler of the synagogue. He fell down at the feet of Jesus and implored him that he would come into his house.
 * `Luk 8:51` And when he came into the house, he allowed no *_man_* to go in except Peter, James, John, and the father and the mother of the girl.
@@ -3329,8 +3329,8 @@ _1 verse containing MANTLES_
 * `Luk 2:35` (And a sword shall pierce through your own soul also), so that the thoughts of *_many_* hearts may be revealed."
 * `Luk 3:18` And *_many_* other things in his exhortation he preached to the people.
 * `Luk 4:25` But I tell you in truth, *_many_* widows were in Israel in the days of Elijah when the heaven was shut three years and six months when great famine was throughout all the land.
-* `Luk 4:27` And *_many_* lepers were in Israel in the time of Elisha the prophet, and not one of them was cleansed, except Naaman the Syrian."
-* `Luk 4:41` And demons also came out of *_many_*, crying out, and saying, "You are Christ the Son of God." And rebuking them, he did not allow them to speak, for they knew that he was Christ.
+* `Luk 4:27` And *_many_* lepers were in Israel in the time of Elisha the prophet, and not one of them was cleansed except Naaman the Syrian."
+* `Luk 4:41` And demons also came out of *_many_*, crying out and saying, "You are Christ the Son of God." And rebuking them, he did not allow them to speak, for they knew that he was Christ.
 * `Luk 7:11` And it came to pass the day after, that he went into a city called Nain, and *_many_* of his disciples went with him, along with *_many_* people.
 * `Luk 7:12` Now when he came near to the gate of the city, behold, there was a dead man carried out, the only son of his mother, and she was a widow, and *_many_* people of the city were with her.
 * `Luk 7:21` And in that same hour he cured *_many_* of infirmities, diseases, and evil spirits, and to *_many_* who were blind he gave sight.
@@ -3715,7 +3715,7 @@ _5 verses containing MARKED_
 * `Mth 20:3` And he went out about the third hour and saw others standing idle in the *_market_*-place
 * `Mrk 7:4` And when they come from the *_market_*, they do not eat unless they wash. And there are many other things which they have received to hold, as the washing of cups, pots, brazen vessels, and tables.
 * `Mrk 12:38` And he said to them in his doctrine, "Beware of the scribes who love to go in long clothing, love salutations in the *_market_*-places,
-* `Luk 7:32` They are like children sitting in the *_market_*-place and calling to one another, and saying, 'We have piped to you and you have not danced. We have mourned to you and you have not wept.'
+* `Luk 7:32` They are like children sitting in the *_market_*-place and calling to one another, saying, 'We have piped to you and you have not danced. We have mourned to you and you have not wept.'
 * `Jhn 5:2` Now there is a pool in Jerusalem by the sheep *_market_*, which is called in the Hebrew language, Bethesda, having five porches.
 * `Act 16:19` And when her masters saw that the hope of their gains was gone, they caught Paul and Silas and drew them into the *_market_*-place to the rulers,
 * `Act 17:17` Therefore, he disputed in the synagogue with the Jews and with the devout persons, and in the *_market_* daily with those who met with him.
@@ -3726,7 +3726,7 @@ _13 verses containing MARKET_
 == MARKET-PLACE
 
 * `Mth 20:3` And he went out about the third hour and saw others standing idle in the *_market-place_*
-* `Luk 7:32` They are like children sitting in the *_market-place_* and calling to one another, and saying, 'We have piped to you and you have not danced. We have mourned to you and you have not wept.'
+* `Luk 7:32` They are like children sitting in the *_market-place_* and calling to one another, saying, 'We have piped to you and you have not danced. We have mourned to you and you have not wept.'
 * `Act 16:19` And when her masters saw that the hope of their gains was gone, they caught Paul and Silas and drew them into the *_market-place_* to the rulers,
 
 _3 verses containing MARKET-PLACE_
@@ -4246,7 +4246,7 @@ _2 verses containing MAST_
 * `Mrk 13:35` Watch therefore, for you do not know when the *_master_* of the house comes—at evening, at midnight, at the cock-crowing, or in the morning—
 * `Mrk 14:14` And wherever he goes in, say to the *_master_* of the house, 'The *_Master_* says, "Where is the guest-chamber where I may eat the passover with my disciples?"'
 * `Mrk 14:45` And as soon as he had come, he goes immediately to him, and says, "*_Master_*, *_master_*," and kissed him.
-* `Luk 3:12` Then tax collectors also came to be baptized, and said to him, "*_Master_*, what shall we do?"
+* `Luk 3:12` Then tax collectors also came to be baptized and said to him, "*_Master_*, what shall we do?"
 * `Luk 5:5` And Simon, answering, said to him, "*_Master_*, we have toiled all the night and have taken nothing. Nevertheless, at your word I will let down the net."
 * `Luk 6:40` The disciple is not above his *_master_*, but everyone who is perfect shall be as his *_master_*.
 * `Luk 7:40` And Jesus, answering, said to him, "Simon, I have something to say to you." And he says, "*_Master_*, speak."

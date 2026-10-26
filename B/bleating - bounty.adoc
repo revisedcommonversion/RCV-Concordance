@@ -442,7 +442,7 @@ _119 verses containing BLESS_
 * `Luk 1:68` "*_Blessed_* be the Lord God of Israel, for he has visited and redeemed his people.
 * `Luk 2:28` He took him up in his arms and *_blessed_* God and said,
 * `Luk 2:34` And Simeon *_blessed_* them and said to Mary his mother, "Behold, this child is set for the fall and rising again of many in Israel, and for a sign which shall be spoken against
-* `Luk 6:20` And he lifted up his eyes to his disciples, and said, "*_Blessed_* are you who are poor, for yours is the kingdom of God.
+* `Luk 6:20` And he lifted up his eyes to his disciples and said, "*_Blessed_* are you who are poor, for yours is the kingdom of God.
 * `Luk 6:21` *_Blessed_* are you who hunger now, for you shall be filled. *_Blessed_* are you who weep now, for you shall laugh.
 * `Luk 6:22` *_Blessed_* are you when men hate you and when they separate you from their company, reproach you, and cast out your name as evil on account of the Son of man.
 * `Luk 7:23` And *_blessed_* is he to whom I shall not be a stumbling-block."
@@ -3604,7 +3604,7 @@ _14 verses containing BOTTLE_
 * `Hos 7:5` In the day of our king the princes have made him sick with *_bottles_* of wine. He stretched out his hand with scorners.
 * `Mth 9:17` Men do not put new wine into old *_bottles_*, or else the *_bottles_* break, the wine runs out, and the *_bottles_* perish. But they put new wine into new *_bottles_* and both are preserved."
 * `Mrk 2:22` And no man puts new wine into old *_bottles_*, or else the new wine bursts the *_bottles_*, and the wine is spilled and the *_bottles_* will be marred. But new wine must be put into new *_bottles_*."
-* `Luk 5:37` And no man puts new wine into old *_bottles_*, or else the new wine will burst the *_bottles_* and be spilled and the *_bottles_* will perish.
+* `Luk 5:37` And no man puts new wine into old *_bottles_*, or else the new wine will burst the *_bottles_* and be spilled, and the *_bottles_* will perish.
 * `Luk 5:38` But new wine must be put into new *_bottles_*, and both are preserved.
 
 _11 verses containing BOTTLES_

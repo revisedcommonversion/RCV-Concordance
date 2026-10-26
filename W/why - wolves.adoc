@@ -952,7 +952,7 @@ _16 verses containing WIDE_
 * `Mrk 12:42` And there came a certain poor *_widow_*, and she threw in two mites, which make a quadrans.
 * `Mrk 12:43` And he called his disciples and says to them, "Truly I say to you, that this poor *_widow_* has cast in more than all those who have cast into the treasury.
 * `Luk 2:37` And she was a *_widow_* of about eighty-four years. She did not depart from the temple, but served God with fastings and prayers night and day.
-* `Luk 4:26` But Elijah was sent to none of them, except to Zarephath, a city of Sidon, to a woman who was a *_widow_*.
+* `Luk 4:26` But Elijah was sent to none of them except to Zarephath, a city of Sidon, to a woman who was a *_widow_*.
 * `Luk 7:12` Now when he came near to the gate of the city, behold, there was a dead man carried out, the only son of his mother, and she was a *_widow_*, and many people of the city were with her.
 * `Luk 18:3` And there was a *_widow_* in that city, and she came to him, saying, 'Avenge me of my adversary.'
 * `Luk 18:5` Yet because this *_widow_* troubles me, I will avenge her, lest by her continual coming she weary me.'"
@@ -4683,8 +4683,8 @@ _2 verses containing WILES_
 * `Luk 1:48` For he has regarded the low estate of his servant. For behold, from now on all generations *_will_* call me blessed.
 * `Luk 1:66` And all those who had heard them laid them up in their hearts, saying, "What manner of child this *_will_* be!" And the hand of the Lord was with him.
 * `Luk 2:14` "Glory to God in the highest, and on earth peace, good *_will_* toward men."
-* `Luk 3:16` John answered, saying to them all, "I indeed baptize you with water, but one mightier than I comes, the latchet of whose shoes I am not worthy to unloose. He *_will_* baptize you with the Holy Spirit and with fire,
-* `Luk 3:17` Whose winnowing fork is in his hand, and he *_will_* thoroughly cleanse his floor and *_will_* gather the wheat into his granary, but he *_will_* burn the chaff with unquenchable fire."
+* `Luk 3:16` John answered, saying to them all, "I indeed baptize you with water, but one mightier than I comes, the latchet of whose shoes I am not worthy to unloose. He *_will_* baptize you with the Holy Spirit and with fire.
+* `Luk 3:17` His winnowing fork is in his hand, and he *_will_* thoroughly cleanse his floor and gather the wheat into his granary, but he *_will_* burn the chaff with unquenchable fire."
 * `Luk 4:6` And the devil said to him, "All this power I *_will_* give you, and the glory of them, for that is delivered to me, and to whomever I wish, I give it.
 * `Luk 4:7` If you therefore *_will_* worship me, all shall be yours."
 * `Luk 4:10` For it is written, '"He *_will_* give his angels charge over you, to keep you."
@@ -4692,7 +4692,7 @@ _2 verses containing WILES_
 * `Luk 4:23` And he said to them, "You *_will_* surely say to me this proverb, 'Physician, heal yourself. Whatever we have heard done in Capernaum, do here in your country also.'"
 * `Luk 5:5` And Simon, answering, said to him, "Master, we have toiled all the night and have taken nothing. Nevertheless, at your word I *_will_* let down the net."
 * `Luk 5:35` But the days *_will_* come when the bridegroom shall be taken from them, and then they *_will_* fast in those days."
-* `Luk 5:37` And no man puts new wine into old bottles, or else the new wine *_will_* burst the bottles and be spilled and the bottles *_will_* perish.
+* `Luk 5:37` And no man puts new wine into old bottles, or else the new wine *_will_* burst the bottles and be spilled, and the bottles *_will_* perish.
 * `Luk 6:9` Then Jesus said to them, "I *_will_* ask you one thing: is it lawful on the sabbath-days to do good or to do evil, to save life or to destroy it?"
 * `Luk 6:39` And he spoke a parable to them: "Can the blind lead the blind? *_Will_* they not both fall into the ditch?
 * `Luk 6:47` Whoever comes to me, hears my sayings, and does them, I *_will_* show you to whom he is like.
@@ -5224,7 +5224,7 @@ _1 verse containing WILLFULLY_
 * `Mrk 1:40` And there came a leper to him, imploring him, and kneeling down to him and saying to him, "If you are *_willing_*, you can make me clean."
 * `Mrk 1:41` And Jesus, moved with compassion, put forth his hand and touched him, and says to him, "I am *_willing_*. Be clean."
 * `Mrk 15:15` And so Pilate, *_willing_* to content the people, released Barabbas to them, and having scourged Jesus, delivered him to be crucified.
-* `Luk 5:12` And it came to pass, when he was in a certain city, behold, a man full of leprosy, who, seeing Jesus, fell on his face and implored him, saying, "Lord, if you are *_willing_*, you can make me clean."
+* `Luk 5:12` And it came to pass when he was in a certain city, that behold, a man full of leprosy, who, seeing Jesus, fell on his face and implored him, saying, "Lord, if you are *_willing_*, you can make me clean."
 * `Luk 5:13` And he put forth his hand and touched him, saying, "I am *_willing_*. Be clean." And immediately the leprosy departed from him.
 * `Luk 10:29` But he, *_willing_* to justify himself, said to Jesus, "And who is my neighbor?"
 * `Luk 22:42` Saying, "Father, if you are *_willing_*, remove this cup from me. Nevertheless, not my will, but yours be done."
@@ -5730,10 +5730,10 @@ _1 verse containing WINDY_
 * `Mrk 12:1` And he began to speak to them in parables. "A certain man planted a vineyard, set a hedge around it, dug a place for the *_wine_*-vat, built a tower, lent it out to farmers, and went into a far country.
 * `Mrk 15:23` And they gave him to drink *_wine_* mingled with myrrh, but he did not receive it.
 * `Luk 1:15` For he shall be great in the sight of the Lord. He shall drink neither *_wine_* nor strong drink, and he shall be filled with the Holy Spirit, even from his mother's womb.
-* `Luk 5:37` And no man puts new *_wine_* into old bottles, or else the new *_wine_* will burst the bottles and be spilled and the bottles will perish.
+* `Luk 5:37` And no man puts new *_wine_* into old bottles, or else the new *_wine_* will burst the bottles and be spilled, and the bottles will perish.
 * `Luk 5:38` But new *_wine_* must be put into new bottles, and both are preserved.
 * `Luk 5:39` No man also having drank old *_wine_* immediately desires new, because he says, 'The old is better.'"
-* `Luk 7:33` For John the Baptist came neither eating bread, nor drinking *_wine_*, and you say, 'He has a demon.'
+* `Luk 7:33` For John the Baptist came neither eating bread nor drinking *_wine_*, and you say, 'He has a demon.'
 * `Luk 10:34` And went to him and bound up his wounds, pouring in oil and *_wine_*, and set him on his own beast, brought him to an inn, and took care of him.
 * `Jhn 2:3` And when they lacked *_wine_*, the mother of Jesus says to him, "They have no *_wine_*."
 * `Jhn 2:9` When the master of the feast had tasted the water that was made *_wine_* and did not know where it was from (but the servants who drew the water knew), the master of the feast called the bridegroom
@@ -5931,7 +5931,7 @@ _1 verse containing WINNOWED_
 == WINNOWING
 
 * `Mth 3:12` His *_winnowing_* fork is in his hand, and he will thoroughly cleanse his floor and gather his wheat into the granary, but he will burn the chaff with unquenchable fire."
-* `Luk 3:17` Whose *_winnowing_* fork is in his hand, and he will thoroughly cleanse his floor and will gather the wheat into his granary, but he will burn the chaff with unquenchable fire."
+* `Luk 3:17` His *_winnowing_* fork is in his hand, and he will thoroughly cleanse his floor and gather the wheat into his granary, but he will burn the chaff with unquenchable fire."
 
 _2 verses containing WINNOWING_
 
@@ -5994,8 +5994,8 @@ _7 verses containing WIPE_
 == WIPED
 
 * `Pro 6:33` He shall get a wound and dishonor, and his reproach shall not be *_wiped_* away.
-* `Luk 7:38` And stood at his feet behind him weeping and began to wash his feet with tears, then *_wiped_* them with the hair of her head, kissed his feet, and anointed them with the ointment.
-* `Luk 7:44` And he turned to the woman, and said to Simon, "Do you see this woman? I entered into your house and you gave me no water for my feet, but she has washed my feet with tears and *_wiped_* them with the hair of her head.
+* `Luk 7:38` And she stood at his feet behind him weeping, and began to wash his feet with tears. Then she *_wiped_* them with the hair of her head, kissed his feet, and anointed them with the ointment.
+* `Luk 7:44` And he turned to the woman and said to Simon, "Do you see this woman? I entered into your house, and you gave me no water for my feet, but she has washed my feet with tears and *_wiped_* them with the hair of her head.
 * `Jhn 11:2` (It was that Mary who anointed the Lord with ointment and *_wiped_* his feet with her hair, whose brother Lazarus was sick.)
 * `Jhn 12:3` Then Mary took a pound of very costly ointment of spikenard, anointed the feet of Jesus, and *_wiped_* his feet with her hair. And the house was filled with the odor of the ointment.
 

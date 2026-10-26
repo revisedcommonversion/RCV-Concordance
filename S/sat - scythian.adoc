@@ -129,7 +129,7 @@
 * `Luk 5:29` And Levi made him a great feast in his own house, and there was a great company of tax collectors and of others who *_sat_* down with them.
 * `Luk 7:15` And he who was dead *_sat_* up and began to speak, and he delivered him to his mother.
 * `Luk 7:36` And one of the Pharisees desired him that he would eat with him. And he went into the Pharisee's house and *_sat_* down at the table.
-* `Luk 7:37` And behold, a woman in the city who was a sinner, when she knew that Jesus *_sat_* at the table in the Pharisee's house, brought an alabaster vial of ointment,
+* `Luk 7:37` And behold, a woman in the city who was a sinner, when she knew that Jesus *_sat_* at the table in the Pharisee's house, she brought an alabaster vial of ointment.
 * `Luk 7:49` And those who *_sat_* at the table with him began to say within themselves, "Who is this who forgives sins also?"
 * `Luk 10:39` And she had a sister called Mary, who also *_sat_* at Jesus' feet and heard his word.
 * `Luk 11:37` And as he was speaking, a certain Pharisee implored him to dine with him. And he went in and *_sat_* down to eat.
@@ -1553,9 +1553,9 @@ _6 verses containing SAVORY_
 * `Luk 5:8` When Simon Peter *_saw_* it, he fell down at Jesus' knees, saying, "Depart from me, for I am a sinful man, O Lord."
 * `Luk 5:20` And when he *_saw_* their faith, he said to him, "Man, your sins are forgiven."
 * `Luk 5:27` And after these things, he went forth and *_saw_* a tax collector named Levi sitting at the receipt of custom. And he said to him, "Follow me."
-* `Luk 7:13` And when the Lord *_saw_* her, he had compassion on her, and said to her, "Do not weep."
+* `Luk 7:13` And when the Lord *_saw_* her, he had compassion on her and said to her, "Do not weep."
 * `Luk 7:39` Now when the Pharisee who had invited him *_saw_* it, he spoke within himself, saying, "This man, if he were a prophet, would have known who and what manner of woman this is who touches him, for she is a sinner."
-* `Luk 8:28` When he *_saw_* Jesus, he cried out and fell down before him, and with a loud voice said, "What have I to do with you, Jesus, Son of God most high? I implore you to not torment me."
+* `Luk 8:28` When he *_saw_* Jesus, he cried out, fell down before him, and with a loud voice said, "What have I to do with you, Jesus, Son of God most high? I implore you to not torment me."
 * `Luk 8:34` When those who fed them *_saw_* what was done, they fled and went and told it in the city and in the country.
 * `Luk 8:36` Those who *_saw_* it also told them by what means he who was possessed by the demons was healed.
 * `Luk 8:47` And when the woman *_saw_* that she was not hid, she came trembling, and falling down before him, she declared to him before all the people for what cause she had touched him and how she was healed immediately.
@@ -2494,7 +2494,7 @@ _3 verses containing SAWS_
 * `Luk 7:14` And he came and touched the bier. And those who bore him stood still. And he said, "Young man, I *_say_* to you, arise."
 * `Luk 7:26` But what did you go out to see? A prophet? Yes, I *_say_* to you, and much more than a prophet.
 * `Luk 7:28` "For I *_say_* to you, among those who are born of women, there is not a greater prophet than John the Baptist. But he who is least in the kingdom of God is greater than he."
-* `Luk 7:33` For John the Baptist came neither eating bread, nor drinking wine, and you *_say_*, 'He has a demon.'
+* `Luk 7:33` For John the Baptist came neither eating bread nor drinking wine, and you *_say_*, 'He has a demon.'
 * `Luk 7:34` The Son of man has come eating and drinking, and you *_say_*, 'Behold, a gluttonous man, a drunkard, and a friend of tax collectors and sinners.'
 * `Luk 7:40` And Jesus, answering, said to him, "Simon, I have something to *_say_* to you." And he says, "Master, speak."
 * `Luk 7:47` Therefore, I *_say_* to you, her sins, which are many, are forgiven, for she loved much. But to whom little is forgiven, the same loves little."
@@ -3881,14 +3881,14 @@ _1010 verses containing SAY_
 * `Luk 3:4` As it is written in the book of the words of Isaiah the prophet, *_saying_*, "The voice of one crying in the wilderness, 'Prepare the way of the Lord. Make his paths straight.
 * `Luk 3:10` And the people asked him, *_saying_*, "What shall we do then?"
 * `Luk 3:14` And the soldiers likewise asked him, *_saying_*, "And what shall we do?" And he said to them, "Do violence to no man, neither accuse any falsely, and be content with your wages."
-* `Luk 3:16` John answered, *_saying_* to them all, "I indeed baptize you with water, but one mightier than I comes, the latchet of whose shoes I am not worthy to unloose. He will baptize you with the Holy Spirit and with fire,
+* `Luk 3:16` John answered, *_saying_* to them all, "I indeed baptize you with water, but one mightier than I comes, the latchet of whose shoes I am not worthy to unloose. He will baptize you with the Holy Spirit and with fire.
 * `Luk 4:4` And Jesus answered him, *_saying_*, "It is written, 'Man shall not live by bread alone, but by every word of God.'"
 * `Luk 4:34` *_Saying_*, "Leave us alone. What have we to do with you, Jesus of Nazareth? Have you come to destroy us? I know who you are—the Holy One of God."
 * `Luk 4:35` And Jesus rebuked him, *_saying_*, "Hold your peace and come out of him." And when the demon had thrown him in the midst, he came out of him and did not hurt him.
 * `Luk 4:36` And they were all amazed and spoke among themselves, *_saying_*, "What a word this is! For with authority and power he commands the unclean spirits, and they come out."
-* `Luk 4:41` And demons also came out of many, crying out, and *_saying_*, "You are Christ the Son of God." And rebuking them, he did not allow them to speak, for they knew that he was Christ.
+* `Luk 4:41` And demons also came out of many, crying out and *_saying_*, "You are Christ the Son of God." And rebuking them, he did not allow them to speak, for they knew that he was Christ.
 * `Luk 5:8` When Simon Peter saw it, he fell down at Jesus' knees, *_saying_*, "Depart from me, for I am a sinful man, O Lord."
-* `Luk 5:12` And it came to pass, when he was in a certain city, behold, a man full of leprosy, who, seeing Jesus, fell on his face and implored him, *_saying_*, "Lord, if you are willing, you can make me clean."
+* `Luk 5:12` And it came to pass when he was in a certain city, that behold, a man full of leprosy, who, seeing Jesus, fell on his face and implored him, *_saying_*, "Lord, if you are willing, you can make me clean."
 * `Luk 5:13` And he put forth his hand and touched him, *_saying_*, "I am willing. Be clean." And immediately the leprosy departed from him.
 * `Luk 5:21` And the scribes and the Pharisees began to reason, *_saying_*, "Who is this who speaks blasphemies? Who can forgive sins but God alone?"
 * `Luk 5:26` And they were all amazed, and they glorified God and were filled with fear, *_saying_*, "We have seen strange things today."
@@ -3896,9 +3896,9 @@ _1010 verses containing SAY_
 * `Luk 7:4` And when they came to Jesus, they implored him earnestly, *_saying_*, "He is worthy for you to do this,
 * `Luk 7:6` Then Jesus went with them. And when he was not far from the house, the centurion sent friends to him, *_saying_* to him, "Lord, do not trouble yourself, for I am not worthy that you should enter under my roof;
 * `Luk 7:16` And there came a fear on all and they glorified God, *_saying_*, "A great prophet has risen among us," and, "God has visited his people."
-* `Luk 7:19` And John, calling two of his disciples, sent them to Jesus, *_saying_*, "Are you he who should come? Or do we look for another?"
+* `Luk 7:19` And John, calling two of his disciples, sent them to Jesus, *_saying_*, "Are you he who should come, or do we look for another?"
 * `Luk 7:20` When the men had come to him, they said, "John the Baptist has sent us to you, *_saying_*, 'Are you he who should come, or do we look for another?'"
-* `Luk 7:32` They are like children sitting in the market-place and calling to one another, and *_saying_*, 'We have piped to you and you have not danced. We have mourned to you and you have not wept.'
+* `Luk 7:32` They are like children sitting in the market-place and calling to one another, *_saying_*, 'We have piped to you and you have not danced. We have mourned to you and you have not wept.'
 * `Luk 7:39` Now when the Pharisee who had invited him saw it, he spoke within himself, *_saying_*, "This man, if he were a prophet, would have known who and what manner of woman this is who touches him, for she is a sinner."
 * `Luk 8:9` And his disciples asked him, *_saying_*, "What does this parable mean?"
 * `Luk 8:24` And they came to him and awoke him, *_saying_*, "Master, master, we perish." Then he arose and rebuked the wind and the raging of the water. Then they ceased, and there was a calm.

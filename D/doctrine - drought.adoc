@@ -819,7 +819,7 @@ _2 verses containing DOMINIONS_
 * `Luk 4:23` And he said to them, "You will surely say to me this proverb, 'Physician, heal yourself. Whatever we have heard *_done_* in Capernaum, do here in your country also.'"
 * `Luk 5:6` And when they had *_done_* this, they enclosed a great multitude of fish and their net broke.
 * `Luk 8:34` When those who fed them saw what was *_done_*, they fled and went and told it in the city and in the country.
-* `Luk 8:35` Then they went out to see what was *_done_*, and came to Jesus and found the man out of whom the demons had departed, sitting at the feet of Jesus, clothed and in his right mind, and they were afraid.
+* `Luk 8:35` Then they went out to see what was *_done_*. And they came to Jesus and found the man out of whom the demons had departed, sitting at the feet of Jesus, clothed and in his right mind, and they were afraid.
 * `Luk 8:39` "Return to your own house and show what great things God has *_done_* to you." And he went away and published throughout the whole city what great things Jesus had *_done_* to him.
 * `Luk 8:56` And her parents were astonished, but he charged them that they should tell no man what was *_done_*.
 * `Luk 9:7` Now Herod the tetrarch heard of all that was *_done_* by him. And he was perplexed, because it was said by some that John had risen from the dead,
@@ -2409,7 +2409,7 @@ _1 verse containing DOWER_
 * `Luk 1:52` He has put *_down_* the mighty from their seats and exalted those of low degree.
 * `Luk 2:51` And he went *_down_* with them and came to Nazareth and was subject to them. But his mother kept all these sayings in her heart.
 * `Luk 3:9` And now also the ax is laid to the root of the trees. Every tree therefore which does not bring forth good fruit is hewn *_down_* and cast into the fire."
-* `Luk 4:9` And he brought him to Jerusalem and set him on a pinnacle of the temple, and said to him, "If you are the son of God, cast yourself *_down_* from here,
+* `Luk 4:9` And he brought him to Jerusalem and set him on a pinnacle of the temple and said to him, "If you are the son of God, cast yourself *_down_* from here,
 * `Luk 4:20` And he closed the book, gave it back to the minister, and sat *_down_*. And the eyes of all those who were in the synagogue were fastened on him.
 * `Luk 4:29` And they rose up, thrust him out of the city, and led him to the brow of the hill on which their city was built so that they might cast him *_down_* headlong.
 * `Luk 4:31` And he came *_down_* to Capernaum, a city of Galilee, and taught them on the sabbath-days.
@@ -2417,14 +2417,14 @@ _1 verse containing DOWER_
 * `Luk 5:4` Now when he had finished speaking, he said to Simon, "Launch out into the deep and let *_down_* your nets for a catch."
 * `Luk 5:5` And Simon, answering, said to him, "Master, we have toiled all the night and have taken nothing. Nevertheless, at your word I will let *_down_* the net."
 * `Luk 5:8` When Simon Peter saw it, he fell *_down_* at Jesus' knees, saying, "Depart from me, for I am a sinful man, O Lord."
-* `Luk 5:19` And when they could not find by what way they might bring him in, because of the multitude, they went upon the house-top and let him *_down_* through the tiling with his bed into the midst before Jesus.
+* `Luk 5:19` And when they could not find by what way they might bring him in because of the multitude, they went upon the house-top and let him *_down_* through the tiling with his bed into the midst before Jesus.
 * `Luk 5:29` And Levi made him a great feast in his own house, and there was a great company of tax collectors and of others who sat *_down_* with them.
 * `Luk 6:17` And he came *_down_* with them and stood in the plain, with the company of his disciples and a great multitude of people out of all Judea, Jerusalem, and from the sea coast of Tyre and Sidon, who came to hear him and to be healed of their diseases,
 * `Luk 6:38` Give, and it shall be given to you. A good measure, pressed *_down_*, shaken together, and running over, men shall give into your bosom. For with the same measure that you give to others, it shall be measured back to you."
 * `Luk 7:36` And one of the Pharisees desired him that he would eat with him. And he went into the Pharisee's house and sat *_down_* at the table.
 * `Luk 8:5` "A sower went out to sow his seed, and as he sowed, some fell by the wayside, and it was trodden *_down_* and the birds of the air devoured it.
 * `Luk 8:23` But as they sailed, he fell asleep. And there came *_down_* a storm of wind on the lake, and they were filled with water and were in jeopardy.
-* `Luk 8:28` When he saw Jesus, he cried out and fell *_down_* before him, and with a loud voice said, "What have I to do with you, Jesus, Son of God most high? I implore you to not torment me."
+* `Luk 8:28` When he saw Jesus, he cried out, fell *_down_* before him, and with a loud voice said, "What have I to do with you, Jesus, Son of God most high? I implore you to not torment me."
 * `Luk 8:33` Then the demons went out of the man and entered into the swine. And the herd ran violently *_down_* a steep place into the lake and were choked.
 * `Luk 8:41` And behold, there came a man named Jairus, and he was a ruler of the synagogue. He fell *_down_* at the feet of Jesus and implored him that he would come into his house.
 * `Luk 8:47` And when the woman saw that she was not hid, she came trembling, and falling *_down_* before him, she declared to him before all the people for what cause she had touched him and how she was healed immediately.
@@ -3657,7 +3657,7 @@ _1 verse containing DRINKERS_
 * `Mth 11:18` For John came neither eating nor *_drinking_*, and they say, 'He has a demon.'
 * `Mth 11:19` The Son of man came eating and *_drinking_*, and they say, 'Behold, a gluttonous man and a drunkard, a friend of tax collectors and sinners.' But wisdom is justified by her children."
 * `Mth 24:38` For as in the days that were before the flood—they were eating and *_drinking_*, marrying and giving in marriage, until the day that Noah entered into the ark,
-* `Luk 7:33` For John the Baptist came neither eating bread, nor *_drinking_* wine, and you say, 'He has a demon.'
+* `Luk 7:33` For John the Baptist came neither eating bread nor *_drinking_* wine, and you say, 'He has a demon.'
 * `Luk 7:34` The Son of man has come eating and *_drinking_*, and you say, 'Behold, a gluttonous man, a drunkard, and a friend of tax collectors and sinners.'
 * `Luk 10:7` And in the same house remain, eating and *_drinking_* such things as they give, for the laborer is worthy of his hire. Do not go from house to house.
 

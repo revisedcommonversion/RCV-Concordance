@@ -191,7 +191,7 @@ _1 verse containing NON_
 * `Mth 26:60` But found *_none_*. And though many false witnesses came, yet they found *_none_*. At last, two false witnesses came
 * `Mrk 14:55` And the chief priests and all the council sought for testimony against Jesus to put him to death, and found *_none_*.
 * `Luk 3:11` He answers and says to them, "He who has two coats, let him impart to him who has *_none_*, and he who has provisions, let him do likewise."
-* `Luk 4:26` But Elijah was sent to *_none_* of them, except to Zarephath, a city of Sidon, to a woman who was a widow.
+* `Luk 4:26` But Elijah was sent to *_none_* of them except to Zarephath, a city of Sidon, to a woman who was a widow.
 * `Luk 11:24` "When the unclean spirit has gone out of a man, he walks through dry places seeking rest, and finding *_none_*, he says, 'I will return to my house where I came out.'
 * `Luk 13:6` He also spoke this parable: "A certain man had a fig-tree planted in his vineyard, and he came and sought fruit on it, and found *_none_*.
 * `Luk 13:7` Then he said to the dresser of his vineyard, 'Behold, these three years I come seeking fruit on this fig-tree and find *_none_*. Cut it down. Why does it encumber the ground?'
@@ -1852,7 +1852,7 @@ _1 verse containing NOVICE_
 * `Luk 2:41` *_Now_* his parents went to Jerusalem every year at the feast of the passover.
 * `Luk 3:1` *_Now_* in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of Iturea and of the region of Trachonitis, and Lysanius the tetrarch of Abilene,
 * `Luk 3:9` And *_now_* also the ax is laid to the root of the trees. Every tree therefore which does not bring forth good fruit is hewn down and cast into the fire."
-* `Luk 3:21` *_Now_* when all the people were baptized, it came to pass, as Jesus had also been baptized and was praying, that the heaven was opened,
+* `Luk 3:21` *_Now_* when all the people were baptized, it came to pass as Jesus had also been baptized and was praying, that the heaven was opened,
 * `Luk 4:40` *_Now_* when the sun was setting, all those who had any sick with various diseases brought them to him. And he laid his hands on every one of them and healed them.
 * `Luk 5:4` *_Now_* when he had finished speaking, he said to Simon, "Launch out into the deep and let down your nets for a catch."
 * `Luk 5:10` And so were James and John the sons of Zebedee, who were partners with Simon. And Jesus said to Simon, "Do not fear. From *_now_* on you shall catch men."

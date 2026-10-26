@@ -1088,8 +1088,8 @@ _19 verses containing HAZOR_
 * `Mrk 14:3` And being in Bethany, in the house of Simon the leper, as he sat at the table, there came a woman having an alabaster vial of ointment of spikenard, very precious, and she broke the vial and poured it on his *_head_*.
 * `Mrk 15:17` And they clothed him with purple, platted a crown of thorns, put it around his *_head_*,
 * `Mrk 15:19` And they struck him on the *_head_* with a reed, spit upon him, and bowing their knees, worshiped him.
-* `Luk 7:38` And stood at his feet behind him weeping and began to wash his feet with tears, then wiped them with the hair of her *_head_*, kissed his feet, and anointed them with the ointment.
-* `Luk 7:44` And he turned to the woman, and said to Simon, "Do you see this woman? I entered into your house and you gave me no water for my feet, but she has washed my feet with tears and wiped them with the hair of her *_head_*.
+* `Luk 7:38` And she stood at his feet behind him weeping, and began to wash his feet with tears. Then she wiped them with the hair of her *_head_*, kissed his feet, and anointed them with the ointment.
+* `Luk 7:44` And he turned to the woman and said to Simon, "Do you see this woman? I entered into your house, and you gave me no water for my feet, but she has washed my feet with tears and wiped them with the hair of her *_head_*.
 * `Luk 7:46` You did not anoint my *_head_* with oil, but this woman has anointed my feet with ointment.
 * `Luk 9:58` And Jesus said to him, "Foxes have holes and birds of the air have nests, but the Son of man has nowhere to lay his *_head_*."
 * `Luk 12:7` But even every hair of your *_head_* has been numbered. Do not fear therefore. You are of more value than many sparrows.
@@ -1329,7 +1329,7 @@ _1 verse containing HEADWEAR_
 * `Mrk 3:15` To have power to *_heal_* sicknesses, and to cast out demons:
 * `Luk 4:18` "The Spirit of the Lord is upon me because he has anointed me to preach the gospel to the poor. He has sent me to *_heal_* the broken-hearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty those who are bruised,
 * `Luk 4:23` And he said to them, "You will surely say to me this proverb, 'Physician, *_heal_* yourself. Whatever we have heard done in Capernaum, do here in your country also.'"
-* `Luk 5:17` And it came to pass on a certain day, as he was teaching, that there were Pharisees and teachers of the law sitting by, who had come out of every town of Galilee, Judea, and Jerusalem. And the power of the Lord was present to *_heal_* [the sick].
+* `Luk 5:17` And it came to pass on a certain day as he was teaching, that there were Pharisees and teachers of the law sitting by who had come out of every town of Galilee, Judea, and Jerusalem. And the power of the Lord was present to *_heal_* [the sick].
 * `Luk 6:7` And the scribes and Pharisees watched him to see whether he would *_heal_* on the sabbath so that they might find an accusation against him.
 * `Luk 7:3` And when he heard of Jesus, he sent the elders of the Jews to him imploring him that he would come and *_heal_* his servant.
 * `Luk 9:2` And he sent them to preach the kingdom of God and to *_heal_* the sick.
@@ -2000,7 +2000,7 @@ _20 verses containing HEAPS_
 * `Mrk 9:7` And there was a cloud that overshadowed them. And a voice came out of the cloud, saying, "This is my beloved Son. *_Hear_* him."
 * `Mrk 12:29` And Jesus answered him, "The first of all the commandments is, '*_Hear_*, O Israel. The Lord our God is one Lord.
 * `Mrk 13:7` And when you *_hear_* of wars and rumors of wars, do not be troubled, for such things must come. But the end is not yet.
-* `Luk 5:1` And it came to pass, that as the people pressed upon him to *_hear_* the word of God, he stood by the lake of Gennesaret,
+* `Luk 5:1` And it came to pass as the people pressed upon him to *_hear_* the word of God, that he stood by the lake of Gennesaret
 * `Luk 5:15` But so much the more a fame of him went abroad, and great multitudes came together to *_hear_* and to be healed by him of their infirmities.
 * `Luk 6:17` And he came down with them and stood in the plain, with the company of his disciples and a great multitude of people out of all Judea, Jerusalem, and from the sea coast of Tyre and Sidon, who came to *_hear_* him and to be healed of their diseases,
 * `Luk 6:27` "But I say to you who *_hear_*, love your enemies, do good to those who hate you,
@@ -2009,7 +2009,7 @@ _20 verses containing HEAPS_
 * `Luk 8:12` Those by the wayside are those who *_hear_*, and then the devil comes and takes away the word out of their hearts, lest they should believe and be saved.
 * `Luk 8:13` Those on the rock are those who, when they *_hear_*, receive the word with joy. But these have no root, who for a while believe and in time of temptation fall away.
 * `Luk 8:18` Take heed therefore how you *_hear_*. For whoever has, to him shall be given, and whoever does not have, from him shall be taken even that which he seems to have."
-* `Luk 8:21` And he answered and said to them, "My mother and my brothers are those who *_hear_* the word of God, and do it."
+* `Luk 8:21` And he answered and said to them, "My mother and my brothers are those who *_hear_* the word of God and do it."
 * `Luk 9:9` And Herod said, "I have beheaded John, but who is this of whom I *_hear_* such things?" And he desired to see him.
 * `Luk 9:35` And there came a voice out of the cloud, saying, "This is my beloved Son. *_Hear_* him."
 * `Luk 10:24` For I tell you, that many prophets and kings have desired to see the things which you see and have not seen them, and to *_hear_* the things which you *_hear_* and have not heard them."
@@ -4441,7 +4441,7 @@ _1 verse containing HEAVED_
 * `Mrk 14:62` And Jesus said, "I am. And you shall see the Son of man sitting on the right hand of power and 'coming in the clouds of *_heaven_*.'"
 * `Mrk 16:19` So then after the Lord had spoken to them, he was received up into *_heaven_* and sat on the right hand of God.
 * `Luk 2:15` And it came to pass when the angels had departed from them into *_heaven_*, that the shepherds said to one another, "Let us now go even to Bethlehem and see this thing which has come to pass, which the Lord has made known to us."
-* `Luk 3:21` Now when all the people were baptized, it came to pass, as Jesus had also been baptized and was praying, that the *_heaven_* was opened,
+* `Luk 3:21` Now when all the people were baptized, it came to pass as Jesus had also been baptized and was praying, that the *_heaven_* was opened,
 * `Luk 3:22` And the Holy Spirit descended in a bodily shape like a dove upon him, and a voice came from *_heaven_*, which said, "You are my beloved Son. In you I am well pleased."
 * `Luk 4:25` But I tell you in truth, many widows were in Israel in the days of Elijah when the *_heaven_* was shut three years and six months when great famine was throughout all the land.
 * `Luk 6:23` Rejoice in that day and leap for joy, for behold, your reward is great in *_heaven_*. For their fathers did likewise to the prophets.

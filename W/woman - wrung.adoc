@@ -332,10 +332,10 @@
 * `Mrk 12:22` And the seven had her and left no children. Last of all the *_woman_* also died.
 * `Mrk 14:3` And being in Bethany, in the house of Simon the leper, as he sat at the table, there came a *_woman_* having an alabaster vial of ointment of spikenard, very precious, and she broke the vial and poured it on his head.
 * `Mrk 14:69` And a *_woman_*-servant saw him again and began to say to those who stood by, "This is one of them."
-* `Luk 4:26` But Elijah was sent to none of them, except to Zarephath, a city of Sidon, to a *_woman_* who was a widow.
-* `Luk 7:37` And behold, a *_woman_* in the city who was a sinner, when she knew that Jesus sat at the table in the Pharisee's house, brought an alabaster vial of ointment,
+* `Luk 4:26` But Elijah was sent to none of them except to Zarephath, a city of Sidon, to a *_woman_* who was a widow.
+* `Luk 7:37` And behold, a *_woman_* in the city who was a sinner, when she knew that Jesus sat at the table in the Pharisee's house, she brought an alabaster vial of ointment.
 * `Luk 7:39` Now when the Pharisee who had invited him saw it, he spoke within himself, saying, "This man, if he were a prophet, would have known who and what manner of *_woman_* this is who touches him, for she is a sinner."
-* `Luk 7:44` And he turned to the *_woman_*, and said to Simon, "Do you see this *_woman_*? I entered into your house and you gave me no water for my feet, but she has washed my feet with tears and wiped them with the hair of her head.
+* `Luk 7:44` And he turned to the *_woman_* and said to Simon, "Do you see this *_woman_*? I entered into your house, and you gave me no water for my feet, but she has washed my feet with tears and wiped them with the hair of her head.
 * `Luk 7:45` You gave me no kiss, but this *_woman_*, since the time I came in, has not ceased to kiss my feet.
 * `Luk 7:46` You did not anoint my head with oil, but this *_woman_* has anointed my feet with ointment.
 * `Luk 7:50` And he said to the *_woman_*, "Your faith has saved you. Go in peace."
@@ -1698,14 +1698,14 @@ _5 verses containing WOOLEN_
 * `Luk 4:4` And Jesus answered him, saying, "It is written, 'Man shall not live by bread alone, but by every *_word_* of God.'"
 * `Luk 4:32` And they were astonished at his doctrine, for his *_word_* was with power.
 * `Luk 4:36` And they were all amazed and spoke among themselves, saying, "What a *_word_* this is! For with authority and power he commands the unclean spirits, and they come out."
-* `Luk 5:1` And it came to pass, that as the people pressed upon him to hear the *_word_* of God, he stood by the lake of Gennesaret,
+* `Luk 5:1` And it came to pass as the people pressed upon him to hear the *_word_* of God, that he stood by the lake of Gennesaret
 * `Luk 5:5` And Simon, answering, said to him, "Master, we have toiled all the night and have taken nothing. Nevertheless, at your *_word_* I will let down the net."
 * `Luk 7:7` Therefore, neither did I think myself worthy to come to you. But say in a *_word_* and my servant shall be healed.
 * `Luk 8:11` "Now the parable is this: The seed is the *_word_* of God.
 * `Luk 8:12` Those by the wayside are those who hear, and then the devil comes and takes away the *_word_* out of their hearts, lest they should believe and be saved.
 * `Luk 8:13` Those on the rock are those who, when they hear, receive the *_word_* with joy. But these have no root, who for a while believe and in time of temptation fall away.
 * `Luk 8:15` But those on the good ground are those, who, in an honest and good heart, having heard the *_word_*, keep it and bring forth fruit with patience.
-* `Luk 8:21` And he answered and said to them, "My mother and my brothers are those who hear the *_word_* of God, and do it."
+* `Luk 8:21` And he answered and said to them, "My mother and my brothers are those who hear the *_word_* of God and do it."
 * `Luk 10:39` And she had a sister called Mary, who also sat at Jesus' feet and heard his *_word_*.
 * `Luk 11:28` But he said, "Yes, but rather blessed are those who hear the *_word_* of God and keep it."
 * `Luk 12:10` And whoever speaks a *_word_* against the Son of man, he shall be forgiven, but to him who blasphemes against the Holy Spirit, he shall not be forgiven.
@@ -3783,7 +3783,7 @@ _3 verses containing WORTHLESS_
 * `Mth 22:8` Then he says to his servants, 'The wedding is ready, but those who were invited were not *_worthy_*.
 * `Mrk 1:7` And he preached, saying, "There comes after me one mightier than I, the latchet of whose shoes I am not *_worthy_* to stoop down and unloose.
 * `Luk 3:8` Bring forth therefore fruits *_worthy_* of repentance, and do not begin to say within yourselves, 'We have Abraham for our father.' For I say to you, that God is able of these stones to raise up children to Abraham.
-* `Luk 3:16` John answered, saying to them all, "I indeed baptize you with water, but one mightier than I comes, the latchet of whose shoes I am not *_worthy_* to unloose. He will baptize you with the Holy Spirit and with fire,
+* `Luk 3:16` John answered, saying to them all, "I indeed baptize you with water, but one mightier than I comes, the latchet of whose shoes I am not *_worthy_* to unloose. He will baptize you with the Holy Spirit and with fire.
 * `Luk 7:4` And when they came to Jesus, they implored him earnestly, saying, "He is *_worthy_* for you to do this,
 * `Luk 7:6` Then Jesus went with them. And when he was not far from the house, the centurion sent friends to him, saying to him, "Lord, do not trouble yourself, for I am not *_worthy_* that you should enter under my roof;
 * `Luk 7:7` Therefore, neither did I think myself *_worthy_* to come to you. But say in a word and my servant shall be healed.

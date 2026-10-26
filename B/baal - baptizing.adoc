@@ -1767,7 +1767,7 @@ _1 verse containing BAPTISMS_
 * `Mrk 8:28` And they answered, "'John the *_Baptist_*.' But some say, 'Elijah,' and others, 'One of the prophets.'"
 * `Luk 7:20` When the men had come to him, they said, "John the *_Baptist_* has sent us to you, saying, 'Are you he who should come, or do we look for another?'"
 * `Luk 7:28` "For I say to you, among those who are born of women, there is not a greater prophet than John the *_Baptist_*. But he who is least in the kingdom of God is greater than he."
-* `Luk 7:33` For John the *_Baptist_* came neither eating bread, nor drinking wine, and you say, 'He has a demon.'
+* `Luk 7:33` For John the *_Baptist_* came neither eating bread nor drinking wine, and you say, 'He has a demon.'
 * `Luk 9:19` They, answering, said, "'John the *_Baptist_*,' but some say, 'Elijah,' and others say, 'One of the ancient prophets has risen again.'"
 
 _15 verses containing BAPTIST_
@@ -1776,7 +1776,7 @@ _15 verses containing BAPTIST_
 
 * `Mth 3:11` "I indeed *_baptize_* you with water for repentance, but he who comes after me is mightier than I am, whose shoes I am not worthy to bear. He shall *_baptize_* you with the Holy Spirit and with fire.
 * `Mrk 1:8` I indeed have baptized you with water, but he will *_baptize_* you with the Holy Spirit."
-* `Luk 3:16` John answered, saying to them all, "I indeed *_baptize_* you with water, but one mightier than I comes, the latchet of whose shoes I am not worthy to unloose. He will *_baptize_* you with the Holy Spirit and with fire,
+* `Luk 3:16` John answered, saying to them all, "I indeed *_baptize_* you with water, but one mightier than I comes, the latchet of whose shoes I am not worthy to unloose. He will *_baptize_* you with the Holy Spirit and with fire.
 * `Jhn 1:25` And they asked him and said to him, "Why do you *_baptize_* then if you are not that Christ, nor Elijah, nor that prophet?"
 * `Jhn 1:26` John answered them, saying, "I *_baptize_* with water, but there stands one among you whom you do not know.
 * `Jhn 1:33` And I did not know him. But he who sent me to *_baptize_* with water, the same said to me, 'Upon whom you shall see the Spirit descending and remaining on him, the same is he who baptizes with the Holy Spirit.'
@@ -1800,8 +1800,8 @@ _8 verses containing BAPTIZE_
 * `Mrk 10:39` And they said to him, "We can." And Jesus said to them, "You shall indeed drink of the cup that I drink of, and with the baptism that I am *_baptized_* with you shall be *_baptized_*.
 * `Mrk 16:16` He who believes and is *_baptized_* shall be saved, but he who does not believe shall be condemned.
 * `Luk 3:7` Then he said to the multitude who came forth to be *_baptized_* by him, "O generation of vipers, who has warned you to flee from the wrath to come?
-* `Luk 3:12` Then tax collectors also came to be *_baptized_*, and said to him, "Master, what shall we do?"
-* `Luk 3:21` Now when all the people were *_baptized_*, it came to pass, as Jesus had also been *_baptized_* and was praying, that the heaven was opened,
+* `Luk 3:12` Then tax collectors also came to be *_baptized_* and said to him, "Master, what shall we do?"
+* `Luk 3:21` Now when all the people were *_baptized_*, it came to pass as Jesus had also been *_baptized_* and was praying, that the heaven was opened,
 * `Luk 7:29` And all the people and the tax collectors who heard him justified God, being *_baptized_* with the baptism of John.
 * `Luk 7:30` But the Pharisees and lawyers rejected the counsel of God against themselves by not being *_baptized_* by him.
 * `Luk 12:50` But I have a baptism to be *_baptized_* with, and how I am distressed until it is accomplished!
