@@ -1563,7 +1563,7 @@ _6 verses containing SAVORY_
 * `Luk 9:49` And John answered and said, "Master, we *_saw_* someone casting out demons in your name and we tried to stop him because he does not follow with us."
 * `Luk 9:54` And when his disciples, James and John, *_saw_* this, they said, "Lord, do you wish that we command fire to come down from heaven and consume them, even as Elijah did?"
 * `Luk 10:31` And by chance a certain priest came down that way, and when he *_saw_* him, he passed by on the other side.
-* `Luk 10:33` But a certain Samaritan, as he journeyed, came where he was, and when he *_saw_* him, he had compassion on him,
+* `Luk 10:33` But a certain Samaritan, as he journeyed, came where he was. And when he *_saw_* him, he had compassion on him
 * `Luk 11:38` And when the Pharisee *_saw_* it, he marveled that he had not first washed before dinner.
 * `Luk 13:12` And when Jesus *_saw_* her, he called her to him, and said to her, "Woman, you are set free from your infirmity."
 * `Luk 15:20` And he arose and came to his father. But when he was yet a great way off, his father *_saw_* him, had compassion, ran and fell on his neck, and kissed him.
@@ -2500,18 +2500,18 @@ _3 verses containing SAWS_
 * `Luk 7:47` Therefore, I *_say_* to you, her sins, which are many, are forgiven, for she loved much. But to whom little is forgiven, the same loves little."
 * `Luk 7:49` And those who sat at the table with him began to *_say_* within themselves, "Who is this who forgives sins also?"
 * `Luk 8:45` And Jesus said, "Who touched me?" When all denied, Peter, and those who were with him, said, "Master, the multitude throngs you and presses you, and you *_say_*, 'Who touched me?'"
-* `Luk 9:18` And it came to pass, as he was alone praying, his disciples were with him, and he asked them, saying, "Who do the people *_say_* that I am?"
+* `Luk 9:18` And it came to pass as he was alone praying, that his disciples were with him, and he asked them, saying, "Who do the people *_say_* that I am?"
 * `Luk 9:19` They, answering, said, "'John the Baptist,' but some *_say_*, 'Elijah,' and others *_say_*, 'One of the ancient prophets has risen again.'"
 * `Luk 9:20` He said to them, "But who do you *_say_* that I am?" Peter, answering, said, "Christ of God."
 * `Luk 10:5` And into whatever house you enter, first *_say_*, 'Peace be to this house.'
-* `Luk 10:9` And heal the sick who are therein, and *_say_* to them, 'The kingdom of God has come near to you.'
-* `Luk 10:10` But into whatever city you enter and they do not receive you, go out into the streets of the same, and *_say_*,
+* `Luk 10:9` Heal the sick who are therein and *_say_* to them, 'The kingdom of God has come near to you.'
+* `Luk 10:10` But into whatever city you enter and they do not receive you, go out into the streets of the same and *_say_*,
 * `Luk 10:12` But I *_say_* to you, that it shall be more tolerable on that day for Sodom than for that city.
 * `Luk 11:2` And he said to them, "When you pray, *_say_*, 'Our Father who is in heaven, may your name be hallowed. May your kingdom come. May your will be done on earth as it is in heaven.
 * `Luk 11:8` I *_say_* to you, even though he will not rise and give to him because he is his friend, yet because of his importunity he will rise and give to him as many as he needs.
 * `Luk 11:9` "And I *_say_* to you, ask, and it shall be given to you. Seek, and you shall find. Knock, and the door shall be opened to you.
 * `Luk 11:18` If Satan also is divided against himself, how shall his kingdom stand? For you *_say_* that I cast out demons through Beelzebub.
-* `Luk 11:29` And when the people were assembled in crowds, he began to *_say_*, "This is an evil generation. They seek a sign, and there shall no sign be given to it, but the sign of Jonah the prophet.
+* `Luk 11:29` And when the people were assembled in crowds, he began to *_say_*, "This is an evil generation. They seek a sign, and there shall no sign be given to it except the sign of Jonah the prophet.
 * `Luk 11:51` From the blood of Abel to the blood of Zechariah, who perished between the altar and the temple.' Truly I *_say_* to you, it shall be required of this generation.
 * `Luk 12:1` In the mean time, when there was gathered an innumerable multitude of people so that they trod upon one another, he began to *_say_* to his disciples first of all, "Beware of the leaven of the Pharisees, which is hypocrisy.
 * `Luk 12:4` "And I *_say_* to you, my friends, do not be afraid of those who kill the body and after that have no more that they can do.
@@ -3908,14 +3908,14 @@ _1010 verses containing SAY_
 * `Luk 8:49` While he was still speaking, there comes someone from the house of the ruler of the synagogue, *_saying_* to him, "Your daughter is dead. Do not trouble the Master."
 * `Luk 8:50` But when Jesus heard it, he answered him, *_saying_*, "Do not fear. Only believe, and she shall be healed."
 * `Luk 8:54` And he put them all out and took her by the hand and called, *_saying_*, "Girl, arise."
-* `Luk 9:18` And it came to pass, as he was alone praying, his disciples were with him, and he asked them, *_saying_*, "Who do the people say that I am?"
+* `Luk 9:18` And it came to pass as he was alone praying, that his disciples were with him, and he asked them, *_saying_*, "Who do the people say that I am?"
 * `Luk 9:22` *_Saying_*, "The Son of man must suffer many things, be rejected by the elders, chief priests, and scribes, be put to death, and be raised on the third day."
 * `Luk 9:35` And there came a voice out of the cloud, *_saying_*, "This is my beloved Son. Hear him."
 * `Luk 9:38` And behold, a man of the company cried out, *_saying_*, "Master, I implore you to look upon my son, for he is my only child.
 * `Luk 9:45` But they did not understand this *_saying_*, and it was hid from them so that they did not perceive it. And they feared to ask him concerning that *_saying_*.
 * `Luk 10:17` And the seventy returned with joy, *_saying_*, "Lord, even the demons are subject to us through your name."
 * `Luk 10:25` And behold, a certain lawyer stood up and tested him, *_saying_*, "Master, what shall I do to inherit eternal life?"
-* `Luk 11:45` Then one of the lawyers answered, and said to him, "Master, *_saying_* thus, you reproach us also."
+* `Luk 11:45` Then one of the lawyers answered and said to him, "Master, *_saying_* this, you reproach us also."
 * `Luk 12:16` And he spoke a parable to them, *_saying_*, "The ground of a certain rich man brought forth plentifully.
 * `Luk 12:17` And he thought within himself, *_saying_*, 'What shall I do, for I do not have room to deposit my fruits?'
 * `Luk 13:25` When once the master of the house has risen and shut the door, and you begin to stand outside and to knock at the door, *_saying_*, 'Lord, Lord, open to us,' he will answer and say to you, 'I do not know where you are from.'
@@ -4176,7 +4176,7 @@ _1415 verses containing SAYING_
 * `Luk 2:51` And he went down with them and came to Nazareth and was subject to them. But his mother kept all these *_sayings_* in her heart.
 * `Luk 6:47` Whoever comes to me, hears my *_sayings_*, and does them, I will show you to whom he is like.
 * `Luk 7:1` Now when he had ended all his *_sayings_* in the audience of the people, he entered into Capernaum.
-* `Luk 9:28` And it came to pass, about eight days after these *_sayings_*, he took Peter, John, and James and went up upon a mountain to pray.
+* `Luk 9:28` And it came to pass about eight days after these *_sayings_*, that he took Peter, John, and James and went up upon a mountain to pray.
 * `Luk 9:44` "Let these *_sayings_* sink down into your ears. For the Son of man will be delivered into the hands of men."
 * `Jhn 10:19` There was a division therefore again among the Jews because of these *_sayings_*.
 * `Jhn 14:24` He who does not love me does not keep my *_sayings_*. And the word which you hear is not mine, but that of the Father who sent me.

@@ -655,7 +655,7 @@ _1 verse containing PROPHESYINGS_
 * `Luk 7:26` But what did you go out to see? A *_prophet_*? Yes, I say to you, and much more than a *_prophet_*.
 * `Luk 7:28` "For I say to you, among those who are born of women, there is not a greater *_prophet_* than John the Baptist. But he who is least in the kingdom of God is greater than he."
 * `Luk 7:39` Now when the Pharisee who had invited him saw it, he spoke within himself, saying, "This man, if he were a *_prophet_*, would have known who and what manner of woman this is who touches him, for she is a sinner."
-* `Luk 11:29` And when the people were assembled in crowds, he began to say, "This is an evil generation. They seek a sign, and there shall no sign be given to it, but the sign of Jonah the *_prophet_*.
+* `Luk 11:29` And when the people were assembled in crowds, he began to say, "This is an evil generation. They seek a sign, and there shall no sign be given to it except the sign of Jonah the *_prophet_*.
 * `Luk 13:33` Nevertheless, I must walk today and tomorrow and the day following, for it cannot be that a *_prophet_* should perish outside of Jerusalem.'
 * `Luk 20:6` But if we say, 'From men,' all the people will stone us, for they are persuaded that John was a *_prophet_*."
 * `Luk 24:19` And he said to them, "What things?" And they said to him, "Concerning Jesus of Nazareth, who was a *_prophet_* mighty in deed and word before God and all the people,
@@ -1661,7 +1661,7 @@ _3 verses containing PRUDENCE_
 * `Hos 14:9` Who is wise, that he shall understand these things? Who is *_prudent_*, that he shall know them? For the ways of the LORD are right, and the just shall walk in them, but the transgressors shall fall in them.
 * `Amo 5:13` Therefore, the *_prudent_* shall keep silence in that time, for it is an evil time.
 * `Mth 11:25` At that time Jesus answered and said, "I thank you, O Father, Lord of heaven and earth, because you have hid these things from the wise and *_prudent_* and have revealed them to babies.
-* `Luk 10:21` In that hour Jesus rejoiced in the Spirit, and said, "I thank you, O Father, Lord of heaven and earth, that you have hid these things from the wise and *_prudent_* and have revealed them to babies. Indeed, Father, for thus it seemed good in your sight.
+* `Luk 10:21` In that hour Jesus rejoiced in the Spirit and said, "I thank you, O Father, Lord of heaven and earth, that you have hid these things from the wise and *_prudent_* and have revealed them to babies. Indeed, Father, for thus it seemed good in your sight.
 * `Act 13:7` Who was with the deputy of the country, Sergius Paulus, a *_prudent_* man, who called for Barnabas and Saul and desired to hear the word of God.
 * `1Co 1:19` For it is written, "I will destroy the wisdom of the wise and will bring to nothing the understanding of the *_prudent_*."
 

@@ -4697,12 +4697,12 @@ _2 verses containing WILES_
 * `Luk 6:39` And he spoke a parable to them: "Can the blind lead the blind? *_Will_* they not both fall into the ditch?
 * `Luk 6:47` Whoever comes to me, hears my sayings, and does them, I *_will_* show you to whom he is like.
 * `Luk 7:42` And when they had nothing to pay, he freely forgave them both. Tell me therefore, which of them *_will_* love him most?"
-* `Luk 9:5` And whoever *_will_* not receive you, when you go out of that city, shake off the very dust from your feet for a testimony against them."
+* `Luk 9:5` And whoever *_will_* not receive you, when you go out of that city, shake off the very dust from your feet as a testimony against them."
 * `Luk 9:23` And he said to them all, "If any man *_will_* come after me, let him deny himself, take up his cross daily, and follow me.
 * `Luk 9:24` For whoever *_will_* save his life shall lose it, but whoever *_will_* lose his life for my sake, the same shall save it.
 * `Luk 9:26` For whoever is ashamed of me and of my words, the Son of man *_will_* be ashamed of him when he comes in his own glory, and in that of his Father and of the holy angels.
 * `Luk 9:44` "Let these sayings sink down into your ears. For the Son of man *_will_* be delivered into the hands of men."
-* `Luk 9:57` And it came to pass, that as they were going in the way, a certain man said to him, "Lord, I *_will_* follow you wherever you go."
+* `Luk 9:57` And it came to pass as they were going in the way, that a certain man said to him, "Lord, I *_will_* follow you wherever you go."
 * `Luk 9:61` And another also said, "Lord, I *_will_* follow you, but first let me go bid farewell to those who are at my house."
 * `Luk 10:22` All things are delivered to me by my Father. And no man knows who the Son is, but the Father, and who the Father is, but the Son and he to whom the Son *_will_* reveal him."
 * `Luk 10:35` And on the next day, when he departed, he took out two denarii and gave them to the host and said to him, 'Take care of him. And whatever more you spend, when I come back I *_will_* repay you.'
@@ -5734,7 +5734,7 @@ _1 verse containing WINDY_
 * `Luk 5:38` But new *_wine_* must be put into new bottles, and both are preserved.
 * `Luk 5:39` No man also having drank old *_wine_* immediately desires new, because he says, 'The old is better.'"
 * `Luk 7:33` For John the Baptist came neither eating bread nor drinking *_wine_*, and you say, 'He has a demon.'
-* `Luk 10:34` And went to him and bound up his wounds, pouring in oil and *_wine_*, and set him on his own beast, brought him to an inn, and took care of him.
+* `Luk 10:34` And went to him and bound up his wounds, pouring in oil and *_wine_*. Then he set him on his own beast, brought him to an inn, and took care of him.
 * `Jhn 2:3` And when they lacked *_wine_*, the mother of Jesus says to him, "They have no *_wine_*."
 * `Jhn 2:9` When the master of the feast had tasted the water that was made *_wine_* and did not know where it was from (but the servants who drew the water knew), the master of the feast called the bridegroom
 * `Jhn 2:10` And says to him, "Every man at the beginning presents good *_wine_*, and when men have well drank, then that which is worse. But you have kept the good *_wine_* until now."
@@ -6429,7 +6429,7 @@ _222 verses containing WISDOM_
 * `Mth 25:4` But the *_wise_* took oil in their vessels with their lamps.
 * `Mth 25:8` And the foolish said to the *_wise_*, 'Give us some of your oil, for our lamps have gone out.'
 * `Mth 25:9` But the *_wise_* answered, saying, 'Not so, lest there not be enough for us and you. But rather go to those who sell and buy some for yourselves.'
-* `Luk 10:21` In that hour Jesus rejoiced in the Spirit, and said, "I thank you, O Father, Lord of heaven and earth, that you have hid these things from the *_wise_* and prudent and have revealed them to babies. Indeed, Father, for thus it seemed good in your sight.
+* `Luk 10:21` In that hour Jesus rejoiced in the Spirit and said, "I thank you, O Father, Lord of heaven and earth, that you have hid these things from the *_wise_* and prudent and have revealed them to babies. Indeed, Father, for thus it seemed good in your sight.
 * `Luk 12:42` And the Lord said, "Who then is that faithful and *_wise_* steward, whom his lord makes ruler over his household to give them their portion of provisions in due season?
 * `Rom 1:14` I am debtor both to the Greeks and to the barbarians, both to the *_wise_* and to the unwise.
 * `Rom 1:22` Professing themselves to be *_wise_*, they became fools,

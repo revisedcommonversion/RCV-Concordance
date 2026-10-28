@@ -2008,8 +2008,8 @@ _139 verses containing ANSWER_
 * `Luk 8:50` But when Jesus heard it, he *_answered_* him, saying, "Do not fear. Only believe, and she shall be healed."
 * `Luk 9:49` And John *_answered_* and said, "Master, we saw someone casting out demons in your name and we tried to stop him because he does not follow with us."
 * `Luk 10:28` And he said to him, "You have *_answered_* rightly. Do this, and you shall live."
-* `Luk 10:41` And Jesus *_answered_*, and said to her, "Martha, Martha, you are anxious and troubled about many things.
-* `Luk 11:45` Then one of the lawyers *_answered_*, and said to him, "Master, saying thus, you reproach us also."
+* `Luk 10:41` And Jesus *_answered_* and said to her, "Martha, Martha, you are anxious and troubled about many things.
+* `Luk 11:45` Then one of the lawyers *_answered_* and said to him, "Master, saying this, you reproach us also."
 * `Luk 13:14` And the ruler of the synagogue *_answered_* with indignation, because Jesus had healed on the sabbath, and said to the people, "There are six days in which men ought to work; therefore, come on those days and be healed, and not on the sabbath."
 * `Luk 13:15` The Lord then *_answered_* him, and said, "You hypocrite. Does each one of you on the sabbath not untie his ox or his donkey from the stall and lead him away to watering?
 * `Luk 14:5` And *_answered_* them, saying, "Which of you having a donkey or an ox fall into a pit would not immediately pull him out on the sabbath?"
@@ -2294,7 +2294,7 @@ _1 verse containing ANVIL_
 * `Mth 6:34` "Therefore, do not be *_anxious_* for the next day, for the next day will be solicitous for the things of itself. Sufficient for each day is its own evil."
 * `Mth 10:19` But when they deliver you up, do not be *_anxious_* of how or what you shall speak, for it shall be given to you in that same hour what you shall speak.
 * `Mrk 13:11` But when they lead you and deliver you up, do not be *_anxious_* beforehand of what you shall speak, neither premeditate. But whatever is given to you in that hour, speak it, for it is not you who speak, but the Holy Spirit.
-* `Luk 10:41` And Jesus answered, and said to her, "Martha, Martha, you are *_anxious_* and troubled about many things.
+* `Luk 10:41` And Jesus answered and said to her, "Martha, Martha, you are *_anxious_* and troubled about many things.
 * `Luk 12:22` And he said to his disciples, "Therefore, I say to you, do not be *_anxious_* for your life—what you shall eat; neither for the body—what you shall put on.
 * `Luk 12:26` If you then are not able to do that thing which is least, why are you *_anxious_* for the rest?
 * `1Co 7:32` But I wish to have you without *_anxious_* care. He who is unmarried is *_anxious_* for the things that belong to the Lord, how he may please the Lord.
@@ -3424,7 +3424,7 @@ _19 verses containing APOSTLE_
 * `Mth 10:2` Now the names of the twelve *_apostles_* are these: The first, Simon, who is called Peter, and Andrew his brother; James the son of Zebedee, and John his brother;
 * `Mrk 6:30` And the *_apostles_* assembled themselves to Jesus and told him all things, both what they had done and what they had taught.
 * `Luk 6:13` And when it was day, he called his disciples to him, and from them he chose twelve, whom he also named *_Apostles_*:
-* `Luk 9:10` And the *_apostles_*, when they had returned, told him all that they had done. And he took them and went aside privately into a desolate place, belonging to the city called Bethsaida.
+* `Luk 9:10` And the *_apostles_*, when they had returned, told him all that they had done. And he took them and went aside privately into a desolate place belonging to the city called Bethsaida.
 * `Luk 11:49` Therefore, the wisdom of God also said, 'I will send them prophets and *_apostles_*, and some of them they will slay and persecute,
 * `Luk 17:5` And the *_apostles_* said to the Lord, "Increase our faith."
 * `Luk 22:14` And when the hour had come, he sat down, and the twelve *_apostles_* with him.

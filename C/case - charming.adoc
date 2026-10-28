@@ -442,8 +442,8 @@ _3 verses containing CASSIA_
 * `Luk 9:25` For what is a man profited if he gains the whole world and loses himself or is *_cast_* away?
 * `Luk 9:40` And I implored your disciples to *_cast_* him out, but they could not."
 * `Luk 11:18` If Satan also is divided against himself, how shall his kingdom stand? For you say that I *_cast_* out demons through Beelzebub.
-* `Luk 11:19` And if I by Beelzebub *_cast_* out demons, by whom do your sons *_cast_* them out? Therefore, they shall be your judges.
-* `Luk 11:20` But if I with the finger of God *_cast_* out demons, no doubt the kingdom of God has come upon you.
+* `Luk 11:19` And if I *_cast_* out demons by Beelzebub, by whom do your sons *_cast_* them out? Therefore, they shall be your judges.
+* `Luk 11:20` But if I *_cast_* out demons with the finger of God, no doubt the kingdom of God has come upon you.
 * `Luk 12:5` But I will forewarn you whom you shall fear. Fear him, who, after he has killed, has power to *_cast_* into hell. Indeed, I say to you, fear him.
 * `Luk 12:28` If then God thus clothes the grass, which is today in the field and tomorrow is *_cast_* into the oven, how much more will he clothe you, O you of little faith?
 * `Luk 12:58` When you go with your adversary to the magistrate, as you are on the way, give diligence so that you may be delivered from him, lest he draw you before the judge, and the judge deliver you to the officer, and the officer *_cast_* you into prison.
@@ -539,7 +539,7 @@ _1 verse containing CAST-AWAY_
 * `Mrk 10:50` And *_casting_* away his garment, he rose and came to Jesus.
 * `Mrk 15:24` And when they had crucified him, they parted his garments, *_casting_* lots upon them, what every man should take.
 * `Luk 9:49` And John answered and said, "Master, we saw someone *_casting_* out demons in your name and we tried to stop him because he does not follow with us."
-* `Luk 11:14` And he was *_casting_* out a demon, and it was mute. And it came to pass when the demon had gone out, the mute spoke, and the people wondered.
+* `Luk 11:14` And he was *_casting_* out a demon, and it was mute. And it came to pass when the demon had gone out, that the mute spoke, and the people wondered.
 * `Luk 21:1` And he looked up and saw rich men *_casting_* their gifts into the treasury.
 * `Luk 21:2` And he also saw a certain poor widow *_casting_* in there two mites.
 * `2Co 10:5` *_Casting_* down imaginations and every high thing that exalts itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ.
@@ -1360,7 +1360,7 @@ _78 verses containing CEASE_
 * `Mrk 6:51` Then he went up to them into the boat, and the wind *_ceased_*. And they were greatly amazed in themselves beyond measure and wondered.
 * `Luk 7:45` You gave me no kiss, but this woman, since the time I came in, has not *_ceased_* to kiss my feet.
 * `Luk 8:24` And they came to him and awoke him, saying, "Master, master, we perish." Then he arose and rebuked the wind and the raging of the water. Then they *_ceased_*, and there was a calm.
-* `Luk 11:1` And it came to pass, that as he was praying in a certain place, when he *_ceased_*, one of his disciples said to him, "Lord, teach us to pray as John also taught his disciples."
+* `Luk 11:1` And it came to pass as he was praying in a certain place, that when he *_ceased_*, one of his disciples said to him, "Lord, teach us to pray as John also taught his disciples."
 * `Act 20:1` And after the uproar had *_ceased_*, Paul called the disciples to him, embraced them, and departed to go into Macedonia.
 * `Act 21:14` And when he would not be persuaded, we *_ceased_*, saying, "May the will of the Lord be done."
 * `Gal 5:11` And I, brothers, if I still preach circumcision, why do I still suffer persecution? Then the offense of the cross has *_ceased_*.
@@ -1669,14 +1669,14 @@ _1 verse containing CEREMONIES_
 * `Luk 7:41` "There was a *_certain_* creditor who had two debtors: one owed five hundred denarii and the other fifty.
 * `Luk 8:22` Now it came to pass on a *_certain_* day, that he went into a boat with his disciples, and he said to them, "Let us go over to the other side of the lake." And they launched forth.
 * `Luk 8:27` And when he went forth to land, there met him out of the city a *_certain_* man who had demons for a long time and wore no clothes, neither stayed in any house, but in the tombs.
-* `Luk 9:57` And it came to pass, that as they were going in the way, a *_certain_* man said to him, "Lord, I will follow you wherever you go."
+* `Luk 9:57` And it came to pass as they were going in the way, that a *_certain_* man said to him, "Lord, I will follow you wherever you go."
 * `Luk 10:25` And behold, a *_certain_* lawyer stood up and tested him, saying, "Master, what shall I do to inherit eternal life?"
 * `Luk 10:30` And Jesus, answering, said, "A *_certain_* man went down from Jerusalem to Jericho and fell among robbers who stripped him of his clothing, wounded him, and departed, leaving him half dead.
 * `Luk 10:31` And by chance a *_certain_* priest came down that way, and when he saw him, he passed by on the other side.
-* `Luk 10:33` But a *_certain_* Samaritan, as he journeyed, came where he was, and when he saw him, he had compassion on him,
-* `Luk 10:38` Now it came to pass, as they were going, he entered into a *_certain_* village. And a *_certain_* woman, named Martha, received him into her house.
-* `Luk 11:1` And it came to pass, that as he was praying in a *_certain_* place, when he ceased, one of his disciples said to him, "Lord, teach us to pray as John also taught his disciples."
-* `Luk 11:27` And it came to pass, as he was speaking these things, a *_certain_* woman of the company lifted up her voice and said to him, "Blessed is the womb that bore you and the breasts which nourished you."
+* `Luk 10:33` But a *_certain_* Samaritan, as he journeyed, came where he was. And when he saw him, he had compassion on him
+* `Luk 10:38` Now it came to pass as they were going, that he entered into a *_certain_* village. And a *_certain_* woman, named Martha, received him into her house.
+* `Luk 11:1` And it came to pass as he was praying in a *_certain_* place, that when he ceased, one of his disciples said to him, "Lord, teach us to pray as John also taught his disciples."
+* `Luk 11:27` And it came to pass as he was speaking these things, that a *_certain_* woman of the company lifted up her voice and said to him, "Blessed is the womb that bore you and the breasts which nourished you."
 * `Luk 11:37` And as he was speaking, a *_certain_* Pharisee implored him to dine with him. And he went in and sat down to eat.
 * `Luk 12:16` And he spoke a parable to them, saying, "The ground of a *_certain_* rich man brought forth plentifully.
 * `Luk 13:6` He also spoke this parable: "A *_certain_* man had a fig-tree planted in his vineyard, and he came and sought fruit on it, and found none.

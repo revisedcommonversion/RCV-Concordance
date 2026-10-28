@@ -1846,7 +1846,7 @@ _2 verses containing SPEAKER_
 * `Luk 5:4` Now when he had finished *_speaking_*, he said to Simon, "Launch out into the deep and let down your nets for a catch."
 * `Luk 8:49` While he was still *_speaking_*, there comes someone from the house of the ruler of the synagogue, saying to him, "Your daughter is dead. Do not trouble the Master."
 * `Luk 9:34` While he was thus *_speaking_*, there came a cloud and overshadowed them, and they feared as they entered into the cloud.
-* `Luk 11:27` And it came to pass, as he was *_speaking_* these things, a certain woman of the company lifted up her voice and said to him, "Blessed is the womb that bore you and the breasts which nourished you."
+* `Luk 11:27` And it came to pass as he was *_speaking_* these things, that a certain woman of the company lifted up her voice and said to him, "Blessed is the womb that bore you and the breasts which nourished you."
 * `Luk 11:37` And as he was *_speaking_*, a certain Pharisee implored him to dine with him. And he went in and sat down to eat.
 * `Luk 22:47` And while he was still *_speaking_*, behold a multitude, and he who was called Judas, one of the twelve, went before them and drew near to Jesus to kiss him.
 * `Luk 22:60` And Peter said, "Man, I do not know what you say." And immediately, while he was still *_speaking_*, the cock crowed.
@@ -2641,8 +2641,8 @@ _1 verse containing SPINDLE_
 * `Luk 8:55` And her *_spirit_* came back, and she arose immediately. Then he commanded them to give her food.
 * `Luk 9:39` And behold, a *_spirit_* takes him and he suddenly cries out, and it convulses him so that he foams, and bruising him, it hardly departs from him.
 * `Luk 9:42` And as he was still coming, the demon threw him down and convulsed him. And Jesus rebuked the unclean *_spirit_*, healed the child, and delivered him back to his father.
-* `Luk 9:55` But he turned and rebuked them, and said, "You do not know of what manner of *_spirit_* you are.
-* `Luk 10:21` In that hour Jesus rejoiced in the *_Spirit_*, and said, "I thank you, O Father, Lord of heaven and earth, that you have hid these things from the wise and prudent and have revealed them to babies. Indeed, Father, for thus it seemed good in your sight.
+* `Luk 9:55` But he turned and rebuked them and said, "You do not know of what manner of *_spirit_* you are.
+* `Luk 10:21` In that hour Jesus rejoiced in the *_Spirit_* and said, "I thank you, O Father, Lord of heaven and earth, that you have hid these things from the wise and prudent and have revealed them to babies. Indeed, Father, for thus it seemed good in your sight.
 * `Luk 11:13` If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy *_Spirit_* to those who ask him?"
 * `Luk 11:24` "When the unclean *_spirit_* has gone out of a man, he walks through dry places seeking rest, and finding none, he says, 'I will return to my house where I came out.'
 * `Luk 12:10` And whoever speaks a word against the Son of man, he shall be forgiven, but to him who blasphemes against the Holy *_Spirit_*, he shall not be forgiven.
@@ -3551,7 +3551,7 @@ _4 verses containing SPLIT_
 * `Luk 8:4` And when many people were collected and had come to him out of every city, he *_spoke_* by a parable:
 * `Luk 9:11` And the people, when they knew it, followed him. And he received them and *_spoke_* to them about the kingdom of God and healed those who had need of healing.
 * `Luk 9:31` Who appeared in glory and *_spoke_* about his departure which he should accomplish at Jerusalem.
-* `Luk 11:14` And he was casting out a demon, and it was mute. And it came to pass when the demon had gone out, the mute *_spoke_*, and the people wondered.
+* `Luk 11:14` And he was casting out a demon, and it was mute. And it came to pass when the demon had gone out, that the mute *_spoke_*, and the people wondered.
 * `Luk 12:16` And he *_spoke_* a parable to them, saying, "The ground of a certain rich man brought forth plentifully.
 * `Luk 13:6` He also *_spoke_* this parable: "A certain man had a fig-tree planted in his vineyard, and he came and sought fruit on it, and found none.
 * `Luk 14:3` And Jesus, answering, *_spoke_* to the lawyers and Pharisees, saying, "Is it lawful to heal on the sabbath?"

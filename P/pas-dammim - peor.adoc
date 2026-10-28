@@ -790,16 +790,16 @@ _12 verses containing PASHUR_
 * `Luk 8:1` And it came to *_pass_* afterward, that he went throughout every city and village preaching and showing the glad tidings of the kingdom of God. And the twelve were with him,
 * `Luk 8:22` Now it came to *_pass_* on a certain day, that he went into a boat with his disciples, and he said to them, "Let us go over to the other side of the lake." And they launched forth.
 * `Luk 8:40` And it came to *_pass_* when Jesus had returned, that the people gladly received him, for they were all waiting for him.
-* `Luk 9:18` And it came to *_pass_*, as he was alone praying, his disciples were with him, and he asked them, saying, "Who do the people say that I am?"
-* `Luk 9:28` And it came to *_pass_*, about eight days after these sayings, he took Peter, John, and James and went up upon a mountain to pray.
-* `Luk 9:33` And it came to *_pass_*, as they departed from him, Peter said to Jesus, "Master, it is good for us to be here. Let us make three tabernacles: one for you, one for Moses, and one for Elijah," not knowing what he said.
-* `Luk 9:37` And it came to *_pass_*, that on the next day, when they had come down from the hill, many people met him.
-* `Luk 9:51` And it came to *_pass_*, when the time had come that he should be received up, he steadfastly set his face to go to Jerusalem,
-* `Luk 9:57` And it came to *_pass_*, that as they were going in the way, a certain man said to him, "Lord, I will follow you wherever you go."
-* `Luk 10:38` Now it came to *_pass_*, as they were going, he entered into a certain village. And a certain woman, named Martha, received him into her house.
-* `Luk 11:1` And it came to *_pass_*, that as he was praying in a certain place, when he ceased, one of his disciples said to him, "Lord, teach us to pray as John also taught his disciples."
-* `Luk 11:14` And he was casting out a demon, and it was mute. And it came to *_pass_* when the demon had gone out, the mute spoke, and the people wondered.
-* `Luk 11:27` And it came to *_pass_*, as he was speaking these things, a certain woman of the company lifted up her voice and said to him, "Blessed is the womb that bore you and the breasts which nourished you."
+* `Luk 9:18` And it came to *_pass_* as he was alone praying, that his disciples were with him, and he asked them, saying, "Who do the people say that I am?"
+* `Luk 9:28` And it came to *_pass_* about eight days after these sayings, that he took Peter, John, and James and went up upon a mountain to pray.
+* `Luk 9:33` And it came to *_pass_* as they departed from him, that Peter said to Jesus, "Master, it is good for us to be here. Let us make three tabernacles: one for you, one for Moses, and one for Elijah," not knowing what he said.
+* `Luk 9:37` And it came to *_pass_* on the next day, when they had come down from the hill, that many people met him.
+* `Luk 9:51` And it came to *_pass_* when the time had come that he should be received up, that he steadfastly set his face to go to Jerusalem
+* `Luk 9:57` And it came to *_pass_* as they were going in the way, that a certain man said to him, "Lord, I will follow you wherever you go."
+* `Luk 10:38` Now it came to *_pass_* as they were going, that he entered into a certain village. And a certain woman, named Martha, received him into her house.
+* `Luk 11:1` And it came to *_pass_* as he was praying in a certain place, that when he ceased, one of his disciples said to him, "Lord, teach us to pray as John also taught his disciples."
+* `Luk 11:14` And he was casting out a demon, and it was mute. And it came to *_pass_* when the demon had gone out, that the mute spoke, and the people wondered.
+* `Luk 11:27` And it came to *_pass_* as he was speaking these things, that a certain woman of the company lifted up her voice and said to him, "Blessed is the womb that bore you and the breasts which nourished you."
 * `Luk 11:42` "But woe to you, Pharisees! For you tithe mint, rue, and all manner of herbs, and *_pass_* over judgment and the love of God. These you ought to have done, and not to leave the others undone.
 * `Luk 12:55` And when you perceive the south wind blowing, you say, 'There will be heat,' and it comes to *_pass_*.
 * `Luk 14:1` And it came to *_pass_*, as he went into the house of one of the chief Pharisees to eat bread on the sabbath, that they watched him.
@@ -4463,10 +4463,10 @@ _2 verses containing PENURY_
 * `Luk 8:47` And when the woman saw that she was not hid, she came trembling, and falling down before him, she declared to him before all the *_people_* for what cause she had touched him and how she was healed immediately.
 * `Luk 9:11` And the *_people_*, when they knew it, followed him. And he received them and spoke to them about the kingdom of God and healed those who had need of healing.
 * `Luk 9:13` But he said to them, "You give them something to eat." And they said, "We have no more than five loaves and two fish, unless we should go and buy provisions for all this *_people_*."
-* `Luk 9:18` And it came to pass, as he was alone praying, his disciples were with him, and he asked them, saying, "Who do the *_people_* say that I am?"
-* `Luk 9:37` And it came to pass, that on the next day, when they had come down from the hill, many *_people_* met him.
-* `Luk 11:14` And he was casting out a demon, and it was mute. And it came to pass when the demon had gone out, the mute spoke, and the *_people_* wondered.
-* `Luk 11:29` And when the *_people_* were assembled in crowds, he began to say, "This is an evil generation. They seek a sign, and there shall no sign be given to it, but the sign of Jonah the prophet.
+* `Luk 9:18` And it came to pass as he was alone praying, that his disciples were with him, and he asked them, saying, "Who do the *_people_* say that I am?"
+* `Luk 9:37` And it came to pass on the next day, when they had come down from the hill, that many *_people_* met him.
+* `Luk 11:14` And he was casting out a demon, and it was mute. And it came to pass when the demon had gone out, that the mute spoke, and the *_people_* wondered.
+* `Luk 11:29` And when the *_people_* were assembled in crowds, he began to say, "This is an evil generation. They seek a sign, and there shall no sign be given to it except the sign of Jonah the prophet.
 * `Luk 12:1` In the mean time, when there was gathered an innumerable multitude of *_people_* so that they trod upon one another, he began to say to his disciples first of all, "Beware of the leaven of the Pharisees, which is hypocrisy.
 * `Luk 12:54` And he said also to the *_people_*, "When you see a cloud rising in the west, immediately you say, 'There comes a shower,' and it is so.
 * `Luk 13:14` And the ruler of the synagogue answered with indignation, because Jesus had healed on the sabbath, and said to the *_people_*, "There are six days in which men ought to work; therefore, come on those days and be healed, and not on the sabbath."

@@ -40,7 +40,7 @@ _11 verses containing JONADAB_
 * `Mth 12:40` For as '*_Jonah_* was three days and three nights in the belly of the great fish,' so shall the Son of man be three days and three nights in the heart of the earth.
 * `Mth 12:41` The men of Nineveh shall rise in judgment with this generation and condemn it because they repented at the preaching of *_Jonah_*, and behold, one greater than *_Jonah_* is here.
 * `Mth 16:4` A wicked and adulterous generation seeks for a sign, and no sign shall be given to it except the sign of the prophet *_Jonah_*." And he left them and departed.
-* `Luk 11:29` And when the people were assembled in crowds, he began to say, "This is an evil generation. They seek a sign, and there shall no sign be given to it, but the sign of *_Jonah_* the prophet.
+* `Luk 11:29` And when the people were assembled in crowds, he began to say, "This is an evil generation. They seek a sign, and there shall no sign be given to it except the sign of *_Jonah_* the prophet.
 * `Luk 11:30` For as *_Jonah_* was a sign to the Ninevites, so also the Son of man shall be to this generation.
 * `Luk 11:32` The men of Nineveh shall rise up in the judgment with this generation and shall condemn it. For they repented at the preaching of *_Jonah_*, and behold, someone greater than *_Jonah_* is here.
 * `Jhn 1:42` And he brought him to Jesus. And when Jesus beheld him, he said, "You are Simon the son of *_Jonah_*. You shall be called Cephas," (which is, by interpretation, a stone).
@@ -1139,7 +1139,7 @@ _61 verses containing JOURNEY_
 * `Deu 10:7` From there they *_journeyed_* to Gudgodah, and from Gudgodah to Jotbath, a land of rivers of waters.
 * `Jsh 9:17` And the children of Israel *_journeyed_* and came to their cities on the third day. Now their cities were Gibeon, Chephirah, Beeroth, and Kirjath-jearim.
 * `Jdg 17:8` And the man departed out of the city from Beth-lehem-judah to sojourn where he could find a place. And he came to mount Ephraim to the house of Micah as he *_journeyed_*.
-* `Luk 10:33` But a certain Samaritan, as he *_journeyed_*, came where he was, and when he saw him, he had compassion on him,
+* `Luk 10:33` But a certain Samaritan, as he *_journeyed_*, came where he was. And when he saw him, he had compassion on him
 * `Act 9:3` And as he *_journeyed_*, he came near Damascus, and suddenly there shined around him a light from heaven,
 * `Act 9:7` And the men who *_journeyed_* with him stood speechless, hearing a voice, but seeing no man.
 * `Act 26:13` At mid-day, O king, I saw in the way a light from heaven surpassing the brightness of the sun, shining around me and those who *_journeyed_* with me.
@@ -2622,7 +2622,7 @@ _62 verses containing JUDGED_
 * `Hos 13:10` I will be your king. Where is any other who may save you in all your cities, and your *_judges_* of whom you said, 'Give me a king and princes'?
 * `Zph 3:3` Her princes within her are roaring lions. Her *_judges_* are evening wolves. They do not gnaw the bones until the next day.
 * `Mth 12:27` And if I, by Beelzebub, cast out demons, by whom do your children expel them? Therefore, they shall be your *_judges_*.
-* `Luk 11:19` And if I by Beelzebub cast out demons, by whom do your sons cast them out? Therefore, they shall be your *_judges_*.
+* `Luk 11:19` And if I cast out demons by Beelzebub, by whom do your sons cast them out? Therefore, they shall be your *_judges_*.
 * `Jhn 5:22` For the Father *_judges_* no man, but has committed all judgment to the Son
 * `Jhn 8:50` And I do not seek my own glory. There is one who seeks and *_judges_*.
 * `Jhn 12:48` He who rejects me and does not receive my words has one who *_judges_* him. The word that I have spoken, the same shall judge him in the last day.

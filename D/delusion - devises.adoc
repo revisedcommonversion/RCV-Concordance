@@ -69,7 +69,7 @@ _1 verse containing DEMOLISH_
 * `Luk 7:33` For John the Baptist came neither eating bread nor drinking wine, and you say, 'He has a *_demon_*.'
 * `Luk 8:29` (For he had commanded the unclean spirit to come out of the man. For often it had caught him, and he was kept bound with chains and in fetters, and he broke the bonds and was driven by the *_demon_* into the wilderness.)
 * `Luk 9:42` And as he was still coming, the *_demon_* threw him down and convulsed him. And Jesus rebuked the unclean spirit, healed the child, and delivered him back to his father.
-* `Luk 11:14` And he was casting out a *_demon_*, and it was mute. And it came to pass when the *_demon_* had gone out, the mute spoke, and the people wondered.
+* `Luk 11:14` And he was casting out a *_demon_*, and it was mute. And it came to pass when the *_demon_* had gone out, that the mute spoke, and the people wondered.
 * `Jhn 7:20` The people answered and said, "You have a *_demon_*. Who seeks to kill you?"
 * `Jhn 8:48` Then the Jews answered and said to him, "Do we not say rightly that you are a Samaritan and have a *_demon_*?"
 * `Jhn 8:49` Jesus answered, "I do not have a *_demon_*. But I honor my Father, and you dishonor me.
@@ -122,8 +122,8 @@ _1 verse containing DEMONIACAL_
 * `Luk 10:17` And the seventy returned with joy, saying, "Lord, even the *_demons_* are subject to us through your name."
 * `Luk 11:15` But some of them said, "He casts out *_demons_* through Beelzebub, the chief of the *_demons_*."
 * `Luk 11:18` If Satan also is divided against himself, how shall his kingdom stand? For you say that I cast out *_demons_* through Beelzebub.
-* `Luk 11:19` And if I by Beelzebub cast out *_demons_*, by whom do your sons cast them out? Therefore, they shall be your judges.
-* `Luk 11:20` But if I with the finger of God cast out *_demons_*, no doubt the kingdom of God has come upon you.
+* `Luk 11:19` And if I cast out *_demons_* by Beelzebub, by whom do your sons cast them out? Therefore, they shall be your judges.
+* `Luk 11:20` But if I cast out *_demons_* with the finger of God, no doubt the kingdom of God has come upon you.
 * `Luk 13:32` And he said to them, "Go and tell that fox, 'Behold, I cast out *_demons_* and I do cures today and tomorrow, and on the third day I shall be perfected.
 * `1Co 10:20` But I say, that the things which the Gentiles sacrifice, "they sacrifice to *_demons_* and not to God," and I do not wish that you should have fellowship with *_demons_*.
 * `1Co 10:21` You cannot drink the cup of the Lord and the cup of *_demons_*. You cannot be partakers of the Lord's table and of the table of *_demons_*.
@@ -645,7 +645,7 @@ _173 verses containing DEPART_
 * `Luk 8:35` Then they went out to see what was done. And they came to Jesus and found the man out of whom the demons had *_departed_*, sitting at the feet of Jesus, clothed and in his right mind, and they were afraid.
 * `Luk 8:38` Now the man out of whom the demons had *_departed_* implored him that he might be with him. But Jesus sent him away, saying,
 * `Luk 9:6` And they *_departed_* and went through the towns, preaching the gospel and healing everywhere.
-* `Luk 9:33` And it came to pass, as they *_departed_* from him, Peter said to Jesus, "Master, it is good for us to be here. Let us make three tabernacles: one for you, one for Moses, and one for Elijah," not knowing what he said.
+* `Luk 9:33` And it came to pass as they *_departed_* from him, that Peter said to Jesus, "Master, it is good for us to be here. Let us make three tabernacles: one for you, one for Moses, and one for Elijah," not knowing what he said.
 * `Luk 10:30` And Jesus, answering, said, "A certain man went down from Jerusalem to Jericho and fell among robbers who stripped him of his clothing, wounded him, and *_departed_*, leaving him half dead.
 * `Luk 10:35` And on the next day, when he *_departed_*, he took out two denarii and gave them to the host and said to him, 'Take care of him. And whatever more you spend, when I come back I will repay you.'
 * `Luk 24:12` Then Peter arose and ran to the sepulcher, and stooping down, he beheld the linen cloths laid by themselves, and *_departed_*, wondering in himself at that which had come to pass.
@@ -1472,7 +1472,7 @@ _5 verses containing DESIROUS_
 * `Mrk 6:32` And they departed into a *_desolate_* place in a boat privately.
 * `Mrk 6:35` And when the day was now far spent, his disciples came to him, and said, "This is a *_desolate_* place and now the time is far passed.
 * `Luk 4:42` And when it was day, he departed and went into a *_desolate_* place. And the people sought him, came to him, and wanted to keep him so that he would not depart from them.
-* `Luk 9:10` And the apostles, when they had returned, told him all that they had done. And he took them and went aside privately into a *_desolate_* place, belonging to the city called Bethsaida.
+* `Luk 9:10` And the apostles, when they had returned, told him all that they had done. And he took them and went aside privately into a *_desolate_* place belonging to the city called Bethsaida.
 * `Luk 9:12` And when the day began to decline, the twelve came and said to him, "Send the multitude away so that they may go into the towns and country around and lodge and get food, for we are here in a *_desolate_* place."
 * `Luk 13:35` Behold, your house is left to you *_desolate_*. And truly I say to you, you shall not see me until the time comes when you say, 'Blessed is he who comes in the name of the Lord.'"
 * `Act 1:20` "For it is written in the book of Psalms, 'Let his habitation be *_desolate_*, and let no man dwell in it,' and, 'Let another take his office.'

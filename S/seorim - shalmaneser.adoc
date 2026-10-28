@@ -1573,7 +1573,7 @@ _467 verses containing SERVANTS_
 * `Mth 6:24` "No man can *_serve_* two masters, for either he will hate one and love the other, or else he will hold to one and despise the other. You cannot *_serve_* God and mammon.
 * `Luk 1:74` That he would grant to us, that we, being delivered out of the hand of our enemies, might *_serve_* him without fear
 * `Luk 4:8` And Jesus answered and said to him, "Get behind me, Satan, for it is written, 'You shall worship the Lord your God, and you shall *_serve_* him only.'"
-* `Luk 10:40` But Martha was encumbered with much serving and came to him, and said, "Lord, do you not care that my sister has left me to *_serve_* alone? Bid her therefore to help me."
+* `Luk 10:40` But Martha was encumbered with much serving and came to him and said, "Lord, do you not care that my sister has left me to *_serve_* alone? Bid her therefore to help me."
 * `Luk 12:37` Blessed are those servants whom the lord finds watching when he comes. Truly I say to you, that he will gird himself, make them to sit down to eat, and will come forth and *_serve_* them.
 * `Luk 16:13` No servant can *_serve_* two masters. For either he will hate one and love the other, or else he will hold to one and despise the other. You cannot *_serve_* God and mammon."
 * `Luk 17:8` Would he not rather say to him, 'Make ready with which I may have supper, gird yourself, and *_serve_* me until I have eaten and drank, and afterward, you shall eat and drink'?
@@ -1842,7 +1842,7 @@ _12 verses containing SERVILE_
 
 * `Exo 14:5` And it was told to the king of Egypt that the people fled. And the heart of Pharaoh and of his servants was turned against the people, and they said, "Why have we done this that we have let Israel go from *_serving_* us?"
 * `Deu 15:18` "It shall not seem hard to you when you send him away free from you, for he has been of double the worth of a hired servant to you in *_serving_* you six years. And the LORD your God shall bless you in all that you do.
-* `Luk 10:40` But Martha was encumbered with much *_serving_* and came to him, and said, "Lord, do you not care that my sister has left me to serve alone? Bid her therefore to help me."
+* `Luk 10:40` But Martha was encumbered with much *_serving_* and came to him and said, "Lord, do you not care that my sister has left me to serve alone? Bid her therefore to help me."
 * `Act 20:19` *_Serving_* the Lord with all humility of mind and with many tears and temptations which befell me by the lying in wait of the Jews,
 * `Act 26:7` To which promise our twelve tribes, assiduously *_serving_* God day and night, hope to come, for which hope's sake, king Agrippa, I am accused by the Jews.
 * `Rom 12:11` Do not be slothful in diligence. Be fervent in spirit, *_serving_* the Lord.
@@ -2449,10 +2449,10 @@ _2 verses containing SERVITUDE_
 * `Luk 4:18` "The Spirit of the Lord is upon me because he has anointed me to preach the gospel to the poor. He has sent me to heal the broken-hearted, to preach deliverance to the captives, and recovering of sight to the blind, to *_set_* at liberty those who are bruised,
 * `Luk 7:8` For I also am a man *_set_* under authority and have under me soldiers. And I say to one, 'Go,' and he goes, and to another, 'Come,' and he comes, and to my servant, 'Do this,' and he does it."
 * `Luk 9:16` Then he took the five loaves and the two fish, and looking up to heaven, he blessed them, broke them, and gave them to the disciples to *_set_* before the multitude.
-* `Luk 9:47` And Jesus perceiving the thought of their heart, took a child and *_set_* him by him,
-* `Luk 9:51` And it came to pass, when the time had come that he should be received up, he steadfastly *_set_* his face to go to Jerusalem,
+* `Luk 9:47` And Jesus, perceiving the thought of their heart, took a child and *_set_* him by him.
+* `Luk 9:51` And it came to pass when the time had come that he should be received up, that he steadfastly *_set_* his face to go to Jerusalem
 * `Luk 10:8` And into whatever city you enter and they receive you, eat such things as are *_set_* before you.
-* `Luk 10:34` And went to him and bound up his wounds, pouring in oil and wine, and *_set_* him on his own beast, brought him to an inn, and took care of him.
+* `Luk 10:34` And went to him and bound up his wounds, pouring in oil and wine. Then he *_set_* him on his own beast, brought him to an inn, and took care of him.
 * `Luk 11:6` For a friend of mine in his journey has come to me and I have nothing to *_set_* before him,'
 * `Luk 13:12` And when Jesus saw her, he called her to him, and said to her, "Woman, you are *_set_* free from your infirmity."
 * `Luk 19:35` Then they brought him to Jesus, cast their garments upon the colt, and *_set_* Jesus upon him.
@@ -3668,7 +3668,7 @@ _1 verse containing SHAHAZIMAH_
 * `Mth 10:14` And whoever does not receive you or hear your words, when you depart from that house or city, *_shake_* off the dust from your feet.
 * `Mrk 6:11` And whoever does not receive you nor hear you, when you depart from there, *_shake_* off the dust under your feet for a testimony against them. Truly I say to you, it shall be more tolerable for Sodom and Gomorrah on the day of judgment than for that city."
 * `Luk 6:48` He is like a man who built a house and dug deep and laid the foundation on a rock, and when the flood arose, the stream beat vehemently upon that house and could not *_shake_* it, for it was founded upon a rock.
-* `Luk 9:5` And whoever will not receive you, when you go out of that city, *_shake_* off the very dust from your feet for a testimony against them."
+* `Luk 9:5` And whoever will not receive you, when you go out of that city, *_shake_* off the very dust from your feet as a testimony against them."
 * `Heb 12:26` His voice then shook the earth, but now he has promised, saying, "Yet once more I do not *_shake_* the earth only, but also heaven."
 
 _37 verses containing SHAKE_

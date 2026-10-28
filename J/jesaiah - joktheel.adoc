@@ -504,22 +504,22 @@ _1 verse containing JESURUN_
 * `Luk 8:45` And *_Jesus_* said, "Who touched me?" When all denied, Peter, and those who were with him, said, "Master, the multitude throngs you and presses you, and you say, 'Who touched me?'"
 * `Luk 8:46` And *_Jesus_* said, "Somebody has touched me, for I perceive that power has gone out of me."
 * `Luk 8:50` But when *_Jesus_* heard it, he answered him, saying, "Do not fear. Only believe, and she shall be healed."
-* `Luk 9:33` And it came to pass, as they departed from him, Peter said to *_Jesus_*, "Master, it is good for us to be here. Let us make three tabernacles: one for you, one for Moses, and one for Elijah," not knowing what he said.
+* `Luk 9:33` And it came to pass as they departed from him, that Peter said to *_Jesus_*, "Master, it is good for us to be here. Let us make three tabernacles: one for you, one for Moses, and one for Elijah," not knowing what he said.
 * `Luk 9:36` And when the voice was past, *_Jesus_* was found alone. And they kept it close and told no man in those days any of those things which they had seen.
 * `Luk 9:41` And *_Jesus_*, answering, said, "O faithless and perverse generation, how long shall I be with you and bear with you? Bring your son here."
 * `Luk 9:42` And as he was still coming, the demon threw him down and convulsed him. And *_Jesus_* rebuked the unclean spirit, healed the child, and delivered him back to his father.
 * `Luk 9:43` And they were all amazed at the mighty power of God. But while they were all wondering at all things which *_Jesus_* did, he said to his disciples,
-* `Luk 9:47` And *_Jesus_* perceiving the thought of their heart, took a child and set him by him,
+* `Luk 9:47` And *_Jesus_*, perceiving the thought of their heart, took a child and set him by him.
 * `Luk 9:50` And *_Jesus_* said to him, "Do not forbid him, for he who is not against us is for us."
 * `Luk 9:58` And *_Jesus_* said to him, "Foxes have holes and birds of the air have nests, but the Son of man has nowhere to lay his head."
 * `Luk 9:60` *_Jesus_* said to him, "Let the dead bury their dead, but go and preach the kingdom of God."
 * `Luk 9:62` And *_Jesus_* said to him, "No man having put his hand to the plow and looking back is fit for the kingdom of God."
-* `Luk 10:21` In that hour *_Jesus_* rejoiced in the Spirit, and said, "I thank you, O Father, Lord of heaven and earth, that you have hid these things from the wise and prudent and have revealed them to babies. Indeed, Father, for thus it seemed good in your sight.
+* `Luk 10:21` In that hour *_Jesus_* rejoiced in the Spirit and said, "I thank you, O Father, Lord of heaven and earth, that you have hid these things from the wise and prudent and have revealed them to babies. Indeed, Father, for thus it seemed good in your sight.
 * `Luk 10:29` But he, willing to justify himself, said to *_Jesus_*, "And who is my neighbor?"
 * `Luk 10:30` And *_Jesus_*, answering, said, "A certain man went down from Jerusalem to Jericho and fell among robbers who stripped him of his clothing, wounded him, and departed, leaving him half dead.
-* `Luk 10:37` And he said, "He who showed mercy to him." Then *_Jesus_* said to him, "Go, and do likewise."
+* `Luk 10:37` And he said, "He who showed mercy to him." Then *_Jesus_* said to him, "Go and do likewise."
 * `Luk 10:39` And she had a sister called Mary, who also sat at *_Jesus_*' feet and heard his word.
-* `Luk 10:41` And *_Jesus_* answered, and said to her, "Martha, Martha, you are anxious and troubled about many things.
+* `Luk 10:41` And *_Jesus_* answered and said to her, "Martha, Martha, you are anxious and troubled about many things.
 * `Luk 13:2` And *_Jesus_*, answering, said to them, "Do you suppose that these Galileans were sinners above all the Galileans because they suffered such things?
 * `Luk 13:12` And when *_Jesus_* saw her, he called her to him, and said to her, "Woman, you are set free from your infirmity."
 * `Luk 13:14` And the ruler of the synagogue answered with indignation, because *_Jesus_* had healed on the sabbath, and said to the people, "There are six days in which men ought to work; therefore, come on those days and be healed, and not on the sabbath."
@@ -3211,13 +3211,13 @@ _27 verses containing JOHANAN_
 * `Luk 7:29` And all the people and the tax collectors who heard him justified God, being baptized with the baptism of *_John_*.
 * `Luk 7:33` For *_John_* the Baptist came neither eating bread nor drinking wine, and you say, 'He has a demon.'
 * `Luk 8:51` And when he came into the house, he allowed no man to go in except Peter, James, *_John_*, and the father and the mother of the girl.
-* `Luk 9:7` Now Herod the tetrarch heard of all that was done by him. And he was perplexed, because it was said by some that *_John_* had risen from the dead,
+* `Luk 9:7` Now Herod the tetrarch heard of all that was done by him. And he was perplexed because it was said by some that *_John_* had risen from the dead,
 * `Luk 9:9` And Herod said, "I have beheaded *_John_*, but who is this of whom I hear such things?" And he desired to see him.
 * `Luk 9:19` They, answering, said, "'*_John_* the Baptist,' but some say, 'Elijah,' and others say, 'One of the ancient prophets has risen again.'"
-* `Luk 9:28` And it came to pass, about eight days after these sayings, he took Peter, *_John_*, and James and went up upon a mountain to pray.
+* `Luk 9:28` And it came to pass about eight days after these sayings, that he took Peter, *_John_*, and James and went up upon a mountain to pray.
 * `Luk 9:49` And *_John_* answered and said, "Master, we saw someone casting out demons in your name and we tried to stop him because he does not follow with us."
 * `Luk 9:54` And when his disciples, James and *_John_*, saw this, they said, "Lord, do you wish that we command fire to come down from heaven and consume them, even as Elijah did?"
-* `Luk 11:1` And it came to pass, that as he was praying in a certain place, when he ceased, one of his disciples said to him, "Lord, teach us to pray as *_John_* also taught his disciples."
+* `Luk 11:1` And it came to pass as he was praying in a certain place, that when he ceased, one of his disciples said to him, "Lord, teach us to pray as *_John_* also taught his disciples."
 * `Luk 16:16` "The law and the prophets were until *_John_*. Since that time the kingdom of God is preached, and every man presses into it.
 * `Luk 20:4` The baptism of *_John_*, was it from heaven, or from men?"
 * `Luk 20:6` But if we say, 'From men,' all the people will stone us, for they are persuaded that *_John_* was a prophet."

@@ -447,8 +447,8 @@ _119 verses containing BLESS_
 * `Luk 6:22` *_Blessed_* are you when men hate you and when they separate you from their company, reproach you, and cast out your name as evil on account of the Son of man.
 * `Luk 7:23` And *_blessed_* is he to whom I shall not be a stumbling-block."
 * `Luk 9:16` Then he took the five loaves and the two fish, and looking up to heaven, he *_blessed_* them, broke them, and gave them to the disciples to set before the multitude.
-* `Luk 10:23` And he turned himself to his disciples, and said privately, "*_Blessed_* are the eyes which see the things that you see.
-* `Luk 11:27` And it came to pass, as he was speaking these things, a certain woman of the company lifted up her voice and said to him, "*_Blessed_* is the womb that bore you and the breasts which nourished you."
+* `Luk 10:23` And he turned himself to his disciples and said privately, "*_Blessed_* are the eyes which see the things that you see.
+* `Luk 11:27` And it came to pass as he was speaking these things, that a certain woman of the company lifted up her voice and said to him, "*_Blessed_* is the womb that bore you and the breasts which nourished you."
 * `Luk 11:28` But he said, "Yes, but rather *_blessed_* are those who hear the word of God and keep it."
 * `Luk 12:37` *_Blessed_* are those servants whom the lord finds watching when he comes. Truly I say to you, that he will gird himself, make them to sit down to eat, and will come forth and serve them.
 * `Luk 12:38` And if he comes in the second or in the third watch and finds them in this manner, *_blessed_* are those servants.
@@ -2844,7 +2844,7 @@ _85 verses containing BORDERS_
 * `Luk 4:22` And all *_bore_* him testimony and wondered at the gracious words which proceeded out of his mouth. And they said, "Is this not Joseph's son?"
 * `Luk 7:14` And he came and touched the bier. And those who *_bore_* him stood still. And he said, "Young man, I say to you, arise."
 * `Luk 8:8` And others fell on good ground, sprang up, and *_bore_* fruit one hundred-fold." And when he had said these things, he cried, "He who has ears to hear, let him hear."
-* `Luk 11:27` And it came to pass, as he was speaking these things, a certain woman of the company lifted up her voice and said to him, "Blessed is the womb that *_bore_* you and the breasts which nourished you."
+* `Luk 11:27` And it came to pass as he was speaking these things, that a certain woman of the company lifted up her voice and said to him, "Blessed is the womb that *_bore_* you and the breasts which nourished you."
 * `Luk 23:29` For behold, the days are coming in which they shall say, 'Blessed are the barren, the wombs that never *_bore_*, and the breasts which never nourished infants.'
 * `Jhn 1:32` And John *_bore_* testimony, saying, "I saw the Spirit descending from heaven like a dove, and it stayed upon him.
 * `Jhn 1:34` And I saw and *_bore_* testimony that this is the Son of God."
@@ -3806,7 +3806,7 @@ _42 verses containing BOUGHT_
 * `Mrk 15:1` And immediately in the morning the chief priests held a consultation with the elders, scribes, and the whole council, and *_bound_* Jesus, carried him away, and delivered him to Pilate.
 * `Mrk 15:7` And there was one named Barabbas, who lay *_bound_* with those who had made insurrection with him, who had committed murder in the insurrection.
 * `Luk 8:29` (For he had commanded the unclean spirit to come out of the man. For often it had caught him, and he was kept *_bound_* with chains and in fetters, and he broke the bonds and was driven by the demon into the wilderness.)
-* `Luk 10:34` And went to him and *_bound_* up his wounds, pouring in oil and wine, and set him on his own beast, brought him to an inn, and took care of him.
+* `Luk 10:34` And went to him and *_bound_* up his wounds, pouring in oil and wine. Then he set him on his own beast, brought him to an inn, and took care of him.
 * `Luk 13:16` And ought this woman, being a daughter of Abraham, whom Satan has *_bound_* these eighteen years, not be released from this bond on the Sabbath?"
 * `Jhn 11:44` And he who was dead came forth, *_bound_* hand and foot with grave-clothes, and his face was wrapped with a cloth. Jesus says to them, "Unbind him and let him go."
 * `Jhn 18:12` Then the band, the captain, and officers of the Jews took Jesus, *_bound_* him,

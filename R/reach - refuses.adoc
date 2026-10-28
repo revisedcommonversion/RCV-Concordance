@@ -758,7 +758,7 @@ _45 verses containing REBUKE_
 * `Luk 4:39` And he stood over her and *_rebuked_* the fever, and it left her. And immediately she arose and ministered to them.
 * `Luk 8:24` And they came to him and awoke him, saying, "Master, master, we perish." Then he arose and *_rebuked_* the wind and the raging of the water. Then they ceased, and there was a calm.
 * `Luk 9:42` And as he was still coming, the demon threw him down and convulsed him. And Jesus *_rebuked_* the unclean spirit, healed the child, and delivered him back to his father.
-* `Luk 9:55` But he turned and *_rebuked_* them, and said, "You do not know of what manner of spirit you are.
+* `Luk 9:55` But he turned and *_rebuked_* them and said, "You do not know of what manner of spirit you are.
 * `Luk 18:15` And they also brought infants to him so that he might touch them. But when his disciples saw it, they *_rebuked_* them.
 * `Luk 18:39` And those who went before *_rebuked_* him so that he would hold his peace. But he cried so much the more: "Son of David, have mercy on me."
 * `Luk 23:40` But the other, answering, *_rebuked_* him, saying, "Do you not fear God, seeing you are in the same condemnation?
@@ -885,10 +885,10 @@ _3 verses containing RECEIPT_
 * `Mrk 15:23` And they gave him to drink wine mingled with myrrh, but he did not *_receive_* it.
 * `Luk 6:34` And if you lend to those from whom you hope to *_receive_*, what thanks do you have? For sinners also lend to sinners to *_receive_* as much in return.
 * `Luk 8:13` Those on the rock are those who, when they hear, *_receive_* the word with joy. But these have no root, who for a while believe and in time of temptation fall away.
-* `Luk 9:5` And whoever will not *_receive_* you, when you go out of that city, shake off the very dust from your feet for a testimony against them."
+* `Luk 9:5` And whoever will not *_receive_* you, when you go out of that city, shake off the very dust from your feet as a testimony against them."
 * `Luk 9:53` And they did not *_receive_* him because he was apparently going to Jerusalem.
 * `Luk 10:8` And into whatever city you enter and they *_receive_* you, eat such things as are set before you.
-* `Luk 10:10` But into whatever city you enter and they do not *_receive_* you, go out into the streets of the same, and say,
+* `Luk 10:10` But into whatever city you enter and they do not *_receive_* you, go out into the streets of the same and say,
 * `Luk 16:4` I have resolved what to do, so that when I am removed from the stewardship, they may *_receive_* me into their houses.'
 * `Luk 16:9` And I say to you, make for yourselves friends of the mammon of unrighteousness, so that when you fail, they may *_receive_* you into everlasting habitations.
 * `Luk 18:17` Truly I say to you, whoever does not *_receive_* the kingdom of God as a little child shall in no way enter into it."
@@ -1042,8 +1042,8 @@ _178 verses containing RECEIVE_
 * `Luk 6:24` But woe to you who are rich! For you have *_received_* your consolation.
 * `Luk 8:40` And it came to pass when Jesus had returned, that the people gladly *_received_* him, for they were all waiting for him.
 * `Luk 9:11` And the people, when they knew it, followed him. And he *_received_* them and spoke to them about the kingdom of God and healed those who had need of healing.
-* `Luk 9:51` And it came to pass, when the time had come that he should be *_received_* up, he steadfastly set his face to go to Jerusalem,
-* `Luk 10:38` Now it came to pass, as they were going, he entered into a certain village. And a certain woman, named Martha, *_received_* him into her house.
+* `Luk 9:51` And it came to pass when the time had come that he should be *_received_* up, that he steadfastly set his face to go to Jerusalem
+* `Luk 10:38` Now it came to pass as they were going, that he entered into a certain village. And a certain woman, named Martha, *_received_* him into her house.
 * `Luk 15:27` And he said to him, 'Your brother has come, and your father has killed the fattened calf because he has *_received_* him in health.'
 * `Luk 16:25` But Abraham said, 'Son, remember that in your lifetime you *_received_* your good things, and Lazarus, in like manner, evil things. But now he is comforted and you are tormented.
 * `Luk 18:43` And immediately he *_received_* his sight and followed him, glorifying God. And when they saw it, all the people gave praise to God.
@@ -1162,7 +1162,7 @@ _1 verse containing RECEIVER_
 * `Mth 13:23` But he who *_receives_* seed into the good ground is he who hears the word and understands it, who also bears fruit and brings forth, some one hundred-fold, some sixty, some thirty."
 * `Mth 18:5` And whoever *_receives_* one such little child in my name, *_receives_* me.
 * `Mrk 9:37` "Whoever *_receives_* one of such children in my name *_receives_* me, and whoever *_receives_* me does not receive me, but him who sent me."
-* `Luk 9:48` And said to them, "Whoever *_receives_* this child in my name *_receives_* me, and whoever *_receives_* me *_receives_* him who sent me. For he who is least among you all, the same shall be great."
+* `Luk 9:48` And he said to them, "Whoever *_receives_* this child in my name *_receives_* me, and whoever *_receives_* me *_receives_* him who sent me. For he who is least among you all, the same shall be great."
 * `Luk 11:10` For everyone who asks, *_receives_*, and he who seeks, finds, and to him who knocks, the door shall be opened.
 * `Luk 15:2` And the Pharisees and scribes murmured, saying, "This man *_receives_* sinners and eats with them."
 * `Jhn 3:32` And what he has seen and heard, he testifies, and no man *_receives_* his testimony.
