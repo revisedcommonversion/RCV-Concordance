@@ -3109,12 +3109,12 @@ _3 verses containing HOURS_
 * `Luk 11:17` But he, knowing their thoughts, said to them, "Every kingdom divided against itself is brought to desolation, and a *_house_* divided against a *_house_* falls.
 * `Luk 11:24` "When the unclean spirit has gone out of a man, he walks through dry places seeking rest, and finding none, he says, 'I will return to my *_house_* where I came out.'
 * `Luk 12:3` Therefore, whatever you have spoken in darkness shall be heard in the light, and that which you have spoken in the ear in inner rooms shall be proclaimed upon the *_house_*-tops.
-* `Luk 12:24` Consider the ravens: they neither sow nor reap, which neither have store-*_house_*, nor barn, and God feeds them. How much more are you better than the birds?
+* `Luk 12:24` Consider the ravens: they neither sow nor reap, which neither have store-*_house_* nor barn, and God feeds them. How much more are you better than the birds?
 * `Luk 12:39` "And know this, that if the master of the *_house_* knew at what hour the thief would come, he would watch and not allow his *_house_* to be broken through.
 * `Luk 12:52` For from now on there will be five in one *_house_* divided: three against two and two against three.
 * `Luk 13:25` When once the master of the *_house_* has risen and shut the door, and you begin to stand outside and to knock at the door, saying, 'Lord, Lord, open to us,' he will answer and say to you, 'I do not know where you are from.'
 * `Luk 13:35` Behold, your *_house_* is left to you desolate. And truly I say to you, you shall not see me until the time comes when you say, 'Blessed is he who comes in the name of the Lord.'"
-* `Luk 14:1` And it came to pass, as he went into the *_house_* of one of the chief Pharisees to eat bread on the sabbath, that they watched him.
+* `Luk 14:1` And it came to pass as he went into the *_house_* of one of the chief Pharisees to eat bread on the sabbath, that they watched him.
 * `Luk 14:21` So that servant came and told his lord these things. Then the master of the *_house_* being angry, said to his servant, 'Go out quickly into the streets and lanes of the city and bring in here the poor, the maimed, the lame, and the blind.'
 * `Luk 14:23` And the lord said to the servant, 'Go out into the highways and hedges and compel them to come in so that my *_house_* may be filled.
 * `Luk 15:8` "Or what woman having ten pieces of silver, if she loses one piece, does not light a candle, sweep the *_house_*, and diligently seek until she finds it?
@@ -3813,9 +3813,10 @@ _1 verse containing HOUSETOP_
 * `Luk 11:13` If you then, being evil, know *_how_* to give good gifts to your children, *_how_* much more will your heavenly Father give the Holy Spirit to those who ask him?"
 * `Luk 11:18` If Satan also is divided against himself, *_how_* shall his kingdom stand? For you say that I cast out demons through Beelzebub.
 * `Luk 12:11` And when they bring you to the synagogues and before magistrates and powers, do not be solicitous *_how_* or what thing you shall answer or what you shall say.
-* `Luk 12:24` Consider the ravens: they neither sow nor reap, which neither have store-house, nor barn, and God feeds them. *_How_* much more are you better than the birds?
+* `Luk 12:24` Consider the ravens: they neither sow nor reap, which neither have store-house nor barn, and God feeds them. *_How_* much more are you better than the birds?
 * `Luk 12:27` Consider the lilies, *_how_* they grow: they do not toil, they do not spin, and yet I say to you, that Solomon in all his glory was not arrayed like one of these.
 * `Luk 12:28` If then God thus clothes the grass, which is today in the field and tomorrow is cast into the oven, *_how_* much more will he clothe you, O you of little faith?
+* `Luk 12:49` "I have come to send fire on the earth, and *_how_* I wish that it had already been kindled!
 * `Luk 12:50` But I have a baptism to be baptized with, and *_how_* I am distressed until it is accomplished!
 * `Luk 12:56` You hypocrites. You can discern the face of the sky and of the earth, but *_how_* is it that you do not discern this time?
 * `Luk 13:34` O Jerusalem, Jerusalem, that kills the prophets and stones those who are sent to you! *_How_* often I would have gathered your children as a hen gathers her brood under her wings, and you would not!
@@ -3924,7 +3925,7 @@ _1 verse containing HOUSETOP_
 * `Rev 3:3` Remember therefore *_how_* you have received and heard. Keep it, and repent. If therefore you shall not watch, I will come upon you as a thief, and you shall not know what hour I will come upon you.
 * `Rev 6:10` And they cried with a loud voice, saying, "*_How_* long, O Lord, holy and true, do you not judge and avenge our blood on those who dwell on the earth?"
 
-_455 verses containing HOW_
+_456 verses containing HOW_
 
 == HOWEVER
 

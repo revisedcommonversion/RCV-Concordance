@@ -1181,7 +1181,7 @@ _1 verse containing SUPHAH_
 == SUPPER
 
 * `Mrk 6:21` And when a convenient day had come, Herod, on his birthday, made a *_supper_* for his lords, high captains, and chief men of Galilee.
-* `Luk 14:12` Then he also said to him who invited him, "When you make a dinner or a *_supper_*, do not call your friends, nor your brothers, neither your kinsmen, nor your rich neighbors, lest they also invite you again and a recompense be made to you.
+* `Luk 14:12` Then he also said to him who invited him, "When you make a dinner or a *_supper_*, do not call your friends, your brothers, your kinsmen, nor your rich neighbors, lest they also invite you again and a recompense be made to you.
 * `Luk 14:16` Then he said to him, "A certain man made a great *_supper_*, invited many,
 * `Luk 14:17` And sent his servant at *_supper_*-time to say to those who were invited, 'Come, for all things are now ready.'
 * `Luk 14:24` For I say to you, that none of those men who were invited shall taste my *_supper_*.'"
