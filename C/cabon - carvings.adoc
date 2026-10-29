@@ -942,11 +942,11 @@ _183 verses containing CALL_
 * `Luk 9:10` And the apostles, when they had returned, told him all that they had done. And he took them and went aside privately into a desolate place belonging to the city *_called_* Bethsaida.
 * `Luk 10:39` And she had a sister *_called_* Mary, who also sat at Jesus' feet and heard his word.
 * `Luk 13:12` And when Jesus saw her, he *_called_* her to him and said to her, "Woman, you are set free from your infirmity."
-* `Luk 15:19` And am no longer worthy to be *_called_* your son. Make me as one of your hired servants."'
+* `Luk 15:19` And am no longer worthy to be *_called_* your son. Make me like one of your hired servants."'
 * `Luk 15:21` And the son said to him, 'Father, I have sinned against heaven and in your sight and am no longer worthy to be *_called_* your son.'
 * `Luk 15:26` And he *_called_* one of the servants and asked what these things meant.
 * `Luk 16:2` And he *_called_* him and said to him, 'How is it that I hear this of you? Give an account of your stewardship, for you may no longer be steward.'
-* `Luk 16:5` So he *_called_* each of his lord's debtors, and said to the first, 'How much do you owe to my lord?'
+* `Luk 16:5` So he *_called_* each of his lord's debtors. And he said to the first, 'How much do you owe to my lord?'
 * `Luk 18:16` But Jesus *_called_* them to him, and said, "Allow little children to come to me and do not forbid them, for of such is the kingdom of God.
 * `Luk 19:13` And he *_called_* his ten servants and delivered to them ten minas, and said to them, 'Occupy until I come.'
 * `Luk 19:15` And it came to pass, that when he had returned, having received the kingdom, he commanded these servants to be *_called_* to him, to whom he had given the money, so that he might know how much every man had gained by trading.
@@ -2907,13 +2907,13 @@ _25 verses containing CALVES_
 * `Luk 14:1` And it *_came_* to pass as he went into the house of one of the chief Pharisees to eat bread on the sabbath, that they watched him.
 * `Luk 14:21` So that servant *_came_* and told his lord these things. Then the master of the house being angry, said to his servant, 'Go out quickly into the streets and lanes of the city and bring in here the poor, the maimed, the lame, and the blind.'
 * `Luk 15:17` And when he *_came_* to himself, he said, 'How many hired servants of my father have bread enough to spare, and I am perishing with hunger!
-* `Luk 15:20` And he arose and *_came_* to his father. But when he was yet a great way off, his father saw him, had compassion, ran and fell on his neck, and kissed him.
+* `Luk 15:20` And he arose and *_came_* to his father. But when he was still a great way off, his father saw him, had compassion, ran and fell on his neck, and kissed him.
 * `Luk 15:25` "Now his elder son was in the field, and as he *_came_* and drew near to the house, he heard music and dancing.
 * `Luk 15:28` And he was angry and would not go in. Therefore, his father *_came_* out and entreated him.
 * `Luk 16:21` And desiring to be fed with the crumbs which fell from the rich man's table. Moreover, the dogs *_came_* and licked his sores.
 * `Luk 16:22` And it *_came_* to pass, that the beggar died and was carried by angels into Abraham's bosom. The rich man also died and was buried.
 * `Luk 17:11` And it *_came_* to pass as he went to Jerusalem, that he passed through the midst of Samaria and Galilee.
-* `Luk 17:14` And when he saw them, he said to them, "Go, show yourselves to the priests." And it *_came_* to pass, that as they were going, they were cleansed.
+* `Luk 17:14` And when he saw them, he said to them, "Go, show yourselves to the priests." And it *_came_* to pass as they were going, that they were cleansed.
 * `Luk 17:27` They ate, they drank, they married wives, and they were given in marriage until the day that Noah entered into the ark, and the flood *_came_* and destroyed them all.
 * `Luk 18:3` And there was a widow in that city, and she *_came_* to him, saying, 'Avenge me of my adversary.'
 * `Luk 18:35` And it *_came_* to pass, that as he had come near to Jericho, a certain blind man sat by the wayside begging.
@@ -3573,7 +3573,7 @@ _7 verses containing CAMPS_
 * `Luk 12:25` And which of you by solicitude *_can_* add to his stature one cubit?
 * `Luk 12:56` You hypocrites. You *_can_* discern the face of the sky and of the earth, but how is it that you do not discern this time?
 * `Luk 16:13` No servant *_can_* serve two masters. For either he will hate one and love the other, or else he will hold to one and despise the other. You cannot serve God and mammon."
-* `Luk 16:26` And besides all this, between us and you there is a great gulf fixed, so that those who would pass from here to you cannot, neither *_can_* they pass to us who would come from there.'
+* `Luk 16:26` And besides all this, between us and you a great gulf has been fixed, so that those who would pass from here to you cannot, neither *_can_* they pass to us who would come from there.'
 * `Luk 18:26` And those who heard it, said, "Who then *_can_* be saved?"
 * `Luk 20:36` Neither *_can_* they die anymore, because they are equal to the angels and are the children of God, being the children of the resurrection.
 * `Jhn 1:46` And Nathanael said to him, "*_Can_* any good thing come out of Nazareth?" Philip says to him, "Come and see."
@@ -4055,7 +4055,7 @@ _1 verse containing CANNEH_
 * `Luk 14:33` So likewise, whoever he is of you who does not forsake all that he has, he *_cannot_* be my disciple.
 * `Luk 16:3` Then the steward said within himself, 'What shall I do? For my lord takes from me the stewardship. I *_cannot_* dig. I am ashamed to beg.
 * `Luk 16:13` No servant can serve two masters. For either he will hate one and love the other, or else he will hold to one and despise the other. You *_cannot_* serve God and mammon."
-* `Luk 16:26` And besides all this, between us and you there is a great gulf fixed, so that those who would pass from here to you *_cannot_*, neither can they pass to us who would come from there.'
+* `Luk 16:26` And besides all this, between us and you a great gulf has been fixed, so that those who would pass from here to you *_cannot_*, neither can they pass to us who would come from there.'
 * `Jhn 3:3` Jesus answered and said to him, "Truly, truly, I say to you, unless a man is born again, he *_cannot_* see the kingdom of God."
 * `Jhn 3:5` Jesus answered, "Truly, truly, I say to you, unless a man is born of water and of the Spirit, he *_cannot_* enter into the kingdom of God.
 * `Jhn 3:8` The wind blows where it wishes. You hear its sound, but you *_cannot_* tell where it comes from and where it goes. Thus is everyone who is born of the Spirit."

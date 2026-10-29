@@ -3935,20 +3935,20 @@ _1 verse containing SAFFRON_
 * `Luk 16:1` And he also *_said_* to his disciples, "There was a certain rich man who had a steward, and an accusation was made to him that this man had wasted his goods.
 * `Luk 16:2` And he called him and *_said_* to him, 'How is it that I hear this of you? Give an account of your stewardship, for you may no longer be steward.'
 * `Luk 16:3` Then the steward *_said_* within himself, 'What shall I do? For my lord takes from me the stewardship. I cannot dig. I am ashamed to beg.
-* `Luk 16:5` So he called each of his lord's debtors, and *_said_* to the first, 'How much do you owe to my lord?'
+* `Luk 16:5` So he called each of his lord's debtors. And he *_said_* to the first, 'How much do you owe to my lord?'
 * `Luk 16:6` And he *_said_*, 'One hundred measures of oil.' And he *_said_* to him, 'Take your bill, sit down quickly, and write fifty.'
 * `Luk 16:7` Then he *_said_* to another, 'And how much do you owe?' And he *_said_*, 'One hundred measures of wheat.' And he *_said_* to him, 'Take your bill and write eighty.'
 * `Luk 16:15` And he *_said_* to them, "You are those who justify yourselves before men, but God knows your hearts. For that which is highly esteemed among men is an abomination in the sight of God.
-* `Luk 16:24` And he cried, and *_said_*, 'Father Abraham, have mercy on me, and send Lazarus so that he may dip the tip of his finger in water and cool my tongue, for I am tormented in this flame.'
-* `Luk 16:25` But Abraham *_said_*, 'Son, remember that in your lifetime you received your good things, and Lazarus, in like manner, evil things. But now he is comforted and you are tormented.
+* `Luk 16:24` And he cried and *_said_*, 'Father Abraham, have mercy on me and send Lazarus so that he may dip the tip of his finger in water and cool my tongue, for I am tormented in this flame.'
+* `Luk 16:25` But Abraham *_said_*, 'Son, remember that in your lifetime you received your good things, and Lazarus, in like manner, evil things. But now he is comforted, and you are tormented.
 * `Luk 16:27` Then he *_said_*, 'I pray you therefore, father, that you would send him to my father's house,
 * `Luk 16:30` And he *_said_*, 'No, father Abraham, but if one goes to them from the dead, they will repent.'
 * `Luk 16:31` And he *_said_* to him, 'If they do not hear Moses and the prophets, neither will they be persuaded if one rises from the dead.'"
 * `Luk 17:1` Then he *_said_* to the disciples, "It is impossible for the causes of sin to not come. But woe to him by whom they come!
 * `Luk 17:5` And the apostles *_said_* to the Lord, "Increase our faith."
 * `Luk 17:6` And the Lord *_said_*, "If you had faith as a grain of mustard-seed, you might say to this sycamine-tree, 'Be plucked up by the root and be planted in the sea,' and it would obey you.
-* `Luk 17:13` And they lifted up their voices, and *_said_*, "Jesus, Master, have mercy on us."
-* `Luk 17:14` And when he saw them, he *_said_* to them, "Go, show yourselves to the priests." And it came to pass, that as they were going, they were cleansed.
+* `Luk 17:13` And they lifted up their voices and *_said_*, "Jesus, Master, have mercy on us."
+* `Luk 17:14` And when he saw them, he *_said_* to them, "Go, show yourselves to the priests." And it came to pass as they were going, that they were cleansed.
 * `Luk 17:17` And Jesus, answering, *_said_*, "Were there not ten cleansed? But where are the nine?
 * `Luk 17:19` And he *_said_* to him, "Arise, depart. Your faith has made you whole."
 * `Luk 17:20` And when he was asked by the Pharisees when the kingdom of God should come, he answered them and *_said_*, "The kingdom of God does not come with observation,
@@ -5321,7 +5321,7 @@ _115 verses containing SAMARIA_
 == SAMARITAN
 
 * `Luk 10:33` But a certain *_Samaritan_*, as he journeyed, came where he was. And when he saw him, he had compassion on him
-* `Luk 17:16` And fell down on his face at his feet, giving him thanks. And he was a *_Samaritan_*.
+* `Luk 17:16` And he fell down on his face at his feet, giving him thanks. And he was a *_Samaritan_*.
 * `Jhn 8:48` Then the Jews answered and said to him, "Do we not say rightly that you are a *_Samaritan_* and have a demon?"
 
 _3 verses containing SAMARITAN_

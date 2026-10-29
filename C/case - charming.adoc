@@ -1685,7 +1685,7 @@ _1 verse containing CEREMONIES_
 * `Luk 15:11` And he said, "A *_certain_* man had two sons.
 * `Luk 16:1` And he also said to his disciples, "There was a *_certain_* rich man who had a steward, and an accusation was made to him that this man had wasted his goods.
 * `Luk 16:19` "There was a *_certain_* rich man who was clothed in purple and fine linen and fared sumptuously every day.
-* `Luk 16:20` And there was a *_certain_* beggar named Lazarus who was laid at his gate, full of sores,
+* `Luk 16:20` And there was a *_certain_* beggar named Lazarus who was laid at his gate, full of sores
 * `Luk 17:12` And as he entered into a *_certain_* village, ten men who were lepers met him there, who stood at a distance.
 * `Luk 18:18` And a *_certain_* ruler asked him, saying, "Good Master, what shall I do to inherit eternal life?"
 * `Luk 18:35` And it came to pass, that as he had come near to Jericho, a *_certain_* blind man sat by the wayside begging.
