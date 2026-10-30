@@ -586,7 +586,7 @@ _3 verses containing DIDYMUS_
 * `Mrk 9:48` 'Where their worm does not *_die_* and the fire is not quenched.'
 * `Mrk 14:31` But he spoke the more vehemently, "If I should *_die_* with you, I will not deny you in any way." They all also said likewise.
 * `Luk 7:2` And a certain centurion's servant, who was dear to him, was sick and ready to *_die_*.
-* `Luk 20:28` Saying, "Master, Moses wrote to us that 'if any man's brother should *_die_*, having a wife, and he should *_die_* without children, that his brother should take his wife, and raise up children for his brother.'
+* `Luk 20:28` Saying, "Master, Moses wrote to us that 'if any man's brother should *_die_*, having a wife, and he should *_die_* without children, that his brother should take his wife and raise up children for his brother.'
 * `Luk 20:36` Neither can they *_die_* anymore, because they are equal to the angels and are the children of God, being the children of the resurrection.
 * `Jhn 6:50` This is the bread which comes down from heaven so that a man may eat of it and not *_die_*.
 * `Jhn 8:21` Then Jesus again said to them, "I am going away, and you will seek me, and you will *_die_* in your sins. Where I go, you cannot come."
@@ -779,9 +779,9 @@ _283 verses containing DIE_
 * `Mrk 12:21` And the second took her and *_died_*, neither did he leave any children; and the third likewise;
 * `Mrk 12:22` And the seven had her and left no children. Last of all the woman also *_died_*.
 * `Luk 16:22` And it came to pass, that the beggar *_died_* and was carried by angels into Abraham's bosom. The rich man also *_died_* and was buried.
-* `Luk 20:29` There were therefore seven brothers: the first took a wife and *_died_* without children,
-* `Luk 20:30` the second took her for a wife and he *_died_* childless,
-* `Luk 20:31` Then the third took her, and in like manner the seven all *_died_* and they left no children.
+* `Luk 20:29` There were therefore seven brothers: the first took a wife and *_died_* without children;
+* `Luk 20:30` the second took her for a wife, and he *_died_* childless;
+* `Luk 20:31` Then the third took her; and in like manner the seven all *_died_* and they left no children.
 * `Luk 20:32` Last of all the woman also *_died_*.
 * `Jhn 11:21` Then Martha said to Jesus, "Lord, if you had been here, my brother would not have *_died_*.
 * `Jhn 11:32` Then when Mary had come where Jesus was and saw him, she fell down at his feet, saying to him, "Lord, if you had been here, my brother would not have *_died_*."
@@ -1580,7 +1580,7 @@ _28 verses containing DISCIPLE_
 * `Luk 17:1` Then he said to the *_disciples_*, "It is impossible for the causes of sin to not come. But woe to him by whom they come!
 * `Luk 17:22` And he said to his *_disciples_*, "The days will come when you will desire to see one of the days of the Son of man, and you shall not see it.
 * `Luk 18:15` And they also brought infants to him so that he might touch them. But when his *_disciples_* saw it, they rebuked them.
-* `Luk 19:29` And it came to pass, when he had come near to Bethphage and Bethany, at the mountain called the Mount of Olives, he sent two of his *_disciples_*,
+* `Luk 19:29` And it came to pass when he had come near to Bethphage and Bethany, at the mountain called the Mount of Olives, that he sent two of his *_disciples_*,
 * `Luk 19:37` And when he had come near, even now at the descent of the Mount of Olives, the whole multitude of the *_disciples_* began to rejoice and praise God with a loud voice for all the mighty works that they had seen,
 * `Luk 19:39` And some of the Pharisees from among the multitude said to him, "Master, rebuke your *_disciples_*."
 * `Luk 20:45` Then in the audience of all the people, he said to his *_disciples_*,

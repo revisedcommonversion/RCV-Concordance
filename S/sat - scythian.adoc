@@ -134,7 +134,7 @@
 * `Luk 10:39` And she had a sister called Mary, who also *_sat_* at Jesus' feet and heard his word.
 * `Luk 11:37` And as he was speaking, a certain Pharisee implored him to dine with him. And he went in and *_sat_* down to eat.
 * `Luk 14:15` And when one of those who *_sat_* at the table with him heard these things, he said to him, "Blessed is he who eats bread in the kingdom of God."
-* `Luk 18:35` And it came to pass, that as he had come near to Jericho, a certain blind man *_sat_* by the wayside begging.
+* `Luk 18:35` And it came to pass as he had come near to Jericho, that a certain blind man *_sat_* by the wayside begging.
 * `Luk 19:30` Saying, "Go into the village over against you, in which at your entering you will find a colt tied on which no man has ever *_sat_*. Untie him and bring him here.
 * `Luk 22:14` And when the hour had come, he *_sat_* down, and the twelve apostles with him.
 * `Luk 22:55` And when they had kindled a fire in the midst of the hall and had *_sat_* down together, Peter *_sat_* down among them.
@@ -1572,7 +1572,7 @@ _6 verses containing SAVORY_
 * `Luk 18:15` And they also brought infants to him so that he might touch them. But when his disciples *_saw_* it, they rebuked them.
 * `Luk 18:24` And when Jesus *_saw_* that he was very sorrowful, he said, "How hardly those who have riches will enter into the kingdom of God!
 * `Luk 18:43` And immediately he received his sight and followed him, glorifying God. And when they *_saw_* it, all the people gave praise to God.
-* `Luk 19:5` And when Jesus came to the place, he looked up and *_saw_* him, and said to him, "Zaccheus, make haste and come down, for today I must abide at your house."
+* `Luk 19:5` And when Jesus came to the place, he looked up and *_saw_* him and said to him, "Zaccheus, make haste and come down, for today I must abide at your house."
 * `Luk 19:7` And when they *_saw_* it, they all murmured, saying that he had gone to be guest with a man who is a sinner.
 * `Luk 20:14` But when the farmers *_saw_* him, they reasoned among themselves, saying, 'This is the heir. Come, let us kill him so that the inheritance may be ours.'
 * `Luk 21:1` And he looked up and *_saw_* rich men casting their gifts into the treasury.
@@ -3929,7 +3929,7 @@ _1010 verses containing SAY_
 * `Luk 15:6` And when he comes home, he calls together his friends and neighbors, *_saying_* to them, 'Rejoice with me, for I have found my sheep which was lost.'
 * `Luk 15:9` And when she has found it, she calls her friends and her neighbors together, *_saying_*, 'Rejoice with me, for I have found the piece which I had lost.'
 * `Luk 17:4` And if he trespasses against you seven times in a day, and seven times in a day turns back to you, *_saying_*, 'I repent,' you shall forgive him."
-* `Luk 18:2` *_Saying_*, "There was a judge in a city who did not fear God, nor regard man.
+* `Luk 18:2` *_Saying_*, "There was a judge in a city who did not fear God or regard man.
 * `Luk 18:3` And there was a widow in that city, and she came to him, *_saying_*, 'Avenge me of my adversary.'
 * `Luk 18:13` And the tax collector, standing afar off, would not lift up so much as his eyes to heaven, but smote upon his chest, *_saying_*, 'God be merciful to me a sinner.'
 * `Luk 18:18` And a certain ruler asked him, *_saying_*, "Good Master, what shall I do to inherit eternal life?"
@@ -3949,7 +3949,7 @@ _1010 verses containing SAY_
 * `Luk 20:5` And they reasoned with themselves, *_saying_*, "If we say, 'From heaven,' he will say, 'Why then did you not believe him?'
 * `Luk 20:14` But when the farmers saw him, they reasoned among themselves, *_saying_*, 'This is the heir. Come, let us kill him so that the inheritance may be ours.'
 * `Luk 20:21` And they asked him, *_saying_*, "Master, we know that you say and teach rightly, neither do you accept the person of any, but teach the way of God truly.
-* `Luk 20:28` *_Saying_*, "Master, Moses wrote to us that 'if any man's brother should die, having a wife, and he should die without children, that his brother should take his wife, and raise up children for his brother.'
+* `Luk 20:28` *_Saying_*, "Master, Moses wrote to us that 'if any man's brother should die, having a wife, and he should die without children, that his brother should take his wife and raise up children for his brother.'
 * `Luk 21:7` And they asked him, *_saying_*, "Master, but when will these things be? And what sign will there be when these things shall come to pass?"
 * `Luk 21:8` And he said, "Take heed that you do not be deceived. For many will come in my name, *_saying_*, 'I am Christ,' and, 'The time draws near.' Therefore, do not go after them.
 * `Luk 22:8` And he sent Peter and John, *_saying_*, "Go and prepare for us the passover so that we may eat."
@@ -6106,7 +6106,7 @@ _53 verses containing SCRIBE_
 * `Luk 11:53` And as he said these things to them, the *_scribes_* and the Pharisees began to urge him vehemently and to solicit him to speak of many things,
 * `Luk 15:2` And the Pharisees and *_scribes_* murmured, saying, "This man receives sinners and eats with them."
 * `Luk 19:47` And he taught daily in the temple. But the chief priests, the *_scribes_*, and the chief of the people sought to destroy him,
-* `Luk 20:1` And it came to pass, that on one of those days, as he was teaching the people in the temple and preaching the gospel, the chief priests and the *_scribes_* came upon him, with the elders,
+* `Luk 20:1` And it came to pass on one of those days, as he was teaching the people in the temple and preaching the gospel, that the chief priests and the *_scribes_* came upon him, with the elders,
 * `Luk 20:19` And the chief priests and the *_scribes_* the same hour sought to lay hands on him, and they feared the people, for they perceived that he had spoken this parable against them.
 * `Luk 20:39` Then some of the *_scribes_*, answering, said, "Master, you have well said."
 * `Luk 20:46` "Beware of the *_scribes_* who desire to walk in long robes, love greetings in the markets, the highest seats in the synagogues, and the chief rooms at feasts,

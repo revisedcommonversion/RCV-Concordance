@@ -299,7 +299,7 @@ _3 verses containing BROTH_
 * `Luk 15:27` And he said to him, 'Your *_brother_* has come, and your father has killed the fattened calf because he has received him in health.'
 * `Luk 15:32` It was proper that we should make merry and be glad. For this *_brother_* of yours was dead, and is alive again. He was lost, and is found.'"
 * `Luk 17:3` Take heed to yourselves. If your *_brother_* trespasses against you, rebuke him, and if he repents, forgive him.
-* `Luk 20:28` Saying, "Master, Moses wrote to us that 'if any man's *_brother_* should die, having a wife, and he should die without children, that his *_brother_* should take his wife, and raise up children for his *_brother_*.'
+* `Luk 20:28` Saying, "Master, Moses wrote to us that 'if any man's *_brother_* should die, having a wife, and he should die without children, that his *_brother_* should take his wife and raise up children for his *_brother_*.'
 * `Jhn 1:40` One of the two who heard John speak and followed him was Andrew, Simon Peter's *_brother_*.
 * `Jhn 1:41` He first finds his own *_brother_* Simon and says to him, "We have found the Messiah," (which is, being interpreted, the Christ).
 * `Jhn 6:8` One of his disciples, Andrew, Simon Peter's *_brother_*, says to him,
@@ -730,7 +730,7 @@ _5 verses containing BROTHERLY_
 * `Luk 14:26` "If any man comes to me and does not hate his father, mother, wife, children, *_brothers_*, sisters, and even his own life also, he cannot be my disciple.
 * `Luk 16:28` For I have five *_brothers_*, so that he may testify to them, lest they also come into this place of torment.'
 * `Luk 18:29` And he said to them, "Truly I say to you, there is no man who has left house, parents, *_brothers_*, wife, or children for the sake of the kingdom of God
-* `Luk 20:29` There were therefore seven *_brothers_*: the first took a wife and died without children,
+* `Luk 20:29` There were therefore seven *_brothers_*: the first took a wife and died without children;
 * `Luk 21:16` And you will be betrayed by parents, *_brothers_*, kinsmen, and friends, and some of you they will cause to be put to death.
 * `Luk 22:32` But I have prayed for you, that your faith may not fail. When you are converted, strengthen your *_brothers_*."
 * `Jhn 2:12` After this he went down to Capernaum—he, his mother, his *_brothers_*, and his disciples—and they continued there not many days.
@@ -2164,7 +2164,7 @@ _2 verses containing BUILDER_
 * `Ezk 27:4` Your borders are in the midst of the seas. Your *_builders_* have perfected your beauty.
 * `Mth 21:42` Jesus says to them, "Did you never read in the Scriptures, 'The stone which the *_builders_* rejected, the same has become the head of the corner. This is the Lord's doing and it is marvelous in our eyes'?
 * `Mrk 12:10` And have you not read this Scripture: 'The stone which the *_builders_* rejected has become the head of the corner.
-* `Luk 20:17` And he beheld them, and said, "What is this then that is written: 'The stone which the *_builders_* rejected, the same has become the head of the corner'?
+* `Luk 20:17` And he beheld them and said, "What is this then that is written: 'The stone which the *_builders_* rejected, the same has become the head of the corner'?
 * `Act 4:11` This is 'the stone which was set at nothing by you *_builders_*, which has become the head of the corner.'
 * `1Pe 2:7` To you therefore who believe, he is precious, but to those who are disobedient, "The stone which the *_builders_* disallowed, the same is made the head of the corner,"
 

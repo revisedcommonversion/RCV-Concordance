@@ -3123,7 +3123,7 @@ _3 verses containing HOURS_
 * `Luk 17:31` On that day, he who is upon the *_house_*-top, with his goods in the *_house_*, must not come down to take them away. And he who is in the field, likewise must not return back.
 * `Luk 18:14` I tell you, this man went down to his *_house_* justified rather than the other. For everyone who exalts himself shall be abased, and he who humbles himself shall be exalted."
 * `Luk 18:29` And he said to them, "Truly I say to you, there is no man who has left *_house_*, parents, brothers, wife, or children for the sake of the kingdom of God
-* `Luk 19:5` And when Jesus came to the place, he looked up and saw him, and said to him, "Zaccheus, make haste and come down, for today I must abide at your *_house_*."
+* `Luk 19:5` And when Jesus came to the place, he looked up and saw him and said to him, "Zaccheus, make haste and come down, for today I must abide at your *_house_*."
 * `Luk 19:9` And Jesus said to him, "This day salvation has come to this *_house_*, since he also is a son of Abraham.
 * `Luk 19:46` Saying to them, "It is written, 'My *_house_* is the *_house_* of prayer,' but you have made it 'a den of thieves.'"
 * `Luk 22:10` And he said to them, "Behold, when you have entered into the city, a man bearing a pitcher of water shall meet you there. Follow him into the *_house_* where he enters.
@@ -3826,7 +3826,7 @@ _1 verse containing HOUSETOP_
 * `Luk 16:5` So he called each of his lord's debtors. And he said to the first, '*_How_* much do you owe to my lord?'
 * `Luk 16:7` Then he said to another, 'And *_how_* much do you owe?' And he said, 'One hundred measures of wheat.' And he said to him, 'Take your bill and write eighty.'
 * `Luk 18:24` And when Jesus saw that he was very sorrowful, he said, "*_How_* hardly those who have riches will enter into the kingdom of God!
-* `Luk 19:15` And it came to pass, that when he had returned, having received the kingdom, he commanded these servants to be called to him, to whom he had given the money, so that he might know *_how_* much every man had gained by trading.
+* `Luk 19:15` And it came to pass when he had returned, having received the kingdom, that he commanded these servants to be called to him, to whom he had given the money, so that he might know *_how_* much every man had gained by trading.
 * `Luk 20:41` And he said to them, "*_How_* do they say that Christ is David's son?
 * `Luk 20:44` David therefore calls him Lord. *_How_* is he then his son?"
 * `Luk 22:2` And the chief priests and scribes sought *_how_* they might kill him, for they feared the people.

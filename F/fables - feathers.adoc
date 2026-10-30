@@ -1612,7 +1612,7 @@ _35 verses containing FALLS_
 * `Mrk 14:57` And some rose up and bore *_false_* testimony against him, saying,
 * `Luk 6:26` Woe to you, when all men speak well of you! For thus their fathers did to the *_false_* prophets.
 * `Luk 18:20` You know the commandments: 'Do not commit adultery,' 'Do not murder,' 'Do not steal,' 'Do not bear *_false_* witness,' 'Honor your father and your mother.'"
-* `Luk 19:8` And Zaccheus stood, and said to the Lord, "Behold, Lord, the half of my goods I give to the poor, and if I have taken anything from any man by *_false_* accusation, I restore him four-fold."
+* `Luk 19:8` And Zaccheus stood and said to the Lord, "Behold, Lord, the half of my goods I give to the poor, and if I have taken anything from any man by *_false_* accusation, I restore him four-fold."
 * `Act 6:13` And set up *_false_* witnesses, who said, "This man does not cease to speak blasphemous words against this holy place and the law.
 * `Act 13:6` And when they had gone through the island to Paphos, they found a certain sorcerer, a *_false_* prophet, a Jew whose name was Barjesus,
 * `Rom 13:9` For this, "You shall not commit adultery," "You shall not murder," "You shall not steal," "You shall not bear *_false_* witness," "You shall not covet," and if there is any other commandment, it is briefly comprehended in this saying, namely, "You shall love your neighbor as yourself."
@@ -2410,7 +2410,7 @@ _6 verses containing FARMER_
 * `Luk 20:9` Then he began to speak to the people this parable: "A certain man planted a vineyard, leased it to *_farmers_*, and went into a far country for a long time.
 * `Luk 20:10` And at the season he sent a servant to the *_farmers_* so that they should give him some of the fruit of the vineyard. But the *_farmers_* beat him and sent him away empty.
 * `Luk 20:14` But when the *_farmers_* saw him, they reasoned among themselves, saying, 'This is the heir. Come, let us kill him so that the inheritance may be ours.'
-* `Luk 20:16` He will come and destroy these *_farmers_* and will give the vineyard to others." And when they heard it, they said, "May that never be."
+* `Luk 20:16` He will come and destroy these *_farmers_* and give the vineyard to others." And when they heard it, they said, "May that never be."
 
 _19 verses containing FARMERS_
 
@@ -4856,8 +4856,8 @@ _2 verses containing FAWNS_
 * `Luk 12:5` But I will forewarn you whom you shall *_fear_*. *_Fear_* him, who, after he has killed, has power to cast into hell. Indeed, I say to you, *_fear_* him.
 * `Luk 12:7` But even every hair of your head has been numbered. Do not *_fear_* therefore. You are of more value than many sparrows.
 * `Luk 12:32` Do not *_fear_*, little flock, for it is your Father's good pleasure to give you the kingdom.
-* `Luk 18:2` Saying, "There was a judge in a city who did not *_fear_* God, nor regard man.
-* `Luk 18:4` And he would not for a while. But afterward, he said within himself, 'Though I do not *_fear_* God, nor regard man,
+* `Luk 18:2` Saying, "There was a judge in a city who did not *_fear_* God or regard man.
+* `Luk 18:4` And he would not for a while. But afterward, he said within himself, 'Though I do not *_fear_* God or regard man,
 * `Luk 21:26` Men's hearts will fail them for *_fear_* and for apprehension of those things which are coming on the earth, for the powers of heaven shall be shaken.
 * `Luk 23:40` But the other, answering, rebuked him, saying, "Do you not *_fear_* God, seeing you are in the same condemnation?
 * `Jhn 7:13` Yet, no man spoke openly about him for *_fear_* of the Jews.

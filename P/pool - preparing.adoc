@@ -217,7 +217,7 @@ _6 verses containing POOLS_
 * `Luk 14:13` But when you make a feast, call the *_poor_*, the maimed, the lame, and the blind,
 * `Luk 14:21` So that servant came and told his lord these things. Then the master of the house being angry, said to his servant, 'Go out quickly into the streets and lanes of the city and bring in here the *_poor_*, the maimed, the lame, and the blind.'
 * `Luk 18:22` Now when Jesus heard these things, he said to him, "Yet you lack one thing: sell all that you have and distribute to the *_poor_*, and you shall have treasure in heaven. Then come, follow me."
-* `Luk 19:8` And Zaccheus stood, and said to the Lord, "Behold, Lord, the half of my goods I give to the *_poor_*, and if I have taken anything from any man by false accusation, I restore him four-fold."
+* `Luk 19:8` And Zaccheus stood and said to the Lord, "Behold, Lord, the half of my goods I give to the *_poor_*, and if I have taken anything from any man by false accusation, I restore him four-fold."
 * `Luk 21:2` And he also saw a certain *_poor_* widow casting in there two mites.
 * `Luk 21:3` And he said, "Of a truth I say to you, that this *_poor_* widow has cast in more than all of them.
 * `Jhn 12:5` "Why was this ointment not sold for three hundred denarii and given to the *_poor_*?"
@@ -1381,7 +1381,7 @@ _1 verse containing POWDERS_
 * `Luk 9:43` And they were all amazed at the mighty *_power_* of God. But while they were all wondering at all things which Jesus did, he said to his disciples,
 * `Luk 10:19` Behold, I give to you *_power_* to tread on serpents and scorpions and over all the *_power_* of the enemy. And nothing shall by any means hurt you.
 * `Luk 12:5` But I will forewarn you whom you shall fear. Fear him, who, after he has killed, has *_power_* to cast into hell. Indeed, I say to you, fear him.
-* `Luk 20:20` And they watched him and sent forth spies who should feign themselves to be just men so that they might take hold of his words, and that they might deliver him to the *_power_* and authority of the governor.
+* `Luk 20:20` And they watched him and sent forth spies who should feign themselves to be just men so that they might take hold of his words in order that they might deliver him to the *_power_* and authority of the governor.
 * `Luk 21:27` And then they shall see 'the Son of man coming in a cloud' with *_power_* and great glory.
 * `Luk 22:53` When I was daily with you in the temple, you stretched forth no hands against me. But this is your hour and the *_power_* of darkness."
 * `Luk 22:69` Hereafter, the Son of man will sit on the right hand of the *_power_* of God."
@@ -2583,7 +2583,7 @@ _4 verses containing PREACHES_
 * `Luk 8:1` And it came to pass afterward, that he went throughout every city and village *_preaching_* and showing the glad tidings of the kingdom of God. And the twelve were with him,
 * `Luk 9:6` And they departed and went through the towns, *_preaching_* the gospel and healing everywhere.
 * `Luk 11:32` The men of Nineveh shall rise up in the judgment with this generation and shall condemn it. For they repented at the *_preaching_* of Jonah, and behold, someone greater than Jonah is here.
-* `Luk 20:1` And it came to pass, that on one of those days, as he was teaching the people in the temple and *_preaching_* the gospel, the chief priests and the scribes came upon him, with the elders,
+* `Luk 20:1` And it came to pass on one of those days, as he was teaching the people in the temple and *_preaching_* the gospel, that the chief priests and the scribes came upon him, with the elders,
 * `Act 8:4` Therefore, those who were dispersed went everywhere *_preaching_* the word.
 * `Act 10:36` The word which God sent to the children of Israel, *_preaching_* peace by Jesus Christ (he is Lord of all),
 * `Act 11:19` Now those who were dispersed upon the persecution that arose about Stephen traveled as far as Phenice, Cyprus, and Antioch, *_preaching_* the word to no one but to the Jews only.

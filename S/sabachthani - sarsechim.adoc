@@ -3954,10 +3954,10 @@ _1 verse containing SAFFRON_
 * `Luk 17:20` And when he was asked by the Pharisees when the kingdom of God should come, he answered them and *_said_*, "The kingdom of God does not come with observation,
 * `Luk 17:22` And he *_said_* to his disciples, "The days will come when you will desire to see one of the days of the Son of man, and you shall not see it.
 * `Luk 17:37` And they answered and *_said_* to him, "Where Lord?" And he *_said_* to them, "Wherever the body is, there the eagles will be collected."
-* `Luk 18:4` And he would not for a while. But afterward, he *_said_* within himself, 'Though I do not fear God, nor regard man,
+* `Luk 18:4` And he would not for a while. But afterward, he *_said_* within himself, 'Though I do not fear God or regard man,
 * `Luk 18:6` And the Lord *_said_*, "Hear what the unjust judge says.
-* `Luk 18:16` But Jesus called them to him, and *_said_*, "Allow little children to come to me and do not forbid them, for of such is the kingdom of God.
-* `Luk 18:19` And Jesus *_said_* to him, "Why do you call me good? No one is good, except one: God.
+* `Luk 18:16` But Jesus called them to him and *_said_*, "Allow little children to come to me and do not forbid them, for of such is the kingdom of God.
+* `Luk 18:19` And Jesus *_said_* to him, "Why do you call me good? No one is good except one: God.
 * `Luk 18:21` And he *_said_*, "All these I have kept from my youth."
 * `Luk 18:22` Now when Jesus heard these things, he *_said_* to him, "Yet you lack one thing: sell all that you have and distribute to the poor, and you shall have treasure in heaven. Then come, follow me."
 * `Luk 18:24` And when Jesus saw that he was very sorrowful, he *_said_*, "How hardly those who have riches will enter into the kingdom of God!
@@ -3965,14 +3965,14 @@ _1 verse containing SAFFRON_
 * `Luk 18:27` Then he *_said_*, "The things which are impossible with men are possible with God."
 * `Luk 18:28` Then Peter *_said_*, "Behold, we have left all and followed you."
 * `Luk 18:29` And he *_said_* to them, "Truly I say to you, there is no man who has left house, parents, brothers, wife, or children for the sake of the kingdom of God
-* `Luk 18:31` Then he took the twelve, and *_said_* to them, "Behold, we go up to Jerusalem, and all things that are written by the prophets concerning the Son of man shall be accomplished.
+* `Luk 18:31` Then he took the twelve and *_said_* to them, "Behold, we go up to Jerusalem, and all things that are written by the prophets concerning the Son of man shall be accomplished.
 * `Luk 18:41` Saying, "What do you wish that I shall do to you?" And he *_said_*, "Lord, that I may receive my sight."
 * `Luk 18:42` And Jesus *_said_* to him, "Receive your sight. Your faith has saved you."
-* `Luk 19:5` And when Jesus came to the place, he looked up and saw him, and *_said_* to him, "Zaccheus, make haste and come down, for today I must abide at your house."
-* `Luk 19:8` And Zaccheus stood, and *_said_* to the Lord, "Behold, Lord, the half of my goods I give to the poor, and if I have taken anything from any man by false accusation, I restore him four-fold."
+* `Luk 19:5` And when Jesus came to the place, he looked up and saw him and *_said_* to him, "Zaccheus, make haste and come down, for today I must abide at your house."
+* `Luk 19:8` And Zaccheus stood and *_said_* to the Lord, "Behold, Lord, the half of my goods I give to the poor, and if I have taken anything from any man by false accusation, I restore him four-fold."
 * `Luk 19:9` And Jesus *_said_* to him, "This day salvation has come to this house, since he also is a son of Abraham.
 * `Luk 19:12` He *_said_* therefore, "A certain nobleman went into a far country to receive for himself a kingdom and to return.
-* `Luk 19:13` And he called his ten servants and delivered to them ten minas, and *_said_* to them, 'Occupy until I come.'
+* `Luk 19:13` And he called his ten servants, delivered to them ten minas, and *_said_* to them, 'Occupy until I come.'
 * `Luk 19:17` And he *_said_* to him, 'Well done, good servant. Because you have been faithful in a very little, you have authority over ten cities.'
 * `Luk 19:19` And he *_said_* likewise to him, 'You are to be over five cities.'
 * `Luk 19:24` And he *_said_* to those who stood by, 'Take from him the mina and give it to him who has ten minas.'
@@ -3985,8 +3985,8 @@ _1 verse containing SAFFRON_
 * `Luk 20:3` And he answered and *_said_* to them, "I will also ask you one thing. Answer me.
 * `Luk 20:8` And Jesus *_said_* to them, "Neither do I tell you by what authority I do these things."
 * `Luk 20:13` Then the lord of the vineyard *_said_*, 'What shall I do? I will send my beloved son. It may be when they see him they will reverence him.'
-* `Luk 20:16` He will come and destroy these farmers and will give the vineyard to others." And when they heard it, they *_said_*, "May that never be."
-* `Luk 20:17` And he beheld them, and *_said_*, "What is this then that is written: 'The stone which the builders rejected, the same has become the head of the corner'?
+* `Luk 20:16` He will come and destroy these farmers and give the vineyard to others." And when they heard it, they *_said_*, "May that never be."
+* `Luk 20:17` And he beheld them and *_said_*, "What is this then that is written: 'The stone which the builders rejected, the same has become the head of the corner'?
 * `Luk 20:23` But he perceived their craftiness and *_said_* to them, "Why do you test me?
 * `Luk 20:24` Show me a denarius. Whose image and superscription does it have?" They answered and *_said_*, "Caesar's."
 * `Luk 20:25` And he *_said_* to them, "Render therefore to Caesar the things which are Caesar's, and to God the things which are God's."
@@ -5545,7 +5545,7 @@ _7 verses containing SAMARITANS_
 * `Luk 12:12` For the Holy Spirit will teach you in the *_same_* hour what you ought to say."
 * `Luk 13:31` The *_same_* day there came some of the Pharisees, saying to him, "Go out and depart from here, for Herod will kill you."
 * `Luk 17:29` But the *_same_* day that Lot went out of Sodom, it rained fire and brimstone from heaven and destroyed them all—
-* `Luk 20:17` And he beheld them, and said, "What is this then that is written: 'The stone which the builders rejected, the *_same_* has become the head of the corner'?
+* `Luk 20:17` And he beheld them and said, "What is this then that is written: 'The stone which the builders rejected, the *_same_* has become the head of the corner'?
 * `Luk 20:19` And the chief priests and the scribes the *_same_* hour sought to lay hands on him, and they feared the people, for they perceived that he had spoken this parable against them.
 * `Luk 20:47` Who devour widows' houses, and for a show make long prayers. The *_same_* shall receive greater condemnation."
 * `Luk 23:12` And the *_same_* day Pilate and Herod were made friends together, for before they were at enmity between themselves.

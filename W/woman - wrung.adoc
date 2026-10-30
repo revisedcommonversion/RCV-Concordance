@@ -2307,7 +2307,7 @@ _680 verses containing WORD_
 * `Luk 3:4` As it is written in the book of the *_words_* of Isaiah the prophet, saying, "The voice of one crying in the wilderness, 'Prepare the way of the Lord. Make his paths straight.
 * `Luk 4:22` And all bore him testimony and wondered at the gracious *_words_* which proceeded out of his mouth. And they said, "Is this not Joseph's son?"
 * `Luk 9:26` For whoever is ashamed of me and of my *_words_*, the Son of man will be ashamed of him when he comes in his own glory, and in that of his Father and of the holy angels.
-* `Luk 20:20` And they watched him and sent forth spies who should feign themselves to be just men so that they might take hold of his *_words_*, and that they might deliver him to the power and authority of the governor.
+* `Luk 20:20` And they watched him and sent forth spies who should feign themselves to be just men so that they might take hold of his *_words_* in order that they might deliver him to the power and authority of the governor.
 * `Luk 20:26` And they could not take hold of his *_words_* before the people. And they marveled at his answer and held their peace.
 * `Luk 23:9` Then he questioned with him in many *_words_*, but he answered him nothing.
 * `Luk 24:8` Then they remembered his *_words_*,
@@ -4181,7 +4181,7 @@ _73 verses containing WORTHY_
 * `Luk 17:2` It *_would_* be better for him that a millstone were hanged around his neck and he were cast into the sea than that he should cause one of these little ones to fall into sin.
 * `Luk 17:6` And the Lord said, "If you had faith as a grain of mustard-seed, you might say to this sycamine-tree, 'Be plucked up by the root and be planted in the sea,' and it *_would_* obey you.
 * `Luk 17:8` *_Would_* he not rather say to him, 'Make ready with which I may have supper, gird yourself, and serve me until I have eaten and drank, and afterward, you shall eat and drink'?
-* `Luk 18:4` And he *_would_* not for a while. But afterward, he said within himself, 'Though I do not fear God, nor regard man,
+* `Luk 18:4` And he *_would_* not for a while. But afterward, he said within himself, 'Though I do not fear God or regard man,
 * `Luk 18:13` And the tax collector, standing afar off, *_would_* not lift up so much as his eyes to heaven, but smote upon his chest, saying, 'God be merciful to me a sinner.'
 * `Luk 18:39` And those who went before rebuked him so that he *_would_* hold his peace. But he cried so much the more: "Son of David, have mercy on me."
 * `Luk 19:11` And as they heard these things, he added and spoke a parable, because he was near to Jerusalem and because they thought that the kingdom of God *_would_* immediately appear.
@@ -5075,9 +5075,9 @@ _1 verse containing WRITINGS_
 * `Luk 7:27` "This is he concerning whom it is *_written_*, 'Behold, I send my messenger before your face, who shall prepare your way before you.'
 * `Luk 10:20` Nevertheless, do not rejoice in this, that the spirits are subject to you, but rather rejoice because your names are *_written_* in heaven."
 * `Luk 10:26` He said to him, "What is *_written_* in the law? How do you read it?"
-* `Luk 18:31` Then he took the twelve, and said to them, "Behold, we go up to Jerusalem, and all things that are *_written_* by the prophets concerning the Son of man shall be accomplished.
+* `Luk 18:31` Then he took the twelve and said to them, "Behold, we go up to Jerusalem, and all things that are *_written_* by the prophets concerning the Son of man shall be accomplished.
 * `Luk 19:46` Saying to them, "It is *_written_*, 'My house is the house of prayer,' but you have made it 'a den of thieves.'"
-* `Luk 20:17` And he beheld them, and said, "What is this then that is *_written_*: 'The stone which the builders rejected, the same has become the head of the corner'?
+* `Luk 20:17` And he beheld them and said, "What is this then that is *_written_*: 'The stone which the builders rejected, the same has become the head of the corner'?
 * `Luk 21:22` For these are the days of vengeance so that all things which are *_written_* may be fulfilled.
 * `Luk 22:37` For I say to you, that this which is *_written_* must still be accomplished in me: 'And he was reckoned among the transgressors.' For the things concerning me have an end."
 * `Luk 23:38` And also a superscription was *_written_* over him in letters of Greek, Latin, and Hebrew, "THIS IS THE KING OF THE JEWS."
@@ -5273,7 +5273,7 @@ _1 verse containing WRONGS_
 * `Mrk 10:5` And Jesus answered and said to them, "For the hardness of your heart he *_wrote_* you this precept.
 * `Mrk 12:19` "Master, Moses *_wrote_* to us, 'If a man's brother dies and leaves his wife and leaves no children, his brother should take his wife and raise children for his brother.'
 * `Luk 1:63` And he asked for a writing-tablet and *_wrote_*, saying, "His name is John." And they all wondered.
-* `Luk 20:28` Saying, "Master, Moses *_wrote_* to us that 'if any man's brother should die, having a wife, and he should die without children, that his brother should take his wife, and raise up children for his brother.'
+* `Luk 20:28` Saying, "Master, Moses *_wrote_* to us that 'if any man's brother should die, having a wife, and he should die without children, that his brother should take his wife and raise up children for his brother.'
 * `Jhn 5:46` For had you believed Moses, you would have believed me, for he *_wrote_* concerning me.
 * `Jhn 8:6` They said this, testing him, so that they might have reason to accuse him. But Jesus stooped down and *_wrote_* on the ground with his finger as though he did not hear them.
 * `Jhn 8:8` And again he stooped down and *_wrote_* on the ground.

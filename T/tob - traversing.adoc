@@ -105,7 +105,7 @@ _1 verse containing TOCHEN_
 * `Luk 12:28` If then God thus clothes the grass, which is *_today_* in the field and tomorrow is cast into the oven, how much more will he clothe you, O you of little faith?
 * `Luk 13:32` And he said to them, "Go and tell that fox, 'Behold, I cast out demons and I do cures *_today_* and tomorrow, and on the third day I shall be perfected.
 * `Luk 13:33` Nevertheless, I must walk *_today_* and tomorrow and the day following, for it cannot be that a prophet should perish outside of Jerusalem.'
-* `Luk 19:5` And when Jesus came to the place, he looked up and saw him, and said to him, "Zaccheus, make haste and come down, for *_today_* I must abide at your house."
+* `Luk 19:5` And when Jesus came to the place, he looked up and saw him and said to him, "Zaccheus, make haste and come down, for *_today_* I must abide at your house."
 * `Luk 24:21` But we trusted that it had been he who would have redeemed Israel. And besides all this, *_today_* is the third day since these things were done.
 * `Heb 3:7` Therefore, as the Holy Spirit says, "*_Today_* if you will hear his voice,
 * `Heb 3:13` But exhort one another daily while it is called *_Today_*, lest any of you be hardened through the deceitfulness of sin.
@@ -1755,10 +1755,10 @@ _49 verses containing TOO_
 * `Luk 13:21` It is like leaven, which a woman *_took_* and hid in three measures of meal until the whole was leavened."
 * `Luk 14:4` And they held their peace. And he *_took_* him, healed him, and let him go.
 * `Luk 15:13` And not many days after, the younger son gathered everything together, *_took_* his journey into a far country, and wasted his substance there with riotous living.
-* `Luk 18:31` Then he *_took_* the twelve, and said to them, "Behold, we go up to Jerusalem, and all things that are written by the prophets concerning the Son of man shall be accomplished.
-* `Luk 20:29` There were therefore seven brothers: the first *_took_* a wife and died without children,
-* `Luk 20:30` the second *_took_* her for a wife and he died childless,
-* `Luk 20:31` Then the third *_took_* her, and in like manner the seven all died and they left no children.
+* `Luk 18:31` Then he *_took_* the twelve and said to them, "Behold, we go up to Jerusalem, and all things that are written by the prophets concerning the Son of man shall be accomplished.
+* `Luk 20:29` There were therefore seven brothers: the first *_took_* a wife and died without children;
+* `Luk 20:30` the second *_took_* her for a wife, and he died childless;
+* `Luk 20:31` Then the third *_took_* her; and in like manner the seven all died and they left no children.
 * `Luk 22:17` And he *_took_* the cup, gave thanks, and said, "Take this and divide it among yourselves.
 * `Luk 22:19` And he *_took_* bread, gave thanks, broke it, and gave it to them, saying, "This is my body which is given for you. Do this in remembrance of me."
 * `Luk 22:20` Likewise, he *_took_* the cup after supper, saying, "This cup is the new testament in my blood which is shed for you.
@@ -2783,7 +2783,7 @@ _4 verses containing TRADERS_
 
 == TRADING
 
-* `Luk 19:15` And it came to pass, that when he had returned, having received the kingdom, he commanded these servants to be called to him, to whom he had given the money, so that he might know how much every man had gained by *_trading_*.
+* `Luk 19:15` And it came to pass when he had returned, having received the kingdom, that he commanded these servants to be called to him, to whom he had given the money, so that he might know how much every man had gained by *_trading_*.
 
 _1 verse containing TRADING_
 

@@ -526,8 +526,8 @@ _1 verse containing JESURUN_
 * `Luk 14:3` And *_Jesus_*, answering, spoke to the lawyers and Pharisees, saying, "Is it lawful to heal on the sabbath?"
 * `Luk 17:13` And they lifted up their voices and said, "*_Jesus_*, Master, have mercy on us."
 * `Luk 17:17` And *_Jesus_*, answering, said, "Were there not ten cleansed? But where are the nine?
-* `Luk 18:16` But *_Jesus_* called them to him, and said, "Allow little children to come to me and do not forbid them, for of such is the kingdom of God.
-* `Luk 18:19` And *_Jesus_* said to him, "Why do you call me good? No one is good, except one: God.
+* `Luk 18:16` But *_Jesus_* called them to him and said, "Allow little children to come to me and do not forbid them, for of such is the kingdom of God.
+* `Luk 18:19` And *_Jesus_* said to him, "Why do you call me good? No one is good except one: God.
 * `Luk 18:22` Now when *_Jesus_* heard these things, he said to him, "Yet you lack one thing: sell all that you have and distribute to the poor, and you shall have treasure in heaven. Then come, follow me."
 * `Luk 18:24` And when *_Jesus_* saw that he was very sorrowful, he said, "How hardly those who have riches will enter into the kingdom of God!
 * `Luk 18:37` And they told him that *_Jesus_* of Nazareth was passing by.
@@ -536,7 +536,7 @@ _1 verse containing JESURUN_
 * `Luk 18:42` And *_Jesus_* said to him, "Receive your sight. Your faith has saved you."
 * `Luk 19:1` And *_Jesus_* entered and passed through Jericho.
 * `Luk 19:3` And he sought to see who *_Jesus_* was, but could not because of the crowd, for he was little of stature.
-* `Luk 19:5` And when *_Jesus_* came to the place, he looked up and saw him, and said to him, "Zaccheus, make haste and come down, for today I must abide at your house."
+* `Luk 19:5` And when *_Jesus_* came to the place, he looked up and saw him and said to him, "Zaccheus, make haste and come down, for today I must abide at your house."
 * `Luk 19:9` And *_Jesus_* said to him, "This day salvation has come to this house, since he also is a son of Abraham.
 * `Luk 19:35` Then they brought him to *_Jesus_*, cast their garments upon the colt, and set *_Jesus_* upon him.
 * `Luk 20:8` And *_Jesus_* said to them, "Neither do I tell you by what authority I do these things."
@@ -3219,7 +3219,7 @@ _27 verses containing JOHANAN_
 * `Luk 9:54` And when his disciples, James and *_John_*, saw this, they said, "Lord, do you wish that we command fire to come down from heaven and consume them, even as Elijah did?"
 * `Luk 11:1` And it came to pass as he was praying in a certain place, that when he ceased, one of his disciples said to him, "Lord, teach us to pray as *_John_* also taught his disciples."
 * `Luk 16:16` "The law and the prophets were until *_John_*. Since that time the kingdom of God is preached, and every man presses into it.
-* `Luk 20:4` The baptism of *_John_*, was it from heaven, or from men?"
+* `Luk 20:4` The baptism of *_John_*, was it from heaven or from men?"
 * `Luk 20:6` But if we say, 'From men,' all the people will stone us, for they are persuaded that *_John_* was a prophet."
 * `Luk 22:8` And he sent Peter and *_John_*, saying, "Go and prepare for us the passover so that we may eat."
 * `Jhn 1:6` There was a man sent from God whose name was *_John_*.

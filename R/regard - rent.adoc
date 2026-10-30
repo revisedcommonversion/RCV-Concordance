@@ -42,8 +42,8 @@
 * `Mal 2:13` And this you have done again, covering the altar of the LORD with tears, with weeping, and with crying out, because he does not *_regard_* the offering anymore or receive it with good will at your hand.
 * `Mth 22:16` And they sent their disciples out to him along with the Herodians, saying, "Master, we know that you are true and teach the way of God in truth, neither do you care for any man, for you do not *_regard_* the person of men.
 * `Mrk 12:14` And when they had come, they say to him, "Master, we know that you are true and care for no man, for you do not *_regard_* the person of men, but teach the way of God in truth. Is it lawful to give tribute to Caesar, or not?
-* `Luk 18:2` Saying, "There was a judge in a city who did not fear God, nor *_regard_* man.
-* `Luk 18:4` And he would not for a while. But afterward, he said within himself, 'Though I do not fear God, nor *_regard_* man,
+* `Luk 18:2` Saying, "There was a judge in a city who did not fear God or *_regard_* man.
+* `Luk 18:4` And he would not for a while. But afterward, he said within himself, 'Though I do not fear God or *_regard_* man,
 * `Act 8:11` And to him they had *_regard_*, because for a long time he had bewitched them with sorceries.
 * `Rom 14:6` He who regards the day, regards it to the Lord, and he who does not *_regard_* the day, to the Lord he does not *_regard_* it. He who eats, eats to the Lord, for he gives God thanks, and he who does not eat, to the Lord he does not eat, and gives God thanks.
 * `1Co 4:1` Let a man *_regard_* us in this way: as the ministers of Christ and stewards of the mysteries of God.
@@ -669,7 +669,7 @@ _9 verses containing REJECT_
 * `Luk 7:30` But the Pharisees and lawyers *_rejected_* the counsel of God against themselves by not being baptized by him.
 * `Luk 9:22` Saying, "The Son of man must suffer many things, be *_rejected_* by the elders, chief priests, and scribes, be put to death, and be raised on the third day."
 * `Luk 17:25` But first, he must suffer many things and be *_rejected_* by this generation.
-* `Luk 20:17` And he beheld them, and said, "What is this then that is written: 'The stone which the builders *_rejected_*, the same has become the head of the corner'?
+* `Luk 20:17` And he beheld them and said, "What is this then that is written: 'The stone which the builders *_rejected_*, the same has become the head of the corner'?
 * `Heb 6:8` But that which bears thorns and briers is *_rejected_* and is near being cursed, whose end is to be burned.
 * `Heb 12:17` For you know that afterward, when he wished to have inherited the blessing, he was *_rejected_*. For he found no place of repentance, though he sought it carefully with tears.
 
