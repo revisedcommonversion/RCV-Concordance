@@ -915,7 +915,7 @@ _2 verses containing RESIGNED_
 
 * `Zch 3:1` And he showed me Joshua the high priest standing before the angel of the LORD, and Satan standing at his right hand to *_resist_* him.
 * `Mth 5:39` But I say to you, that you do not *_resist_* him who is evil. But whoever strikes you on your right cheek, turn the other to him also.
-* `Luk 21:15` For I will give you a mouth and wisdom which all your adversaries shall not be able to gainsay nor *_resist_*.
+* `Luk 21:15` For I will give you a mouth and wisdom which all your adversaries shall not be able to gainsay or *_resist_*.
 * `Act 6:10` And they were not able to *_resist_* the wisdom and the Spirit by which he spoke.
 * `Act 7:51` "You stiff-necked and uncircumcised in heart and ears, you always *_resist_* the Holy Spirit. As your fathers did, so do you.
 * `Rom 13:2` Whoever therefore resists the power, resists the ordinance of God, and those who *_resist_* shall receive for themselves condemnation.
@@ -1276,7 +1276,7 @@ _2 verses containing RESPITE_
 * `Luk 10:6` And if the son of peace is there, your peace shall *_rest_* upon it, but if not, it shall turn back to you.
 * `Luk 11:24` "When the unclean spirit has gone out of a man, he walks through dry places seeking *_rest_*, and finding none, he says, 'I will return to my house where I came out.'
 * `Luk 12:26` If you then are not able to do that thing which is least, why are you anxious for the *_rest_*?
-* `Luk 24:9` And returned from the sepulcher and told all these things to the eleven and to all the *_rest_*.
+* `Luk 24:9` And having returned from the sepulcher, they told all these things to the eleven and to all the *_rest_*.
 * `Jhn 11:13` Now Jesus spoke of his death, but they thought that he had spoken of taking *_rest_* in sleep.
 * `Act 2:26` Therefore, my heart rejoiced and my tongue was glad. Moreover also, my flesh shall *_rest_* in hope.
 * `Act 2:37` Now when they heard this, they were pricked in their heart and said to Peter and to the *_rest_* of the apostles, "Men, brothers, what shall we do?"
@@ -2072,9 +2072,9 @@ _259 verses containing RETURN_
 * `Luk 19:15` And it came to pass when he had *_returned_*, having received the kingdom, that he commanded these servants to be called to him, to whom he had given the money, so that he might know how much every man had gained by trading.
 * `Luk 23:48` And all the people who came together to that sight, beholding the things which were done, smote their chests and *_returned_*.
 * `Luk 23:56` And they *_returned_* and prepared spices and ointments. And they rested on the sabbath according to the commandment.
-* `Luk 24:9` And *_returned_* from the sepulcher and told all these things to the eleven and to all the rest.
+* `Luk 24:9` And having *_returned_* from the sepulcher, they told all these things to the eleven and to all the rest.
 * `Luk 24:33` And they rose the same hour, *_returned_* to Jerusalem, and found the eleven assembled and those who were with them,
-* `Luk 24:52` And they, having worshiped him, *_returned_* to Jerusalem with great joy,
+* `Luk 24:52` And they, having worshiped him, *_returned_* to Jerusalem with great joy
 * `Act 1:12` Then they *_returned_* to Jerusalem from the mountain called Olivet, which is from Jerusalem a sabbath day's journey.
 * `Act 5:22` But when the officers came and did not find them in the prison, they *_returned_* and reported,
 * `Act 8:25` And they, when they had testified and preached the word of the Lord, *_returned_* to Jerusalem and preached the gospel in many villages of the Samaritans.

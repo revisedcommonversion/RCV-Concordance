@@ -1335,7 +1335,7 @@ _1 verse containing WIDTH_
 * `Luk 1:5` There was in the days of Herod the king of Judea a certain priest named Zechariah, of the course of Abia. And his *_wife_* was of the daughters of Aaron, and her name was Elizabeth.
 * `Luk 1:13` But the angel said to him, "Do not fear, Zechariah, for your prayer is heard. Your *_wife_* Elizabeth shall bear you a son, and you shall call his name John.
 * `Luk 1:18` And Zechariah said to the angel, "By what shall I know this? For I am an old man and my *_wife_* is far advanced in years."
-* `Luk 1:24` And after those days his *_wife_* Elizabeth conceived and secluded herself five months, saying,
+* `Luk 1:24` And after those days his *_wife_* Elizabeth conceived and secluded herself for five months, saying,
 * `Luk 2:5` To be taxed with Mary his espoused *_wife_*, being great with child.
 * `Luk 3:19` But Herod the tetrarch, being reproved by him on account of Herodias, his brother Philip's *_wife_*, and for all the evils which Herod had done,
 * `Luk 4:38` And he arose out of the synagogue and entered into Simon's house. And the mother of Simon's *_wife_* was taken with a violent fever, and they implored him for her.
@@ -4772,7 +4772,7 @@ _2 verses containing WILES_
 * `Luk 21:10` Then he said to them, "Nation *_will_* rise against nation and kingdom against kingdom.
 * `Luk 21:11` Great earthquakes, famines, and pestilences *_will_* be in various places. And there *_will_* be fearful sights and great signs from heaven.
 * `Luk 21:12` "But before all these, they *_will_* lay their hands on you and persecute you, delivering you up to the synagogues and into prisons, being brought before kings and rulers for my name's sake.
-* `Luk 21:15` For I *_will_* give you a mouth and wisdom which all your adversaries shall not be able to gainsay nor resist.
+* `Luk 21:15` For I *_will_* give you a mouth and wisdom which all your adversaries shall not be able to gainsay or resist.
 * `Luk 21:16` And you *_will_* be betrayed by parents, brothers, kinsmen, and friends, and some of you they *_will_* cause to be put to death.
 * `Luk 21:17` And you *_will_* be hated by all men for my name's sake.
 * `Luk 21:26` Men's hearts *_will_* fail them for fear and for apprehension of those things which are coming on the earth, for the powers of heaven shall be shaken.
@@ -4783,7 +4783,7 @@ _2 verses containing WILES_
 * `Luk 22:42` Saying, "Father, if you are willing, remove this cup from me. Nevertheless, not my *_will_*, but yours be done."
 * `Luk 22:61` And the Lord turned and looked upon Peter. And Peter remembered the word of the Lord, how he had said to him, "Before the cock crows, you *_will_* deny me three times."
 * `Luk 22:67` Saying, "Are you the Christ? Tell us." And he said to them, "If I tell you, you *_will_* not believe.
-* `Luk 22:68` And if I also ask you, you *_will_* not answer me, nor let me go.
+* `Luk 22:68` And if I also ask you, you *_will_* not answer me or let me go.
 * `Luk 22:69` Hereafter, the Son of man *_will_* sit on the right hand of the power of God."
 * `Luk 23:16` I *_will_* therefore chastise him and release him."
 * `Luk 23:22` And he said to them the third time, "Why? What evil has he done? I have found no cause of death in him. I *_will_* therefore chastise him and let him go."
@@ -6204,7 +6204,7 @@ _1 verse containing WIRES_
 * `Luk 7:35` But *_wisdom_* is justified by all her children."
 * `Luk 11:31` The queen of the south shall rise up in the judgment with the men of this generation and condemn them. For she came from the utmost parts of the earth to hear the *_wisdom_* of Solomon, and behold, someone greater than Solomon is here.
 * `Luk 11:49` Therefore, the *_wisdom_* of God also said, 'I will send them prophets and apostles, and some of them they will slay and persecute,
-* `Luk 21:15` For I will give you a mouth and *_wisdom_* which all your adversaries shall not be able to gainsay nor resist.
+* `Luk 21:15` For I will give you a mouth and *_wisdom_* which all your adversaries shall not be able to gainsay or resist.
 * `Act 6:3` Therefore, brothers, select among you seven men of honest report, full of the Holy Spirit and *_wisdom_*, whom we may appoint over this business.
 * `Act 6:10` And they were not able to resist the *_wisdom_* and the Spirit by which he spoke.
 * `Act 7:10` And delivered him from all his afflictions and gave him favor and *_wisdom_* in the sight of Pharaoh king of Egypt, who made him governor over Egypt and all his house.

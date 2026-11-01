@@ -350,7 +350,7 @@
 * `Luk 15:8` "Or what *_woman_* having ten pieces of silver, if she loses one piece, does not light a candle, sweep the house, and diligently seek until she finds it?
 * `Luk 20:32` Last of all the *_woman_* also died.
 * `Luk 20:33` Therefore, in the resurrection, whose wife will the *_woman_* be? For seven had her for a wife."
-* `Luk 22:56` But a certain *_woman_*-servant beheld him as he sat by the fire and earnestly looked upon him, and said, "This man was also with him."
+* `Luk 22:56` But a certain *_woman_*-servant beheld him as he sat by the fire and earnestly looked upon him and said, "This man was also with him."
 * `Luk 22:57` And he denied him, saying, "*_Woman_*, I do not know him."
 * `Jhn 2:4` Jesus says to her, "*_Woman_*, what does that have to do with me and you? My hour has not yet come."
 * `Jhn 4:7` There comes a *_woman_* of Samaria to draw water. Jesus says to her, "Give me a drink."
@@ -462,7 +462,7 @@ _420 verses containing WOMAN_
 * `Mth 26:69` Now Peter sat outside in the palace. And a *_woman-servant_* came to him, saying, "You were also with Jesus of Galilee."
 * `Mth 26:71` And when he had gone out into the porch, another *_woman-servant_* saw him and said to those who were there, "This man was also with Jesus of Nazareth."
 * `Mrk 14:69` And a *_woman-servant_* saw him again and began to say to those who stood by, "This is one of them."
-* `Luk 22:56` But a certain *_woman-servant_* beheld him as he sat by the fire and earnestly looked upon him, and said, "This man was also with him."
+* `Luk 22:56` But a certain *_woman-servant_* beheld him as he sat by the fire and earnestly looked upon him and said, "This man was also with him."
 * `Jhn 18:17` Then the *_woman-servant_* who kept the door says to Peter, "Are you not also one of this man's disciples?" He says, "I am not."
 * `Act 12:13` And as Peter knocked at the door of the gate, a *_woman-servant_* named Rhoda came to listen.
 * `Act 16:16` And it came to pass as we went to prayer, a certain *_woman-servant_* possessed with a spirit of divination met us, who brought her masters much gain by soothsaying.
@@ -850,7 +850,7 @@ _19 verses containing WONDER_
 * `Luk 4:22` And all bore him testimony and *_wondered_* at the gracious words which proceeded out of his mouth. And they said, "Is this not Joseph's son?"
 * `Luk 8:25` And he said to them, "Where is your faith?" And they, being afraid, *_wondered_*, saying to one another, "What manner of man is this? For he commands even the winds and water, and they obey him."
 * `Luk 11:14` And he was casting out a demon, and it was mute. And it came to pass when the demon had gone out, that the mute spoke, and the people *_wondered_*.
-* `Luk 24:41` And while they still did not believe for joy and *_wondered_*, he said to them, "Do you have anything here for food?"
+* `Luk 24:41` And while they still did not believe because of joy and *_wondered_*, he said to them, "Do you have anything here for food?"
 * `Act 7:31` When Moses saw it, he *_wondered_* at the sight. And as he drew near to behold it, the voice of the Lord came to him,
 * `Act 8:13` Then Simon himself believed also. And when he was baptized, he continued with Philip and *_wondered_*, beholding the miracles and signs which were done.
 * `Rev 13:3` And I saw one of his heads as if it were wounded to death, and his deadly wound was healed. And all the world *_wondered_* after the beast.
@@ -3661,7 +3661,7 @@ _101 verses containing WORSHIP_
 * `Mth 28:17` And when they saw him, they *_worshiped_* him, but some doubted.
 * `Mrk 5:6` But when he saw Jesus afar off, he ran and *_worshiped_* him,
 * `Mrk 15:19` And they struck him on the head with a reed, spit upon him, and bowing their knees, *_worshiped_* him.
-* `Luk 24:52` And they, having *_worshiped_* him, returned to Jerusalem with great joy,
+* `Luk 24:52` And they, having *_worshiped_* him, returned to Jerusalem with great joy
 * `Jhn 4:20` Our fathers *_worshiped_* on this mountain, and you say that in Jerusalem is the place where men ought to worship."
 * `Jhn 9:38` And he said, "Lord, I believe." And he *_worshiped_* him.
 * `Act 10:25` And as Peter was coming in, Cornelius met him, fell down at his feet, and *_worshiped_* him.
@@ -5082,7 +5082,7 @@ _1 verse containing WRITINGS_
 * `Luk 22:37` For I say to you, that this which is *_written_* must still be accomplished in me: 'And he was reckoned among the transgressors.' For the things concerning me have an end."
 * `Luk 23:38` And also a superscription was *_written_* over him in letters of Greek, Latin, and Hebrew, "THIS IS THE KING OF THE JEWS."
 * `Luk 24:44` And he said to them, "These are the words which I spoke to you while I was still with you, that all things must be fulfilled which were *_written_* concerning me in the law of Moses, in the prophets, and in the psalms."
-* `Luk 24:46` And said to them, "Thus it is *_written_*, and thus it behooved Christ to suffer and to rise from the dead on the third day,
+* `Luk 24:46` And he said to them, "Thus it is *_written_*, and thus it behooved Christ to suffer and to rise from the dead on the third day,
 * `Jhn 2:17` And his disciples remembered that it was *_written_*, "The zeal of your house has eaten me up."
 * `Jhn 6:31` Our fathers ate manna in the desert. As it is *_written_*, 'He gave them bread from heaven to eat.'"
 * `Jhn 6:45` It is *_written_* in the prophets, 'And they shall be all taught from God.' Every man therefore who has heard and has learned from the Father comes to me.

@@ -1096,7 +1096,7 @@ _13 verses containing BREACHES_
 * `Luk 22:1` Now the feast of unleavened *_bread_* drew near, which is called the Passover.
 * `Luk 22:7` Then the day of unleavened *_bread_* came when the passover must be killed.
 * `Luk 22:19` And he took *_bread_*, gave thanks, broke it, and gave it to them, saying, "This is my body which is given for you. Do this in remembrance of me."
-* `Luk 24:30` And it came to pass, as he sat at the table with them, he took *_bread_*, blessed it, broke it, and gave it to them.
+* `Luk 24:30` And it came to pass as he sat at the table with them, that he took *_bread_*, blessed it, broke it, and gave it to them.
 * `Luk 24:35` And they told the things that were done in the way and how he was made known to them in breaking of *_bread_*.
 * `Jhn 6:5` When Jesus then lifted up his eyes and saw a great company come to him, he says to Philip, "Where shall we buy *_bread_* so that these may eat?"
 * `Jhn 6:7` Philip answered him, "Two hundred denarii worth of *_bread_* is not sufficient for them, so that each of them may receive a little."
@@ -2851,7 +2851,7 @@ _1 verse containing BROILED_
 * `Luk 8:29` (For he had commanded the unclean spirit to come out of the man. For often it had caught him, and he was kept bound with chains and in fetters, and he *_broke_* the bonds and was driven by the demon into the wilderness.)
 * `Luk 9:16` Then he took the five loaves and the two fish, and looking up to heaven, he blessed them, *_broke_* them, and gave them to the disciples to set before the multitude.
 * `Luk 22:19` And he took bread, gave thanks, *_broke_* it, and gave it to them, saying, "This is my body which is given for you. Do this in remembrance of me."
-* `Luk 24:30` And it came to pass, as he sat at the table with them, he took bread, blessed it, *_broke_* it, and gave it to them.
+* `Luk 24:30` And it came to pass as he sat at the table with them, that he took bread, blessed it, *_broke_* it, and gave it to them.
 * `Jhn 19:32` Then the soldiers came and *_broke_* the legs of the first and of the other who was crucified with him.
 * `1Co 11:24` And when he had given thanks, he *_broke_* it, and said, "Take, eat. This is my body which is broken for you. Do this in remembrance of me."
 

@@ -463,9 +463,9 @@ _2 verses containing TABITHA_
 * `Luk 14:15` And when one of those who sat at the *_table_* with him heard these things, he said to him, "Blessed is he who eats bread in the kingdom of God."
 * `Luk 16:21` And desiring to be fed with the crumbs which fell from the rich man's *_table_*. Moreover, the dogs came and licked his sores.
 * `Luk 22:21` But behold, the hand of him who betrays me is with me on the *_table_*.
-* `Luk 22:27` For which is greater, he who sits at the *_table_*, or he who serves? Is it not he who sits at the *_table_*? But I am among you as he who serves.
+* `Luk 22:27` For which is greater, he who sits at the *_table_* or he who serves? Is it not he who sits at the *_table_*? But I am among you as he who serves.
 * `Luk 22:30` So that you may eat and drink at my *_table_* in my kingdom and sit on thrones judging the twelve tribes of Israel."
-* `Luk 24:30` And it came to pass, as he sat at the *_table_* with them, he took bread, blessed it, broke it, and gave it to them.
+* `Luk 24:30` And it came to pass as he sat at the *_table_* with them, that he took bread, blessed it, broke it, and gave it to them.
 * `Jhn 12:2` There they made him a supper, and Martha served. And Lazarus was one of those who sat at the *_table_* with him.
 * `Jhn 13:28` Now no man at the *_table_* knew for what intent he spoke this to him.
 * `Rom 11:9` And David says, "Let their *_table_* be made a snare, a trap, a stumbling-block, and a recompense to them.
@@ -2090,7 +2090,7 @@ _24 verses containing TALK_
 * `Mrk 6:50` (For they all saw him and were troubled.) And immediately he *_talked_* with them, and says to them, "Be of good cheer. It is I. Do not be afraid."
 * `Luk 9:30` And behold, two men *_talked_* with him who were Moses and Elijah,
 * `Luk 24:14` And they *_talked_* together of all these things which had happened.
-* `Luk 24:15` And it came to pass, that while they *_talked_* together and reasoned, Jesus himself drew near and went with them.
+* `Luk 24:15` And it came to pass while they *_talked_* together and reasoned, that Jesus himself drew near and went with them.
 * `Luk 24:32` And they said to one another, "Did our hearts not burn within us while he *_talked_* with us by the way and while he opened the Scriptures to us?"
 * `Jhn 4:27` And upon this, his disciples came and marveled that he *_talked_* with the woman. Yet no man said, "What do you seek?" or, "Why do you talk with her?"
 * `Act 10:27` And as he *_talked_* with him, he went in and found many who had come together.
