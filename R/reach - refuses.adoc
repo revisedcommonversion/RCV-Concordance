@@ -801,7 +801,7 @@ _1 verse containing RECALL_
 == RECEIPT
 
 * `Mth 9:9` And as Jesus was passing from there, he saw a man named Matthew sitting at the *_receipt_* of custom. And he says to him, "Follow me." And he arose and followed him.
-* `Mrk 2:14` And as he passed by, he saw Levi the son of Alpheus, sitting at the *_receipt_* of custom, and said to him, "Follow me." And he arose and followed him.
+* `Mrk 2:14` And as he passed by, he saw Levi the son of Alpheus sitting at the *_receipt_* of custom. And he said to him, "Follow me." And he arose and followed him.
 * `Luk 5:27` And after these things, he went forth and saw a tax collector named Levi sitting at the *_receipt_* of custom. And he said to him, "Follow me."
 
 _3 verses containing RECEIPT_

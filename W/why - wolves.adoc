@@ -312,7 +312,7 @@
 * `Mth 27:46` And about the ninth hour Jesus cried with a loud voice, saying, "Eli, Eli, lama sabachthani?" (That is to say, "My God, my God, *_why_* have you forsaken me?")
 * `Mrk 2:7` "*_Why_* does this man thus speak blasphemies? Who can forgive sins but God only?"
 * `Mrk 2:8` And immediately, when Jesus perceived in his spirit that they thus reasoned within themselves, he said to them, "*_Why_* do you reason these things in your hearts?
-* `Mrk 2:18` And the disciples of John and of the Pharisees were fasting, and they come, and say to him, "*_Why_* do the disciples of John and of the Pharisees fast, but your disciples do not fast?"
+* `Mrk 2:18` And the disciples of John and the Pharisees were fasting. So they come and say to him, "*_Why_* do the disciples of John and of the Pharisees fast, but your disciples do not fast?"
 * `Mrk 2:24` And the Pharisees said to him, "Behold, *_why_* do they do on the sabbath that which is not lawful?"
 * `Mrk 4:40` And he said to them, "*_Why_* are you so fearful? How is it that you have no faith?"
 * `Mrk 5:35` While he was still speaking, there came from the ruler of the synagogue's house some who said, "Your daughter is dead. *_Why_* do you trouble the Master any further?"
@@ -1435,7 +1435,7 @@ _369 verses containing WIFE_
 * `Hos 13:8` I will meet them like a bear that is bereaved of her whelps and will rend the enclosure of their heart. And there I will devour them like a lion. The *_wild_* beast shall tear them.
 * `Mth 3:4` And the same John had his clothing of camel's hair and a leather girdle around his loins. And his food was locusts and *_wild_* honey.
 * `Mrk 1:6` And John was clothed with camel's hair, with a leather girdle around his loins, and he ate locusts and *_wild_* honey.
-* `Mrk 1:13` And he was there in the wilderness forty days tempted by Satan. He was with the *_wild_* beasts, and the angels ministered to him.
+* `Mrk 1:13` And he was there in the wilderness for forty days, being tempted by Satan. He was with the *_wild_* beasts, and the angels ministered to him.
 * `Act 10:12` In which were all manner of four-footed beasts of the earth, *_wild_* beasts, creeping animals, and birds of the air.
 * `Act 11:6` Upon which when I had fastened my eyes, I considered, and saw four-footed beasts of the earth, *_wild_* beasts, creeping animals, and birds of the air.
 * `Rom 11:17` And if some of the branches are broken off, and you, being a *_wild_* olive-tree, are implanted among them, and with them partake of the root and fatness of the olive-tree,
@@ -1718,7 +1718,7 @@ _1 verse containing WILD-GOAT_
 * `Mrk 1:3` 'The voice of one crying in the *_wilderness_*, "Prepare the way of the Lord. Make his paths straight."'"
 * `Mrk 1:4` John was baptizing in the *_wilderness_* and preaching the baptism of repentance for the remission of sins.
 * `Mrk 1:12` And immediately the Spirit drives him into the *_wilderness_*.
-* `Mrk 1:13` And he was there in the *_wilderness_* forty days tempted by Satan. He was with the wild beasts, and the angels ministered to him.
+* `Mrk 1:13` And he was there in the *_wilderness_* for forty days, being tempted by Satan. He was with the wild beasts, and the angels ministered to him.
 * `Mrk 8:4` And his disciples answered him, "From where can a man satisfy these men with bread here in the *_wilderness_*?"
 * `Luk 1:80` And the child grew and became strong in spirit and was in the *_wilderness_* until the day of his showing to Israel.
 * `Luk 3:2` Annas and Caiaphas being the high priests, the word of God came to John the son of Zechariah in the *_wilderness_*.
@@ -5222,7 +5222,7 @@ _1 verse containing WILLFULLY_
 * `Mth 8:3` And Jesus put forth his hand and touched him, saying, "I am *_willing_*. Be clean." And immediately his leprosy was cleansed.
 * `Mth 26:41` Watch and pray so that you do not enter into temptation. The spirit indeed is *_willing_*, but the flesh is weak."
 * `Mrk 1:40` And there came a leper to him, imploring him, and kneeling down to him and saying to him, "If you are *_willing_*, you can make me clean."
-* `Mrk 1:41` And Jesus, moved with compassion, put forth his hand and touched him, and says to him, "I am *_willing_*. Be clean."
+* `Mrk 1:41` And Jesus, moved with compassion, put forth his hand, touched him, and says to him, "I am *_willing_*. Be clean."
 * `Mrk 15:15` And so Pilate, *_willing_* to content the people, released Barabbas to them, and having scourged Jesus, delivered him to be crucified.
 * `Luk 5:12` And it came to pass when he was in a certain city, that behold, a man full of leprosy, who, seeing Jesus, fell on his face and implored him, saying, "Lord, if you are *_willing_*, you can make me clean."
 * `Luk 5:13` And he put forth his hand and touched him, saying, "I am *_willing_*. Be clean." And immediately the leprosy departed from him.

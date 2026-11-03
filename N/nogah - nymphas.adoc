@@ -674,7 +674,7 @@ _1 verse containing NOTED_
 * `Mth 26:62` And the high priest arose and said to him, "Do you answer *_nothing_*? What is it which these testify against you?"
 * `Mth 27:12` And when he was accused by the chief priests and elders, he answered *_nothing_*.
 * `Mth 27:19` When he was sitting on the judgment-seat, his wife sent to him, saying, "Have *_nothing_* to do with that just man, for I have suffered many things this day in a dream because of him."
-* `Mrk 1:44` And says to him, "See that you say *_nothing_* to any man. But go, show yourself to the priest and offer for your cleansing those things which Moses commanded, for a testimony to them."
+* `Mrk 1:44` And says to him, "See that you say *_nothing_* to any man. But go, show yourself to the priest and offer for your cleansing those things which Moses commanded, as a testimony to them."
 * `Mrk 4:22` For there is *_nothing_* hid which shall not be manifested, neither has anything been kept secret, but that it should come abroad.
 * `Mrk 6:8` And he commanded them that they should take *_nothing_* for their journey, except a staff only—no bag, no bread, no money in their purse—
 * `Mrk 6:36` Send them away so that they may go into the country around and into the villages and buy themselves bread, for they have *_nothing_* to eat."
@@ -1828,7 +1828,7 @@ _1 verse containing NOVICE_
 * `Mth 27:62` *_Now_* on the next day that followed the day of the preparation, the chief priests and Pharisees came together to Pilate,
 * `Mth 28:1` *_Now_* after the sabbath, as it began to dawn toward the first day of the week, Mary Magdalene and the other Mary came to see the sepulcher.
 * `Mth 28:11` *_Now_* when they were going, behold, some of the watch came into the city and showed to the chief priests all the things that had been done.
-* `Mrk 1:14` *_Now_* after John was put in prison, Jesus came into Galilee, preaching the gospel of the kingdom of God,
+* `Mrk 1:14` *_Now_* after John was put in prison, Jesus came into Galilee, preaching the gospel of the kingdom of God
 * `Mrk 1:16` *_Now_* as he was walking by the sea of Galilee, he saw Simon and Andrew his brother casting a net into the sea, for they were fishermen.
 * `Mrk 4:37` And there arose a great storm of wind, and the waves beat into the boat so that it was *_now_* full.
 * `Mrk 5:11` *_Now_* there was a great herd of swine feeding near the mountains.

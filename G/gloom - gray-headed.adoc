@@ -1834,7 +1834,7 @@ _1 verse containing GNAWED_
 * `Mth 28:10` Then Jesus said to them, "Do not be afraid. *_Go_* tell my brothers to *_go_* into Galilee, and there they shall see me."
 * `Mth 28:19` Therefore, *_go_* and make disciples of all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Spirit,
 * `Mrk 1:38` And he said to them, "Let us *_go_* into the next towns so that I may preach there also, for I have come for this purpose."
-* `Mrk 1:44` And says to him, "See that you say nothing to any man. But *_go_*, show yourself to the priest and offer for your cleansing those things which Moses commanded, for a testimony to them."
+* `Mrk 1:44` And says to him, "See that you say nothing to any man. But *_go_*, show yourself to the priest and offer for your cleansing those things which Moses commanded, as a testimony to them."
 * `Mrk 2:11` "I say to you, arise, take up your bed, and *_go_* into your house."
 * `Mrk 5:19` Yet Jesus did not allow him, but says to him, "*_Go_* home to your friends and tell them how the Lord has done great things for you and has had compassion on you."
 * `Mrk 5:34` And he said to her, "Daughter, your faith has made you whole. *_Go_* in peace and be healed of your infirmity."
@@ -4940,12 +4940,12 @@ _1 verse containing GOBLET_
 * `Mth 27:46` And about the ninth hour Jesus cried with a loud voice, saying, "Eli, Eli, lama sabachthani?" (That is to say, "My *_God_*, my *_God_*, why have you forsaken me?")
 * `Mth 27:54` Now when the centurion and those who were with him watching Jesus saw the earthquake and those things that were done, they feared greatly, saying, "Truly this was the Son of *_God_*."
 * `Mrk 1:1` [The beginning of the gospel of Jesus Christ the Son of *_God_*.]
-* `Mrk 1:14` Now after John was put in prison, Jesus came into Galilee, preaching the gospel of the kingdom of *_God_*,
+* `Mrk 1:14` Now after John was put in prison, Jesus came into Galilee, preaching the gospel of the kingdom of *_God_*
 * `Mrk 1:15` And saying, "The time is fulfilled and the kingdom of *_God_* is at hand. Repent and believe the gospel."
 * `Mrk 1:24` Saying, "Leave us alone. What have we to do with you, Jesus of Nazareth? Have you come to destroy us? I know who you are—the Holy One of *_God_*."
 * `Mrk 2:7` "Why does this man thus speak blasphemies? Who can forgive sins but *_God_* only?"
 * `Mrk 2:12` And immediately he arose, took up the bed, and went forth before them all. Therefore, they were all amazed and glorified *_God_*, saying, "We never saw it in this fashion."
-* `Mrk 2:26` How he went into the house of *_God_* in the days of Abiathar the high priest and ate the show-bread, which it is not lawful to eat, except for the priests, and also gave some to those who were with him?"
+* `Mrk 2:26` How he went into the house of *_God_* in the days of Abiathar the high priest and ate the show-bread, which it is not lawful to eat except for the priests, and also gave some to those who were with him?"
 * `Mrk 3:11` And unclean spirits, when they saw him, fell down before him and cried, saying, "You are the Son of *_God_*."
 * `Mrk 3:35` For whoever does the will of *_God_*, the same is my brother, my sister, and mother."
 * `Mrk 4:11` And he said to them, "To you it is given to know the mystery of the kingdom of *_God_*, but to those who are outside, all these things are done in parables,
@@ -8170,7 +8170,7 @@ _14 verses containing GOSHEN_
 * `Mth 24:14` And this *_gospel_* of the kingdom shall be preached in all the world for a testimony to all nations. And then the end shall come.
 * `Mth 26:13` Truly I say to you, wherever this *_gospel_* is preached in the whole world, this, which this woman has done, shall also be told there for a memorial of her."
 * `Mrk 1:1` [The beginning of the *_gospel_* of Jesus Christ the Son of God.]
-* `Mrk 1:14` Now after John was put in prison, Jesus came into Galilee, preaching the *_gospel_* of the kingdom of God,
+* `Mrk 1:14` Now after John was put in prison, Jesus came into Galilee, preaching the *_gospel_* of the kingdom of God
 * `Mrk 1:15` And saying, "The time is fulfilled and the kingdom of God is at hand. Repent and believe the *_gospel_*."
 * `Mrk 8:35` For whoever will save his life shall lose it, but whoever loses his life for my sake and the *_gospel_*'s, the same shall save it.
 * `Mrk 10:29` Jesus answered and said, "Truly I say to you, there is no man who has left house, brothers, sisters, father, mother, wife, children, or lands for my sake and the *_gospel_*'s,

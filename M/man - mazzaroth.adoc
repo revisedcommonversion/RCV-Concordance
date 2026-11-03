@@ -1652,16 +1652,16 @@
 * `Mth 27:47` Some of those who stood there, when they heard that, said, "This *_man_* calls for Elijah."
 * `Mth 27:57` When the evening had come, there came a rich *_man_* of Arimathea, named Joseph, who also himself was a disciple of Jesus.
 * `Mrk 1:23` And there was in their synagogue a *_man_* with an unclean spirit, and he cried out,
-* `Mrk 1:44` And says to him, "See that you say nothing to any *_man_*. But go, show yourself to the priest and offer for your cleansing those things which Moses commanded, for a testimony to them."
+* `Mrk 1:44` And says to him, "See that you say nothing to any *_man_*. But go, show yourself to the priest and offer for your cleansing those things which Moses commanded, as a testimony to them."
 * `Mrk 2:7` "Why does this *_man_* thus speak blasphemies? Who can forgive sins but God only?"
 * `Mrk 2:10` But so that you may know that the Son of *_man_* has power on earth to forgive sins"—he says to the paralytic—
-* `Mrk 2:21` "No *_man_* also sews a patch of new cloth on an old garment, or else the new piece that filled it up takes away from the old and the rent is made worse.
+* `Mrk 2:21` "No *_man_* also sews a patch of new cloth on an old garment, or else the new piece that filled it up takes away from the old, and the rent is made worse.
 * `Mrk 2:22` And no *_man_* puts new wine into old bottles, or else the new wine bursts the bottles, and the wine is spilled and the bottles will be marred. But new wine must be put into new bottles."
 * `Mrk 2:27` And he said to them, "The sabbath was made for *_man_*, and not *_man_* for the sabbath.
 * `Mrk 2:28` Therefore, the Son of *_man_* is Lord also of the sabbath."
 * `Mrk 3:1` And he entered again into the synagogue, and there was a *_man_* there who had a withered hand.
 * `Mrk 3:3` And he says to the *_man_* who had the withered hand, "Stand forth."
-* `Mrk 3:5` And when he had looked around at them with anger, being grieved for the hardness of their hearts, he says to the *_man_*, "Stretch forth your hand." And he stretched it out and his hand was restored whole as the other.
+* `Mrk 3:5` And when he had looked around at them with anger, being grieved for the hardness of their hearts, he says to the *_man_*, "Stretch forth your hand." And he stretched it out and his hand was restored as whole as the other.
 * `Mrk 3:27` No *_man_* can enter into a strong *_man_*'s house and seize his goods unless he first binds the strong *_man_*. And then he will plunder his house.
 * `Mrk 4:23` If any *_man_* has ears to hear, let him hear."
 * `Mrk 4:26` And he said, "The kingdom of God is as if a *_man_* should cast seed into the ground.
@@ -3286,8 +3286,8 @@ _1 verse containing MANTLES_
 * `Mth 27:55` And *_many_* women were there (beholding at a distance) who followed Jesus from Galilee, ministering to him,
 * `Mrk 1:34` And he healed *_many_* who were sick with various diseases and cast out *_many_* demons. And he did not allow the demons to speak because they knew him.
 * `Mrk 2:2` And immediately *_many_* were assembled so that there was no room to receive them, not even at the door. And he preached the word to them.
-* `Mrk 2:15` And it came to pass, that as Jesus sat at the table in his house, *_many_* tax collectors and sinners also sat together with Jesus and his disciples, for there were *_many_* and they followed him.
-* `Mrk 3:10` For he had healed *_many_*; therefore, as *_many_* as had diseases pressed upon him to touch him.
+* `Mrk 2:15` And it came to pass as Jesus sat at the table in his house, that *_many_* tax collectors and sinners also sat together with Jesus and his disciples, for there were *_many_* and they followed him.
+* `Mrk 3:10` For he had healed *_many_*, so that as *_many_* as had diseases pressed upon him to touch him.
 * `Mrk 4:2` And he taught them *_many_* things by parables and said to them in his doctrine,
 * `Mrk 4:33` And with *_many_* such parables he spoke the word to them, as they were able to hear it.
 * `Mrk 5:9` And he asked him, "What is your name?" And he answered, saying, "My name is Legion, for we are *_many_*."

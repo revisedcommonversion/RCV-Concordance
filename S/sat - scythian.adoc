@@ -106,9 +106,9 @@
 * `Mth 26:58` But Peter followed him at a distance to the high priest's palace, went in, and *_sat_* with the servants to see the end.
 * `Mth 26:69` Now Peter *_sat_* outside in the palace. And a woman-servant came to him, saying, "You were also with Jesus of Galilee."
 * `Mth 28:2` And behold, there was a great earthquake, for the angel of the Lord descended from heaven, came and rolled back the stone from the door, and *_sat_* upon it.
-* `Mrk 2:15` And it came to pass, that as Jesus *_sat_* at the table in his house, many tax collectors and sinners also *_sat_* together with Jesus and his disciples, for there were many and they followed him.
+* `Mrk 2:15` And it came to pass as Jesus *_sat_* at the table in his house, that many tax collectors and sinners also *_sat_* together with Jesus and his disciples, for there were many and they followed him.
 * `Mrk 3:32` And the multitude *_sat_* around him, and they said to him, "Behold, your mother and your brothers outside seek for you."
-* `Mrk 3:34` And he looked around at those who *_sat_* around him, and said, "Behold, my mother and my brothers!
+* `Mrk 3:34` And he looked around at those who *_sat_* around him and said, "Behold, my mother and my brothers!
 * `Mrk 4:1` And he began again to teach by the sea-side. And there was gathered to him a great multitude so that he entered into a boat and *_sat_* on the sea, while the whole multitude was by the sea on the land.
 * `Mrk 6:22` And when the daughter of the said Herodias came in and danced, she pleased Herod and those who *_sat_* with him. And the king said to the girl, "Ask of me whatever you wish and I will give it to you."
 * `Mrk 6:26` And the king was exceedingly sorry. Yet for his oath's sake and for their sakes who *_sat_* with him, he would not reject her.
@@ -212,7 +212,7 @@ _186 verses containing SAT_
 * `Mth 4:10` Then Jesus says to him, "Be gone, *_Satan_*, for it is written, 'You shall worship the Lord your God, and you shall serve him only.'"
 * `Mth 12:26` And if *_Satan_* casts out *_Satan_*, he is divided against himself. How then shall his kingdom stand?
 * `Mth 16:23` But he turned and said to Peter, "Get behind me, *_Satan_*. You are an offense to me, for you do not savor the things that are of God, but those that are of men."
-* `Mrk 1:13` And he was there in the wilderness forty days tempted by *_Satan_*. He was with the wild beasts, and the angels ministered to him.
+* `Mrk 1:13` And he was there in the wilderness for forty days, being tempted by *_Satan_*. He was with the wild beasts, and the angels ministered to him.
 * `Mrk 3:23` And he called them to him and said to them in parables, "How can *_Satan_* cast out *_Satan_*?
 * `Mrk 3:26` And if *_Satan_* rises up against himself and is divided, he cannot stand, but has an end.
 * `Mrk 4:15` And these are those by the wayside where the word is sown, but when they have heard, *_Satan_* comes immediately and takes away the word that was sown in their hearts.
@@ -1519,7 +1519,7 @@ _6 verses containing SAVORY_
 * `Mrk 1:19` And when he had gone a little farther from there, he *_saw_* James the son of Zebedee and John his brother, who also were in the boat mending their nets.
 * `Mrk 2:5` When Jesus *_saw_* their faith, he said to the paralytic, "Son, your sins are forgiven."
 * `Mrk 2:12` And immediately he arose, took up the bed, and went forth before them all. Therefore, they were all amazed and glorified God, saying, "We never *_saw_* it in this fashion."
-* `Mrk 2:14` And as he passed by, he *_saw_* Levi the son of Alpheus, sitting at the receipt of custom, and said to him, "Follow me." And he arose and followed him.
+* `Mrk 2:14` And as he passed by, he *_saw_* Levi the son of Alpheus sitting at the receipt of custom. And he said to him, "Follow me." And he arose and followed him.
 * `Mrk 2:16` And when the scribes and Pharisees *_saw_* him eating with tax collectors and sinners, they said to his disciples, "How is it that he eats and drinks with tax collectors and sinners?"
 * `Mrk 3:11` And unclean spirits, when they *_saw_* him, fell down before him and cried, saying, "You are the Son of God."
 * `Mrk 5:6` But when he *_saw_* Jesus afar off, he ran and worshiped him,
@@ -2427,10 +2427,10 @@ _3 verses containing SAWS_
 * `Mth 27:46` And about the ninth hour Jesus cried with a loud voice, saying, "Eli, Eli, lama sabachthani?" (That is to *_say_*, "My God, my God, why have you forsaken me?")
 * `Mth 27:64` Therefore, command that the sepulcher be made secure until the third day, lest his disciples come by night and steal him away and *_say_* to the people, 'He has risen from the dead.' Thus the last error will be worse than the first."
 * `Mth 28:13` Saying, "*_Say_* that his disciples came by night and stole him away while we slept.
-* `Mrk 1:44` And says to him, "See that you *_say_* nothing to any man. But go, show yourself to the priest and offer for your cleansing those things which Moses commanded, for a testimony to them."
+* `Mrk 1:44` And says to him, "See that you *_say_* nothing to any man. But go, show yourself to the priest and offer for your cleansing those things which Moses commanded, as a testimony to them."
 * `Mrk 2:9` Which is easier, to *_say_* to the paralytic, 'Your sins are forgiven,' or to *_say_*, 'Arise, take up your bed, and walk'?
 * `Mrk 2:11` "I *_say_* to you, arise, take up your bed, and go into your house."
-* `Mrk 2:18` And the disciples of John and of the Pharisees were fasting, and they come, and *_say_* to him, "Why do the disciples of John and of the Pharisees fast, but your disciples do not fast?"
+* `Mrk 2:18` And the disciples of John and the Pharisees were fasting. So they come and *_say_* to him, "Why do the disciples of John and of the Pharisees fast, but your disciples do not fast?"
 * `Mrk 3:28` "Truly I *_say_* to you, the sons of men shall be forgiven of all sins and any blasphemies with which they shall blaspheme.
 * `Mrk 4:38` And he was in the back part of the boat asleep on a pillow. And they wake him, and *_say_* to him, "Master, do you not care that we perish?"
 * `Mrk 5:31` And his disciples said to him, "You see the multitude thronging you and you *_say_*, 'Who touched me?'"
@@ -3828,7 +3828,7 @@ _1010 verses containing SAY_
 * `Mrk 1:40` And there came a leper to him, imploring him, and kneeling down to him and *_saying_* to him, "If you are willing, you can make me clean."
 * `Mrk 2:12` And immediately he arose, took up the bed, and went forth before them all. Therefore, they were all amazed and glorified God, *_saying_*, "We never saw it in this fashion."
 * `Mrk 3:11` And unclean spirits, when they saw him, fell down before him and cried, *_saying_*, "You are the Son of God."
-* `Mrk 3:33` And he answered them, *_saying_*, "Who is my mother, or my brothers?"
+* `Mrk 3:33` And he answered them, *_saying_*, "Who is my mother or my brothers?"
 * `Mrk 5:9` And he asked him, "What is your name?" And he answered, *_saying_*, "My name is Legion, for we are many."
 * `Mrk 5:12` And all the demons implored him, *_saying_*, "Send us into the swine so that we may enter into them."
 * `Mrk 5:23` And implored him greatly, *_saying_*, "My little daughter lies at the point of death. I pray you, come and lay your hands on her so that she may be healed, and she will live."
@@ -5163,13 +5163,13 @@ _31 verses containing SAYINGS_
 * `Mth 26:64` Jesus *_says_* to him, "You have said. Nevertheless, I say to you, hereafter you shall see the Son of man sitting on the right hand of power and 'coming in the clouds of heaven.'"
 * `Mth 27:13` Then Pilate *_says_* to him, "Do you not hear how many things they testify against you?"
 * `Mth 27:22` Pilate *_says_* to them, "What shall I do then with Jesus who is called Christ?" They all say to him, "Let him be crucified."
-* `Mrk 1:41` And Jesus, moved with compassion, put forth his hand and touched him, and *_says_* to him, "I am willing. Be clean."
-* `Mrk 1:44` And *_says_* to him, "See that you say nothing to any man. But go, show yourself to the priest and offer for your cleansing those things which Moses commanded, for a testimony to them."
+* `Mrk 1:41` And Jesus, moved with compassion, put forth his hand, touched him, and *_says_* to him, "I am willing. Be clean."
+* `Mrk 1:44` And *_says_* to him, "See that you say nothing to any man. But go, show yourself to the priest and offer for your cleansing those things which Moses commanded, as a testimony to them."
 * `Mrk 2:10` But so that you may know that the Son of man has power on earth to forgive sins"—he *_says_* to the paralytic—
 * `Mrk 2:17` When Jesus heard it, he *_says_* to them, "Those who are in health have no need for a physician, but those who are sick do. I did not come to call the righteous, but sinners to repentance."
 * `Mrk 3:3` And he *_says_* to the man who had the withered hand, "Stand forth."
 * `Mrk 3:4` And he *_says_* to them, "Is it lawful to do good on the sabbath or to do evil, to save life or to kill?" But they held their peace.
-* `Mrk 3:5` And when he had looked around at them with anger, being grieved for the hardness of their hearts, he *_says_* to the man, "Stretch forth your hand." And he stretched it out and his hand was restored whole as the other.
+* `Mrk 3:5` And when he had looked around at them with anger, being grieved for the hardness of their hearts, he *_says_* to the man, "Stretch forth your hand." And he stretched it out and his hand was restored as whole as the other.
 * `Mrk 4:35` And the same day, when the evening had come, he *_says_* to them, "Let us pass over to the other side."
 * `Mrk 5:19` Yet Jesus did not allow him, but *_says_* to him, "Go home to your friends and tell them how the Lord has done great things for you and has had compassion on you."
 * `Mrk 5:36` As soon as Jesus heard the word that was spoken, he *_says_* to the ruler of the synagogue, "Do not be afraid, only believe."

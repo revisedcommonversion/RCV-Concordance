@@ -372,15 +372,15 @@ _1 verse containing JESURUN_
 * `Mth 28:18` And *_Jesus_* came and spoke to them, saying, "All power is given to me in heaven and upon earth.
 * `Mrk 1:1` [The beginning of the gospel of *_Jesus_* Christ the Son of God.]
 * `Mrk 1:9` And it came to pass in those days, that *_Jesus_* came from Nazareth to Galilee and was baptized by John in the Jordan.
-* `Mrk 1:14` Now after John was put in prison, *_Jesus_* came into Galilee, preaching the gospel of the kingdom of God,
+* `Mrk 1:14` Now after John was put in prison, *_Jesus_* came into Galilee, preaching the gospel of the kingdom of God
 * `Mrk 1:17` And *_Jesus_* said to them, "Come after me and I will make you become fishers of men."
 * `Mrk 1:24` Saying, "Leave us alone. What have we to do with you, *_Jesus_* of Nazareth? Have you come to destroy us? I know who you are—the Holy One of God."
 * `Mrk 1:25` And *_Jesus_* rebuked him, saying, "Hold your peace and come out of him."
-* `Mrk 1:41` And *_Jesus_*, moved with compassion, put forth his hand and touched him, and says to him, "I am willing. Be clean."
+* `Mrk 1:41` And *_Jesus_*, moved with compassion, put forth his hand, touched him, and says to him, "I am willing. Be clean."
 * `Mrk 1:45` But he went out and began to publish it much and to blaze abroad the matter; therefore, *_Jesus_* could no longer openly enter into the city, but was outside in desolate places. And they came to him from every quarter.
 * `Mrk 2:5` When *_Jesus_* saw their faith, he said to the paralytic, "Son, your sins are forgiven."
 * `Mrk 2:8` And immediately, when *_Jesus_* perceived in his spirit that they thus reasoned within themselves, he said to them, "Why do you reason these things in your hearts?
-* `Mrk 2:15` And it came to pass, that as *_Jesus_* sat at the table in his house, many tax collectors and sinners also sat together with *_Jesus_* and his disciples, for there were many and they followed him.
+* `Mrk 2:15` And it came to pass as *_Jesus_* sat at the table in his house, that many tax collectors and sinners also sat together with *_Jesus_* and his disciples, for there were many and they followed him.
 * `Mrk 2:17` When *_Jesus_* heard it, he says to them, "Those who are in health have no need for a physician, but those who are sick do. I did not come to call the righteous, but sinners to repentance."
 * `Mrk 2:19` And *_Jesus_* said to them, "Can the friends of the bridegroom fast while the bridegroom is with them? As long as they have the bridegroom with them, they cannot fast.
 * `Mrk 3:7` But *_Jesus_* withdrew himself with his disciples to the sea. And a great multitude from Galilee followed him, and from Judea,
@@ -3170,10 +3170,10 @@ _27 verses containing JOHANAN_
 * `Mrk 1:4` *_John_* was baptizing in the wilderness and preaching the baptism of repentance for the remission of sins.
 * `Mrk 1:6` And *_John_* was clothed with camel's hair, with a leather girdle around his loins, and he ate locusts and wild honey.
 * `Mrk 1:9` And it came to pass in those days, that Jesus came from Nazareth to Galilee and was baptized by *_John_* in the Jordan.
-* `Mrk 1:14` Now after *_John_* was put in prison, Jesus came into Galilee, preaching the gospel of the kingdom of God,
+* `Mrk 1:14` Now after *_John_* was put in prison, Jesus came into Galilee, preaching the gospel of the kingdom of God
 * `Mrk 1:19` And when he had gone a little farther from there, he saw James the son of Zebedee and *_John_* his brother, who also were in the boat mending their nets.
 * `Mrk 1:29` And immediately, when they had come out of the synagogue, they entered into the house of Simon and Andrew, with James and *_John_*.
-* `Mrk 2:18` And the disciples of *_John_* and of the Pharisees were fasting, and they come, and say to him, "Why do the disciples of *_John_* and of the Pharisees fast, but your disciples do not fast?"
+* `Mrk 2:18` And the disciples of *_John_* and the Pharisees were fasting. So they come and say to him, "Why do the disciples of *_John_* and of the Pharisees fast, but your disciples do not fast?"
 * `Mrk 3:17` James the son of Zebedee and *_John_* the brother of James (he surnamed them Boanerges, which is, Sons of Thunder),
 * `Mrk 5:37` And he allowed no man to follow him, except Peter, James, and *_John_* the brother of James.
 * `Mrk 6:14` And king Herod heard about him (for his name was spread abroad), and he said, "*_John_* the Baptist has risen from the dead, and therefore, mighty works show themselves forth in him."
