@@ -1675,13 +1675,13 @@
 * `Mrk 6:2` And when the sabbath had come, he began to teach in the synagogue. And many who heard him were astonished, saying, "From where did this *_man_* get these things? And what wisdom is this which is given to him that even such mighty works are wrought by his hands?
 * `Mrk 6:20` For Herod feared John and kept him safe, knowing that he was a just and holy *_man_*. And when he heard him, he was very perplexed, yet he heard him gladly.
 * `Mrk 7:11` But you say, 'If a *_man_* says to his father or mother, "Whatever you might be profited by me is Corban," (that is to say, a gift to God) he shall be free.'
-* `Mrk 7:15` There is nothing from outside a *_man_*, that entering into him can defile him; however, it is the things which come out of him that defile the *_man_*.
+* `Mrk 7:15` There is nothing from outside a *_man_* entering into him that can defile him; however, it is the things which come out of him that defile the *_man_*.
 * `Mrk 7:16` If any *_man_* has ears to hear, let him hear."
 * `Mrk 7:18` And he says to them, "Are you so void of understanding also? Do you not perceive, that whatever thing from outside enters into the *_man_*, it cannot defile him,
 * `Mrk 7:20` And he said, "That which comes out of the *_man_*, that defiles the *_man_*.
 * `Mrk 7:23` All these evil things come from within and defile the *_man_*."
 * `Mrk 7:24` And from there he arose and went into the borders of Tyre and Sidon. He entered into a house and wished to have no *_man_* know it, but he could not be hid.
-* `Mrk 7:36` And he charged them that they should tell no *_man_*. But the more he charged them, so much the more a great deal they published it,
+* `Mrk 7:36` And he charged them that they should tell no *_man_*. But the more he charged them, so much the more a great deal they published it.
 * `Mrk 8:4` And his disciples answered him, "From where can a *_man_* satisfy these men with bread here in the wilderness?"
 * `Mrk 8:22` And he comes to Bethsaida, and they bring a blind *_man_* to him and implored him to touch him.
 * `Mrk 8:23` And he took the blind *_man_* by the hand and led him out of the town. And when he had spit on his eyes and put his hands upon him, he asked him if he saw anything.
@@ -3301,7 +3301,7 @@ _1 verse containing MANTLES_
 * `Mrk 6:34` And Jesus, when he came out, saw *_many_* people and was moved with compassion toward them because they were like sheep not having a shepherd. And he began to teach them *_many_* things.
 * `Mrk 6:38` He says to them, "How *_many_* loaves do you have? Go and see." And when they knew, they say, "Five, and two fish."
 * `Mrk 6:56` And wherever he entered, into villages, cities, or country, they laid the sick in the streets and implored him that they might touch at least the fringe of his garment. And as *_many_* as touched him were healed.
-* `Mrk 7:4` And when they come from the market, they do not eat unless they wash. And there are *_many_* other things which they have received to hold, as the washing of cups, pots, brazen vessels, and tables.
+* `Mrk 7:4` And when they come from the market, they do not eat unless they wash. And there are *_many_* other things which they have received to hold, such as the washing of cups, pots, brazen vessels, and tables.
 * `Mrk 7:8` For laying aside the commandment of God, you hold the tradition of men, such as the washing of pots and cups. And you do *_many_* other similar things."
 * `Mrk 7:13` Making the word of God of no effect through your traditions, which you have delivered. And you do *_many_* similar things."
 * `Mrk 8:5` And he asked them, "How *_many_* loaves do you have?" And they said, "Seven."
@@ -3309,7 +3309,7 @@ _1 verse containing MANTLES_
 * `Mrk 8:20` "And when I divided the seven among four thousand, how *_many_* baskets full of fragments did you take up?" And they said, "Seven."
 * `Mrk 8:31` And he began to teach them that the Son of man must suffer *_many_* things and be rejected by the elders, the chief priests, and scribes, and be killed, and after three days rise again.
 * `Mrk 9:12` And he answered and told them, "Elijah truly comes first and restores all things. How is it written concerning the Son of man that he must suffer *_many_* things and be set at nothing?
-* `Mrk 9:26` And the spirit cried, shook him severely, and came out of him. And he was as one dead, so that *_many_* said, "He is dead."
+* `Mrk 9:26` And the spirit cried, shook him severely, and came out of him. And he became like a corpse, so that *_many_* said, "He is dead."
 * `Mrk 10:31` But *_many_* who are first shall be last, and the last first."
 * `Mrk 10:45` For even the Son of man did not come to be ministered to, but to minister and to give his life as a ransom for *_many_*."
 * `Mrk 10:48` And *_many_* charged him that he should hold his peace, but he cried the more a great deal: "Son of David, have mercy on me."
@@ -3713,7 +3713,7 @@ _5 verses containing MARKED_
 * `Ezk 27:19` Dan and also Javan going to and fro occupied in your fairs. Bright iron, cassia, and calamus were in your *_market_*.
 * `Ezk 27:25` "The ships of Tarshish sang of you in your *_market_*. And you were replenished and made very glorious in the midst of the seas.
 * `Mth 20:3` And he went out about the third hour and saw others standing idle in the *_market_*-place
-* `Mrk 7:4` And when they come from the *_market_*, they do not eat unless they wash. And there are many other things which they have received to hold, as the washing of cups, pots, brazen vessels, and tables.
+* `Mrk 7:4` And when they come from the *_market_*, they do not eat unless they wash. And there are many other things which they have received to hold, such as the washing of cups, pots, brazen vessels, and tables.
 * `Mrk 12:38` And he said to them in his doctrine, "Beware of the scribes who love to go in long clothing, love salutations in the *_market_*-places,
 * `Luk 7:32` They are like children sitting in the *_market_*-place and calling to one another, saying, 'We have piped to you and you have not danced. We have mourned to you and you have not wept.'
 * `Jhn 5:2` Now there is a pool in Jerusalem by the sheep *_market_*, which is called in the Hebrew language, Bethesda, having five porches.

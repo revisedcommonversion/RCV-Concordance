@@ -512,7 +512,7 @@ _1 verse containing SACRED_
 * `Mal 1:8` "And if you offer the blind for *_sacrifice_*, 'It is not evil!' And if you offer the lame and sick, 'It is not evil!' Offer it now to your governor. Will he be pleased with you or accept your person?" says the LORD of hosts.
 * `Mth 9:13` But go and learn what this means: 'I will have mercy and not *_sacrifice_*.' For I have not come to call the righteous, but sinners to repentance."
 * `Mth 12:7` But if you had known what this means, 'I will have mercy and not *_sacrifice_*,' you would not have condemned the guiltless.
-* `Mrk 9:49` "For everyone shall be salted with fire and every *_sacrifice_* shall be salted with salt.
+* `Mrk 9:49` "For everyone shall be salted with fire, and every *_sacrifice_* shall be salted with salt.
 * `Luk 2:24` And to offer a *_sacrifice_* according to that which is said in the law of the Lord: "A pair of turtle-doves or two young pigeons."
 * `Act 7:41` And they made a calf in those days, offered *_sacrifice_* to the idol, and rejoiced in the works of their own hands.
 * `Act 14:13` Then the priest of Zeus who was before their city brought oxen and garlands to the gates and would have done *_sacrifice_* with the people,
@@ -3697,12 +3697,12 @@ _1 verse containing SAFFRON_
 * `Mrk 7:14` And when he had called all the people to him, he *_said_* to them, "Listen to me, each of you, and understand.
 * `Mrk 7:20` And he *_said_*, "That which comes out of the man, that defiles the man.
 * `Mrk 7:27` But Jesus *_said_* to her, "Let the children first be satisfied, for it is not proper to take the children's bread and to cast it to the dogs."
-* `Mrk 7:28` And she answered and *_said_* to him, "Yes, Lord, yet the dogs under the table eat of the children's crumbs."
+* `Mrk 7:28` And she answered and *_said_* to him, "Yes, Lord, yet the dogs under the table eat the children's crumbs."
 * `Mrk 7:29` And he *_said_* to her, "For this saying, depart. The demon has gone out of your daughter."
 * `Mrk 8:5` And he asked them, "How many loaves do you have?" And they *_said_*, "Seven."
 * `Mrk 8:20` "And when I divided the seven among four thousand, how many baskets full of fragments did you take up?" And they *_said_*, "Seven."
 * `Mrk 8:21` And he *_said_* to them, "How is it that you do not understand?"
-* `Mrk 8:24` And he looked up, and *_said_*, "I see men as trees walking."
+* `Mrk 8:24` And he looked up and *_said_*, "I see men, but I see them like trees walking."
 * `Mrk 8:34` And when he had called the people to him with his disciples also, he *_said_* to them, "Whoever will come after me, let him deny himself, take up his cross, and follow me.
 * `Mrk 9:1` And he *_said_* to them, "Truly I say to you that there are some of those who stand here who shall not taste death until they have seen the kingdom of God come with power."
 * `Mrk 9:5` And Peter answered and *_said_* to Jesus, "Master, it is good for us to be here. Let us make three tabernacles: one for you, one for Moses, and one for Elijah."
@@ -3710,8 +3710,8 @@ _1 verse containing SAFFRON_
 * `Mrk 9:21` And he asked his father, "How long has it been since this came to him?" And he *_said_*, "From a child.
 * `Mrk 9:23` Jesus *_said_* to him, "If you can believe, all things are possible to him who believes."
 * `Mrk 9:24` And immediately the father of the child cried out and *_said_* with tears, "Lord, I believe. Help my unbelief."
-* `Mrk 9:26` And the spirit cried, shook him severely, and came out of him. And he was as one dead, so that many *_said_*, "He is dead."
-* `Mrk 9:29` And he *_said_* to them, "This kind can come forth by nothing, except by prayer and fasting."
+* `Mrk 9:26` And the spirit cried, shook him severely, and came out of him. And he became like a corpse, so that many *_said_*, "He is dead."
+* `Mrk 9:29` And he *_said_* to them, "This kind can come forth by nothing except by prayer and fasting."
 * `Mrk 9:31` For he taught his disciples and *_said_* to them, "The Son of man is delivered into the hands of men and they will kill him, and after he is killed, he will rise on the third day."
 * `Mrk 9:36` And he took a child and set him in the midst of them, and when he had taken him in his arms, he *_said_* to them,
 * `Mrk 9:39` But Jesus *_said_*, "Do not forbid him. For there is no man who does a miracle in my name who can lightly speak evil of me.
@@ -4922,8 +4922,8 @@ _2 verses containing SALOME_
 * `Ezk 47:11` But its miry places and its marshes shall not be healed. They shall be given to *_salt_*.
 * `Zph 2:9` Therefore, as I live," says the LORD of hosts, the God of Israel, "surely Moab shall be like Sodom and the children of Ammon like Gomorrah, even a place possessed by nettles and *_salt_*-pits and a perpetual desolation. The remnant of my people shall lay them waste and the remainder of my people shall possess them."
 * `Mth 5:13` "You are the *_salt_* of the earth. But if the *_salt_* has lost its savor, with what shall it be salted? It is thereafter good for nothing, but to be cast out and to be trodden under foot by men.
-* `Mrk 9:49` "For everyone shall be salted with fire and every sacrifice shall be salted with *_salt_*.
-* `Mrk 9:50` *_Salt_* is good, but if the *_salt_* has lost its saltiness, with what will you season it? Have *_salt_* in yourselves and have peace with one another."
+* `Mrk 9:49` "For everyone shall be salted with fire, and every sacrifice shall be salted with *_salt_*.
+* `Mrk 9:50` *_Salt_* is good, but if the *_salt_* has lost its saltiness, with what will you season it? Have *_salt_* in yourselves, and have peace with one another."
 * `Luk 14:34` "*_Salt_* is good. But if the *_salt_* has lost its savor, with what shall it be seasoned?
 * `Col 4:6` Let your speech always be with grace, seasoned with *_salt_*, so that you may know how you ought to answer every man.
 * `Jms 3:12` Can the fig-tree, my brothers, bear olive-berries, or a vine, figs? In the same manner no fountain can yield both *_salt_* and fresh water.
@@ -4940,13 +4940,13 @@ _1 verse containing SALT-PITS_
 
 * `Ezk 16:4` And as for your nativity, in the day you were born your navel was not cut, neither were you washed in water to supple you. You were not *_salted_* at all nor swaddled at all.
 * `Mth 5:13` "You are the salt of the earth. But if the salt has lost its savor, with what shall it be *_salted_*? It is thereafter good for nothing, but to be cast out and to be trodden under foot by men.
-* `Mrk 9:49` "For everyone shall be *_salted_* with fire and every sacrifice shall be *_salted_* with salt.
+* `Mrk 9:49` "For everyone shall be *_salted_* with fire, and every sacrifice shall be *_salted_* with salt.
 
 _3 verses containing SALTED_
 
 == SALTINESS
 
-* `Mrk 9:50` Salt is good, but if the salt has lost its *_saltiness_*, with what will you season it? Have salt in yourselves and have peace with one another."
+* `Mrk 9:50` Salt is good, but if the salt has lost its *_saltiness_*, with what will you season it? Have salt in yourselves, and have peace with one another."
 
 _1 verse containing SALTINESS_
 

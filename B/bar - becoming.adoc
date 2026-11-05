@@ -1236,7 +1236,7 @@ _2 verses containing BEANS_
 * `Mth 17:17` Then Jesus answered and said, "O faithless and perverse generation, how long shall I be with you? How long shall I *_bear_* with you? Bring him here to me."
 * `Mth 19:18` He says to him, "Which?" Jesus said, "'You shall not murder,' 'You shall not commit adultery,' 'You shall not steal,' 'You shall not *_bear_* false witness,'
 * `Mth 27:32` And as they came out, they found a man of Cyrene, Simon by name. They constrained him to *_bear_* his cross.
-* `Mrk 9:19` He answered him, and says, "O faithless generation, how long shall I be with you? How long shall I *_bear_* with you? Bring him to me."
+* `Mrk 9:19` He answered him and says, "O faithless generation, how long shall I be with you? How long shall I *_bear_* with you? Bring him to me."
 * `Mrk 10:19` You know the commandments, 'Do not commit adultery,' 'Do not murder,' 'Do not steal,' 'Do not *_bear_* false witness,' 'Do not defraud,' and, 'Honor your father and mother.'"
 * `Mrk 15:21` And they constrained someone who was passing by, Simon of Cyrene (the father of Alexander and Rufus), who was coming from the country, to *_bear_* his cross.
 * `Luk 1:13` But the angel said to him, "Do not fear, Zechariah, for your prayer is heard. Your wife Elizabeth shall *_bear_* you a son, and you shall call his name John.
@@ -2009,6 +2009,7 @@ _5 verses containing BEBAI_
 * `Oba 1:12` But do not look in the day of your brother, in the day that he *_became_* a stranger, neither rejoice over the children of Judah in the day of their destruction, neither speak proudly in the day of distress.
 * `Mth 28:4` And for fear of him the keepers trembled and *_became_* as dead men.
 * `Mrk 9:3` And his clothing *_became_* shining, exceedingly white as snow, so as no fuller on earth can whiten them.
+* `Mrk 9:26` And the spirit cried, shook him severely, and came out of him. And he *_became_* like a corpse, so that many said, "He is dead."
 * `Luk 1:80` And the child grew and *_became_* strong in spirit and was in the wilderness until the day of his showing to Israel.
 * `Luk 2:40` And the child grew and *_became_* strong in spirit, filled with wisdom. And the grace of God was upon him.
 * `Luk 13:19` It is like a grain of mustard-seed, which a man took and cast into his garden, and it grew and *_became_* a great tree and the 'birds of the air lodged in its branches.'"
@@ -2034,7 +2035,7 @@ _5 verses containing BEBAI_
 * `Rev 16:3` And the second angel poured out his vial upon the sea, and it *_became_* like the blood of a dead man. And every living soul died in the sea.
 * `Rev 16:4` And the third angel poured out his vial upon the rivers and fountains of waters, and they *_became_* blood.
 
-_124 verses containing BECAME_
+_125 verses containing BECAME_
 
 == BECAUSE
 
@@ -2989,7 +2990,7 @@ _124 verses containing BECAME_
 * `Mrk 6:6` And he marveled *_because_* of their unbelief. And he went around the villages teaching.
 * `Mrk 6:34` And Jesus, when he came out, saw many people and was moved with compassion toward them *_because_* they were like sheep not having a shepherd. And he began to teach them many things.
 * `Mrk 7:19` *_Because_* it does not enter into his heart, but into the belly, and goes out into the latrine, purging all kinds of food?"
-* `Mrk 8:2` "I have compassion on the multitude, *_because_* they have now been with me three days and have nothing to eat.
+* `Mrk 8:2` "I have compassion on the multitude *_because_* they have now been with me for three days and have nothing to eat.
 * `Mrk 8:16` And they reasoned among themselves, saying, "It is *_because_* we have no bread."
 * `Mrk 9:38` And John answered him, saying, "Master, we saw someone who does not follow us casting out demons in your name, and we tried to stop him *_because_* he does not follow us."
 * `Mrk 9:41` For whoever gives you a cup of water to drink in my name, *_because_* you belong to Christ, truly I say to you, he shall not lose his reward.
