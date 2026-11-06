@@ -245,7 +245,7 @@ _1 verse containing ASTAROTH_
 * `Mrk 5:42` And immediately the girl arose and walked. She was of the age of twelve years. And they were *_astonished_* with a great astonishment.
 * `Mrk 6:2` And when the sabbath had come, he began to teach in the synagogue. And many who heard him were *_astonished_*, saying, "From where did this man get these things? And what wisdom is this which is given to him that even such mighty works are wrought by his hands?
 * `Mrk 7:37` And they were *_astonished_* beyond measure, saying, "He has done all things well. He makes both the deaf to hear and the mute to speak."
-* `Mrk 10:24` And the disciples were *_astonished_* at his words. But Jesus answers again, and says to them, "Children, how hard it is for those who trust in riches to enter into the kingdom of God!
+* `Mrk 10:24` And the disciples were *_astonished_* at his words. But Jesus answers again and says to them, "Children, how hard it is for those who trust in riches to enter into the kingdom of God!
 * `Mrk 10:26` And they were *_astonished_* beyond measure, saying among themselves, "Who then can be saved?"
 * `Mrk 11:18` And the scribes and chief priests heard it and sought how they might destroy him, for they feared him, because all the people were *_astonished_* at his doctrine.
 * `Luk 2:47` And all who heard him were *_astonished_* at his understanding and answers.
@@ -906,10 +906,10 @@ _1 verse containing AUTHORITIES_
 * `Mth 21:27` And they answered Jesus and said, "We cannot tell." And he said to them, "Neither do I tell you by what *_authority_* I do these things.
 * `Mrk 1:22` And they were astonished at his doctrine, for he taught them as one who had *_authority_*, and not as the scribes.
 * `Mrk 1:27` And they were all amazed; therefore, they questioned among themselves, saying, "What thing is this? What new doctrine is this? For with *_authority_* he commands even the unclean spirits, and they obey him."
-* `Mrk 10:42` But Jesus called them, and says to them, "You know that those who are accounted to rule over the Gentiles exercise lordship over them, and their great ones exercise *_authority_* upon them.
-* `Mrk 11:28` And say to him, "By what *_authority_* do you do these things? And who gave you this *_authority_* to do these things?"
+* `Mrk 10:42` But Jesus called them and says to them, "You know that those who are accounted to rule over the Gentiles exercise lordship over them, and their great ones exercise *_authority_* upon them.
+* `Mrk 11:28` And they say to him, "By what *_authority_* do you do these things? And who gave you this *_authority_* to do these things?"
 * `Mrk 11:29` And Jesus answered and said to them, "I will also ask of you one question. Answer me, and I will tell you by what *_authority_* I do these things.
-* `Mrk 11:33` And they answered and said to Jesus, "We cannot tell." And Jesus answering says to them, "Neither do I tell you by what *_authority_* I do these things."
+* `Mrk 11:33` And they answered and said to Jesus, "We cannot tell." And Jesus, answering, says to them, "Neither do I tell you by what *_authority_* I do these things."
 * `Mrk 13:34` For the Son of man is like a man taking a long journey, who left his house and gave *_authority_* to his servants, each to his work, and commanded the gatekeeper to watch.
 * `Luk 4:36` And they were all amazed and spoke among themselves, saying, "What a word this is! For with *_authority_* and power he commands the unclean spirits, and they come out."
 * `Luk 7:8` For I also am a man set under *_authority_* and have under me soldiers. And I say to one, 'Go,' and he goes, and to another, 'Come,' and he comes, and to my servant, 'Do this,' and he does it."
@@ -1871,7 +1871,7 @@ _7 verses containing AWARE_
 * `Mrk 8:3` And if I send them *_away_* fasting to their own houses, they will faint by the way, for some of them came from a distance."
 * `Mrk 8:26` And he sent him *_away_* to his house, saying, "Do not go into the town or tell it to anyone in the town."
 * `Mrk 9:18` And wherever he takes him, he convulses him, and he foams and gnashes with his teeth and pines *_away_*. And I spoke to your disciples so that they should cast him out, and they could not."
-* `Mrk 10:2` And the Pharisees came to him to test him, and asked him, "Is it lawful for a man to put *_away_* his wife?"
+* `Mrk 10:2` And the Pharisees came to him, testing him, and asked him, "Is it lawful for a man to put *_away_* his wife?"
 * `Mrk 10:4` And they said, "Moses 'allowed a man to write a bill of divorcement and to put her *_away_*.'"
 * `Mrk 10:11` And he says to them, "Whoever puts *_away_* his wife and marries another commits adultery against her.
 * `Mrk 10:12` And if a woman puts *_away_* her husband and is married to another, she commits adultery."

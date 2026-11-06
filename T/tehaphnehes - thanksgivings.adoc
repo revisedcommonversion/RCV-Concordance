@@ -271,7 +271,7 @@ _2 verses containing TELEM_
 * `Mrk 9:9` And as they came down from the mountain, he charged them that they should *_tell_* no man what things they had seen until the Son of man was risen from the dead.
 * `Mrk 10:32` And they were on the way going up to Jerusalem, and Jesus went before them. And they were amazed, and as they followed, they were afraid. And again he took the twelve and began to *_tell_* them what things should happen to him,
 * `Mrk 11:29` And Jesus answered and said to them, "I will also ask of you one question. Answer me, and I will *_tell_* you by what authority I do these things.
-* `Mrk 11:33` And they answered and said to Jesus, "We cannot *_tell_*." And Jesus answering says to them, "Neither do I *_tell_* you by what authority I do these things."
+* `Mrk 11:33` And they answered and said to Jesus, "We cannot *_tell_*." And Jesus, answering, says to them, "Neither do I *_tell_* you by what authority I do these things."
 * `Mrk 13:4` "*_Tell_* us, when will these things be? And what will be the sign when all these things are fulfilled?"
 * `Mrk 16:7` But go, *_tell_* his disciples and Peter, 'He goes before you into Galilee. There you shall see him, as he said to you.'"
 * `Luk 4:25` But I *_tell_* you in truth, many widows were in Israel in the days of Elijah when the heaven was shut three years and six months when great famine was throughout all the land.
@@ -570,7 +570,7 @@ _4 verses containing TEMPESTUOUS_
 * `Mrk 11:11` And Jesus entered into Jerusalem and into the *_temple_*. And when he had looked around at all things, it being now evening, he went out to Bethany with the twelve.
 * `Mrk 11:15` And they came to Jerusalem. And Jesus went into the *_temple_* and began to cast out those who sold and bought in the *_temple_*, and overthrew the tables of the money-changers and the seats of those who sold doves,
 * `Mrk 11:16` And would not allow any man to carry any vessel through the *_temple_*.
-* `Mrk 11:27` And they come again to Jerusalem. And as he was walking in the *_temple_*, there come to him the chief priests, the scribes, and the elders,
+* `Mrk 11:27` And they come again to Jerusalem. And as he was walking in the *_temple_*, there come to him the chief priests, the scribes, and the elders.
 * `Mrk 12:35` And while he taught in the *_temple_*, Jesus answered and said, "How is it that the scribes say that Christ is the son of David?
 * `Mrk 13:1` And as he was going out of the *_temple_*, one of his disciples says to him, "Master, see what manner of stones and what buildings are here!"
 * `Mrk 13:3` And as he sat upon the Mount of Olives, over against the *_temple_*, Peter, James, John, and Andrew asked him privately,
@@ -1568,8 +1568,7 @@ _2 verses containing TERTULLUS_
 * `Mal 3:15` And now we call the proud happy. Even those who work wickedness are built up. Even those who *_test_* God are delivered.'"
 * `Mth 4:7` Jesus said to him, "It is written again, 'You shall not *_test_* the Lord your God.'"
 * `Mth 22:18` But Jesus perceived their wickedness and said, "Why do you *_test_* me, you hypocrites?
-* `Mrk 10:2` And the Pharisees came to him to *_test_* him, and asked him, "Is it lawful for a man to put away his wife?"
-* `Mrk 12:15` Shall we give, or shall we not give?" But he, knowing their hypocrisy, said to them, "Why do you *_test_* me? Bring me a denarius so that I may see it."
+* `Mrk 12:15` Shall we give or shall we not give?" But he, knowing their hypocrisy, said to them, "Why do you *_test_* me? Bring me a denarius so that I may see it."
 * `Luk 4:12` And Jesus, answering, said to him, "It is said, 'You shall not *_test_* the Lord your God.'"
 * `Luk 20:23` But he perceived their craftiness and said to them, "Why do you *_test_* me?
 * `Act 5:9` Then Peter said to her, "How is it that you have agreed together to *_test_* the Spirit of the Lord? Behold the feet of those who have buried your husband are at the door and shall carry you out."
@@ -1577,7 +1576,7 @@ _2 verses containing TERTULLUS_
 * `1Co 10:9` Let us not *_test_* Christ as some of them also tested and were destroyed by serpents.
 * `1Jn 4:1` Beloved, do not believe every spirit, but *_test_* the spirits whether they are from God, because many false prophets have gone out into the world.
 
-_14 verses containing TEST_
+_13 verses containing TEST_
 
 == TESTAMENT
 
@@ -1904,11 +1903,12 @@ _125 verses containing TESTIMONY_
 == TESTING
 
 * `Mrk 8:11` And the Pharisees came forth and began to question with him, seeking from him a sign from heaven, *_testing_* him.
+* `Mrk 10:2` And the Pharisees came to him, *_testing_* him, and asked him, "Is it lawful for a man to put away his wife?"
 * `Luk 11:16` And others, *_testing_* him, sought from him a sign from heaven.
 * `Jhn 8:6` They said this, *_testing_* him, so that they might have reason to accuse him. But Jesus stooped down and wrote on the ground with his finger as though he did not hear them.
 * `Heb 3:8` Do not harden your hearts as in the provocation, as in the day of *_testing_* in the wilderness,
 
-_4 verses containing TESTING_
+_5 verses containing TESTING_
 
 == TET
 

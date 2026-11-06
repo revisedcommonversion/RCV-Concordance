@@ -1697,12 +1697,12 @@
 * `Mrk 9:31` For he taught his disciples and said to them, "The Son of *_man_* is delivered into the hands of men and they will kill him, and after he is killed, he will rise on the third day."
 * `Mrk 9:35` And he sat down and called the twelve and says to them, "If any *_man_* desires to be first, the same shall be last of all and servant of all."
 * `Mrk 9:39` But Jesus said, "Do not forbid him. For there is no *_man_* who does a miracle in my name who can lightly speak evil of me.
-* `Mrk 10:2` And the Pharisees came to him to test him, and asked him, "Is it lawful for a *_man_* to put away his wife?"
+* `Mrk 10:2` And the Pharisees came to him, testing him, and asked him, "Is it lawful for a *_man_* to put away his wife?"
 * `Mrk 10:4` And they said, "Moses 'allowed a *_man_* to write a bill of divorcement and to put her away.'"
 * `Mrk 10:7` 'For this cause a *_man_* leaves his father and mother and cleaves to his wife,
 * `Mrk 10:9` Therefore, what God has joined together, do not let *_man_* separate."
 * `Mrk 10:25` It is easier for a camel to go through the eye of a needle than for a rich *_man_* to enter into the kingdom of God."
-* `Mrk 10:29` Jesus answered and said, "Truly I say to you, there is no *_man_* who has left house, brothers, sisters, father, mother, wife, children, or lands for my sake and the gospel's,
+* `Mrk 10:29` Jesus answered and said, "Truly I say to you, there is no *_man_* who has left house, brothers, sisters, father, mother, wife, children, or lands for my sake and the gospel's
 * `Mrk 10:33` Saying, "Behold, we go up to Jerusalem, and the Son of *_man_* will be delivered to the chief priests and to the scribes, and they will condemn him to death and will deliver him to the Gentiles,
 * `Mrk 10:45` For even the Son of *_man_* did not come to be ministered to, but to minister and to give his life as a ransom for many."
 * `Mrk 10:49` And Jesus stood still and commanded him to be called. And they called the blind *_man_*, saying to him, "Be of good comfort. Rise. He calls you."
@@ -1712,7 +1712,7 @@
 * `Mrk 11:14` And Jesus answered and said to it, "Let no *_man_* eat fruit from you hereafter forever." And his disciples heard it.
 * `Mrk 11:16` And would not allow any *_man_* to carry any vessel through the temple.
 * `Mrk 12:1` And he began to speak to them in parables. "A certain *_man_* planted a vineyard, set a hedge around it, dug a place for the wine-vat, built a tower, lent it out to farmers, and went into a far country.
-* `Mrk 12:14` And when they had come, they say to him, "Master, we know that you are true and care for no *_man_*, for you do not regard the person of men, but teach the way of God in truth. Is it lawful to give tribute to Caesar, or not?
+* `Mrk 12:14` And when they had come, they say to him, "Master, we know that you are true and care for no *_man_*, for you do not regard the person of men, but teach the way of God in truth. Is it lawful to give tribute to Caesar or not?
 * `Mrk 12:19` "Master, Moses wrote to us, 'If a *_man_*'s brother dies and leaves his wife and leaves no children, his brother should take his wife and raise children for his brother.'
 * `Mrk 12:34` And when Jesus saw that he answered discreetly, he said to him, "You are not far from the kingdom of God." And no *_man_* after that dared to question him.
 * `Mrk 13:5` And Jesus answering them, began to say, "Take heed lest any *_man_* deceive you.
@@ -4239,7 +4239,7 @@ _2 verses containing MAST_
 * `Mrk 10:20` And he answered and said to him, "*_Master_*, all these I have observed from my youth."
 * `Mrk 10:35` And James and John the sons of Zebedee come to him, saying, "*_Master_*, we wish that you should do for us whatever we desire."
 * `Mrk 11:21` And Peter calling to remembrance, says to him, "*_Master_*, behold, the fig-tree which you cursed has withered."
-* `Mrk 12:14` And when they had come, they say to him, "*_Master_*, we know that you are true and care for no man, for you do not regard the person of men, but teach the way of God in truth. Is it lawful to give tribute to Caesar, or not?
+* `Mrk 12:14` And when they had come, they say to him, "*_Master_*, we know that you are true and care for no man, for you do not regard the person of men, but teach the way of God in truth. Is it lawful to give tribute to Caesar or not?
 * `Mrk 12:19` "*_Master_*, Moses wrote to us, 'If a man's brother dies and leaves his wife and leaves no children, his brother should take his wife and raise children for his brother.'
 * `Mrk 12:32` And the scribe said to him, "Right, *_Master_*, you have said the truth, for there 'is one God,' 'and there is no other but he.'
 * `Mrk 13:1` And as he was going out of the temple, one of his disciples says to him, "*_Master_*, see what manner of stones and what buildings are here!"
@@ -5562,7 +5562,7 @@ _1 verse containing MAUL_
 * `Mrk 10:37` They said to him, "Grant to us that we *_may_* sit, one on your right hand and the other on your left hand in your glory."
 * `Mrk 10:51` And Jesus answered and said to him, "What do you wish that I should do to you?" The blind man said to him, "Lord, that I *_may_* receive my sight."
 * `Mrk 11:25` And when you stand praying, forgive, if you have anything against anyone, so that your Father who is in heaven *_may_* also forgive you of your trespasses.
-* `Mrk 12:15` Shall we give, or shall we not give?" But he, knowing their hypocrisy, said to them, "Why do you test me? Bring me a denarius so that I *_may_* see it."
+* `Mrk 12:15` Shall we give or shall we not give?" But he, knowing their hypocrisy, said to them, "Why do you test me? Bring me a denarius so that I *_may_* see it."
 * `Mrk 14:7` For you always have the poor with you, and whenever you wish, you *_may_* do them good. But you do not always have me.
 * `Mrk 14:12` And the first day of unleavened bread, when they killed the passover, his disciples said to him, "Where do you wish that we go and prepare so that you *_may_* eat the passover?"
 * `Mrk 14:14` And wherever he goes in, say to the master of the house, 'The Master says, "Where is the guest-chamber where I *_may_* eat the passover with my disciples?"'

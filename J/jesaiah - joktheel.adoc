@@ -415,14 +415,14 @@ _1 verse containing JESURUN_
 * `Mrk 10:18` And *_Jesus_* said to him, "Why do you call me good? No one is good, but one: God.
 * `Mrk 10:21` Then *_Jesus_*, beholding him, loved him and said to him, "You lack one thing: go and sell whatever you have and give to the poor, and you shall have treasure in heaven. Then come, take up the cross, and follow me."
 * `Mrk 10:23` And *_Jesus_* looked around and says to his disciples, "How hardly those who have riches shall enter into the kingdom of God!"
-* `Mrk 10:24` And the disciples were astonished at his words. But *_Jesus_* answers again, and says to them, "Children, how hard it is for those who trust in riches to enter into the kingdom of God!
-* `Mrk 10:27` And *_Jesus_* looking upon them, says, "With men it is impossible, but not with God. For with God all things are possible."
-* `Mrk 10:29` *_Jesus_* answered and said, "Truly I say to you, there is no man who has left house, brothers, sisters, father, mother, wife, children, or lands for my sake and the gospel's,
+* `Mrk 10:24` And the disciples were astonished at his words. But *_Jesus_* answers again and says to them, "Children, how hard it is for those who trust in riches to enter into the kingdom of God!
+* `Mrk 10:27` And looking upon them, *_Jesus_* says, "With men it is impossible, but not with God. For with God all things are possible."
+* `Mrk 10:29` *_Jesus_* answered and said, "Truly I say to you, there is no man who has left house, brothers, sisters, father, mother, wife, children, or lands for my sake and the gospel's
 * `Mrk 10:32` And they were on the way going up to Jerusalem, and *_Jesus_* went before them. And they were amazed, and as they followed, they were afraid. And again he took the twelve and began to tell them what things should happen to him,
 * `Mrk 10:38` But *_Jesus_* said to them, "You do not know what you ask. Can you drink of the cup that I drink of and be baptized with the baptism that I am baptized with?"
 * `Mrk 10:39` And they said to him, "We can." And *_Jesus_* said to them, "You shall indeed drink of the cup that I drink of, and with the baptism that I am baptized with you shall be baptized.
-* `Mrk 10:42` But *_Jesus_* called them, and says to them, "You know that those who are accounted to rule over the Gentiles exercise lordship over them, and their great ones exercise authority upon them.
-* `Mrk 10:47` And when he heard that it was *_Jesus_* of Nazareth, he began to cry out, and say, "*_Jesus_*, son of David, have mercy on me."
+* `Mrk 10:42` But *_Jesus_* called them and says to them, "You know that those who are accounted to rule over the Gentiles exercise lordship over them, and their great ones exercise authority upon them.
+* `Mrk 10:47` And when he heard that it was *_Jesus_* of Nazareth, he began to cry out and say, "*_Jesus_*, son of David, have mercy on me."
 * `Mrk 10:49` And *_Jesus_* stood still and commanded him to be called. And they called the blind man, saying to him, "Be of good comfort. Rise. He calls you."
 * `Mrk 10:50` And casting away his garment, he rose and came to *_Jesus_*.
 * `Mrk 10:51` And *_Jesus_* answered and said to him, "What do you wish that I should do to you?" The blind man said to him, "Lord, that I may receive my sight."
@@ -432,11 +432,11 @@ _1 verse containing JESURUN_
 * `Mrk 11:11` And *_Jesus_* entered into Jerusalem and into the temple. And when he had looked around at all things, it being now evening, he went out to Bethany with the twelve.
 * `Mrk 11:14` And *_Jesus_* answered and said to it, "Let no man eat fruit from you hereafter forever." And his disciples heard it.
 * `Mrk 11:15` And they came to Jerusalem. And *_Jesus_* went into the temple and began to cast out those who sold and bought in the temple, and overthrew the tables of the money-changers and the seats of those who sold doves,
-* `Mrk 11:22` And *_Jesus_* answering, says to them, "Have faith in God.
+* `Mrk 11:22` And *_Jesus_*, answering, says to them, "Have faith in God.
 * `Mrk 11:29` And *_Jesus_* answered and said to them, "I will also ask of you one question. Answer me, and I will tell you by what authority I do these things.
-* `Mrk 11:33` And they answered and said to *_Jesus_*, "We cannot tell." And *_Jesus_* answering says to them, "Neither do I tell you by what authority I do these things."
-* `Mrk 12:17` And *_Jesus_* answering, said to them, "Render to Caesar the things that are Caesar's, and to God the things that are God's." And they wondered at him.
-* `Mrk 12:24` And *_Jesus_* answering, said to them, "Do you not therefore err because you do not know the Scriptures, neither the power of God?
+* `Mrk 11:33` And they answered and said to *_Jesus_*, "We cannot tell." And *_Jesus_*, answering, says to them, "Neither do I tell you by what authority I do these things."
+* `Mrk 12:17` And *_Jesus_*, answering, said to them, "Render to Caesar the things that are Caesar's and to God the things that are God's." And they wondered at him.
+* `Mrk 12:24` And *_Jesus_*, answering, said to them, "Do you not therefore err because you do not know the Scriptures, neither the power of God?
 * `Mrk 12:29` And *_Jesus_* answered him, "The first of all the commandments is, 'Hear, O Israel. The Lord our God is one Lord.
 * `Mrk 12:34` And when *_Jesus_* saw that he answered discreetly, he said to him, "You are not far from the kingdom of God." And no man after that dared to question him.
 * `Mrk 12:35` And while he taught in the temple, *_Jesus_* answered and said, "How is it that the scribes say that Christ is the son of David?
@@ -3188,7 +3188,7 @@ _27 verses containing JOHANAN_
 * `Mrk 9:38` And *_John_* answered him, saying, "Master, we saw someone who does not follow us casting out demons in your name, and we tried to stop him because he does not follow us."
 * `Mrk 10:35` And James and *_John_* the sons of Zebedee come to him, saying, "Master, we wish that you should do for us whatever we desire."
 * `Mrk 10:41` And when the ten heard it, they began to be much displeased with James and *_John_*.
-* `Mrk 11:30` The baptism of *_John_*, was it from heaven, or from men? Answer me."
+* `Mrk 11:30` The baptism of *_John_*, was it from heaven or from men? Answer me."
 * `Mrk 11:32` But if we say, 'From men'—" They feared the people, for all men counted *_John_* that he was a prophet indeed.
 * `Mrk 13:3` And as he sat upon the Mount of Olives, over against the temple, Peter, James, *_John_*, and Andrew asked him privately,
 * `Mrk 14:33` And he takes with him Peter, James, and *_John_* and began to be greatly amazed and to be very heavy,

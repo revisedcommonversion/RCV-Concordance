@@ -325,7 +325,7 @@
 * `Mrk 10:18` And Jesus said to him, "*_Why_* do you call me good? No one is good, but one: God.
 * `Mrk 11:3` And if any man says to you, '*_Why_* do you do this?' say that the Lord has need of him, and immediately he will send him here."
 * `Mrk 11:31` And they reasoned with themselves, saying, "If we say, 'From heaven,' he will say, '*_Why_* then did you not believe him?'
-* `Mrk 12:15` Shall we give, or shall we not give?" But he, knowing their hypocrisy, said to them, "*_Why_* do you test me? Bring me a denarius so that I may see it."
+* `Mrk 12:15` Shall we give or shall we not give?" But he, knowing their hypocrisy, said to them, "*_Why_* do you test me? Bring me a denarius so that I may see it."
 * `Mrk 14:4` And there were some who had indignation within themselves, and said, "*_Why_* was this waste of the ointment made?
 * `Mrk 14:6` And Jesus said, "Leave her alone. *_Why_* do you trouble her? She has wrought a good work on me.
 * `Mrk 15:14` Then Pilate said to them, "*_Why_*? What evil has he done?" And they cried out the more exceedingly, "Crucify him."
@@ -1325,10 +1325,10 @@ _1 verse containing WIDTH_
 * `Mrk 1:30` But the mother of Simon's *_wife_* lay sick with a fever, and immediately they tell him about her.
 * `Mrk 6:17` For Herod himself had sent forth and laid hold upon John and bound him in prison for the sake of Herodias, his brother Philip's *_wife_*, for he had married her.
 * `Mrk 6:18` For John had said to Herod, "It is not lawful for you to have your brother's *_wife_*."
-* `Mrk 10:2` And the Pharisees came to him to test him, and asked him, "Is it lawful for a man to put away his *_wife_*?"
+* `Mrk 10:2` And the Pharisees came to him, testing him, and asked him, "Is it lawful for a man to put away his *_wife_*?"
 * `Mrk 10:7` 'For this cause a man leaves his father and mother and cleaves to his *_wife_*,
 * `Mrk 10:11` And he says to them, "Whoever puts away his *_wife_* and marries another commits adultery against her.
-* `Mrk 10:29` Jesus answered and said, "Truly I say to you, there is no man who has left house, brothers, sisters, father, mother, *_wife_*, children, or lands for my sake and the gospel's,
+* `Mrk 10:29` Jesus answered and said, "Truly I say to you, there is no man who has left house, brothers, sisters, father, mother, *_wife_*, children, or lands for my sake and the gospel's
 * `Mrk 12:19` "Master, Moses wrote to us, 'If a man's brother dies and leaves his *_wife_* and leaves no children, his brother should take his *_wife_* and raise children for his brother.'
 * `Mrk 12:20` Now there were seven brothers: the first took a *_wife_*, and dying left no children;
 * `Mrk 12:23` In the resurrection therefore, when they rise, whose *_wife_* shall she be of them? For the seven had her for a *_wife_*."

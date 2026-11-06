@@ -1093,7 +1093,7 @@ _1 verse containing IMPOSITION_
 
 * `Mth 17:20` And Jesus said to them, "Because of your unbelief. For truly I say to you, if you have faith as a grain of mustard-seed, you shall say to this mountain, 'Move from here to yonder place,' and it shall move. And nothing shall be *_impossible_* to you.
 * `Mth 19:26` But Jesus beheld them and said to them, "With men this is *_impossible_*, but with God all things are possible."
-* `Mrk 10:27` And Jesus looking upon them, says, "With men it is *_impossible_*, but not with God. For with God all things are possible."
+* `Mrk 10:27` And looking upon them, Jesus says, "With men it is *_impossible_*, but not with God. For with God all things are possible."
 * `Luk 1:37` For with God nothing will be *_impossible_*."
 * `Luk 17:1` Then he said to the disciples, "It is *_impossible_* for the causes of sin to not come. But woe to him by whom they come!
 * `Luk 18:27` Then he said, "The things which are *_impossible_* with men are possible with God."

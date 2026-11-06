@@ -1609,7 +1609,7 @@ _429 verses containing ANOTHER_
 * `Mth 25:45` Then he will *_answer_* them, saying, 'Truly I say to you, since you did not do it to one of the least of these, you did not do it to me.'
 * `Mth 26:62` And the high priest arose and said to him, "Do you *_answer_* nothing? What is it which these testify against you?"
 * `Mrk 11:29` And Jesus answered and said to them, "I will also ask of you one question. *_Answer_* me, and I will tell you by what authority I do these things.
-* `Mrk 11:30` The baptism of John, was it from heaven, or from men? *_Answer_* me."
+* `Mrk 11:30` The baptism of John, was it from heaven or from men? *_Answer_* me."
 * `Mrk 14:40` And when he returned, he found them asleep again (for their eyes were heavy), neither did they know what to *_answer_* him.
 * `Mrk 14:60` And the high priest stood up in the midst and asked Jesus, saying, "Do you *_answer_* nothing? What is it which these testify against you?"
 * `Mrk 15:4` And Pilate asked him again, saying, "Do you *_answer_* nothing? Behold how many things they testify against you."
@@ -1982,11 +1982,11 @@ _139 verses containing ANSWER_
 * `Mrk 10:3` And he *_answered_* and said to them, "What did Moses command you?"
 * `Mrk 10:5` And Jesus *_answered_* and said to them, "For the hardness of your heart he wrote you this precept.
 * `Mrk 10:20` And he *_answered_* and said to him, "Master, all these I have observed from my youth."
-* `Mrk 10:29` Jesus *_answered_* and said, "Truly I say to you, there is no man who has left house, brothers, sisters, father, mother, wife, children, or lands for my sake and the gospel's,
+* `Mrk 10:29` Jesus *_answered_* and said, "Truly I say to you, there is no man who has left house, brothers, sisters, father, mother, wife, children, or lands for my sake and the gospel's
 * `Mrk 10:51` And Jesus *_answered_* and said to him, "What do you wish that I should do to you?" The blind man said to him, "Lord, that I may receive my sight."
 * `Mrk 11:14` And Jesus *_answered_* and said to it, "Let no man eat fruit from you hereafter forever." And his disciples heard it.
 * `Mrk 11:29` And Jesus *_answered_* and said to them, "I will also ask of you one question. Answer me, and I will tell you by what authority I do these things.
-* `Mrk 11:33` And they *_answered_* and said to Jesus, "We cannot tell." And Jesus answering says to them, "Neither do I tell you by what authority I do these things."
+* `Mrk 11:33` And they *_answered_* and said to Jesus, "We cannot tell." And Jesus, answering, says to them, "Neither do I tell you by what authority I do these things."
 * `Mrk 12:28` And one of the scribes came, and having heard them reasoning together and perceiving that he had *_answered_* them well, asked him, "Which is the first commandment of all?"
 * `Mrk 12:29` And Jesus *_answered_* him, "The first of all the commandments is, 'Hear, O Israel. The Lord our God is one Lord.
 * `Mrk 12:34` And when Jesus saw that he *_answered_* discreetly, he said to him, "You are not far from the kingdom of God." And no man after that dared to question him.
@@ -2129,10 +2129,10 @@ _486 verses containing ANSWERED_
 == ANSWERING
 
 * `Mth 3:15` And Jesus *_answering_* said to him, "Allow it to be so now, for thus it is fitting for us to fulfill all righteousness." Then he allowed him.
-* `Mrk 11:22` And Jesus *_answering_*, says to them, "Have faith in God.
-* `Mrk 11:33` And they answered and said to Jesus, "We cannot tell." And Jesus *_answering_* says to them, "Neither do I tell you by what authority I do these things."
-* `Mrk 12:17` And Jesus *_answering_*, said to them, "Render to Caesar the things that are Caesar's, and to God the things that are God's." And they wondered at him.
-* `Mrk 12:24` And Jesus *_answering_*, said to them, "Do you not therefore err because you do not know the Scriptures, neither the power of God?
+* `Mrk 11:22` And Jesus, *_answering_*, says to them, "Have faith in God.
+* `Mrk 11:33` And they answered and said to Jesus, "We cannot tell." And Jesus, *_answering_*, says to them, "Neither do I tell you by what authority I do these things."
+* `Mrk 12:17` And Jesus, *_answering_*, said to them, "Render to Caesar the things that are Caesar's and to God the things that are God's." And they wondered at him.
+* `Mrk 12:24` And Jesus, *_answering_*, said to them, "Do you not therefore err because you do not know the Scriptures, neither the power of God?
 * `Mrk 13:2` And Jesus *_answering_* said to him, "Do you see these great buildings? There shall not be left one stone upon another that shall not be thrown down."
 * `Mrk 13:5` And Jesus *_answering_* them, began to say, "Take heed lest any man deceive you.
 * `Mrk 15:2` And Pilate asked him, "Are you the King of the Jews?" And he, *_answering_*, said to him, "You say it."
@@ -2175,7 +2175,7 @@ _30 verses containing ANSWERING_
 * `Ecc 10:19` A feast is made for laughter, and wine makes merry, but money *_answers_* all things.
 * `Jer 42:4` Then Jeremiah the prophet said to them, "I have heard you. Behold, I will pray to the LORD your God according to your words. And it shall come to pass, that whatever thing the LORD *_answers_* you, I will declare it to you. I will keep nothing back from you."
 * `Mrk 8:29` And he says to them, "But who do you say that I am?" And Peter *_answers_* and says to him, "You are the Christ."
-* `Mrk 10:24` And the disciples were astonished at his words. But Jesus *_answers_* again, and says to them, "Children, how hard it is for those who trust in riches to enter into the kingdom of God!
+* `Mrk 10:24` And the disciples were astonished at his words. But Jesus *_answers_* again and says to them, "Children, how hard it is for those who trust in riches to enter into the kingdom of God!
 * `Luk 2:47` And all who heard him were astonished at his understanding and *_answers_*.
 * `Luk 3:11` He *_answers_* and says to them, "He who has two coats, let him impart to him who has none, and he who has provisions, let him do likewise."
 * `Luk 11:7` And he from within *_answers_* and says, 'Do not trouble me. The door is now shut and my children are with me in bed. I cannot rise and give to you'?

@@ -847,7 +847,7 @@ _1 verse containing CHIDON_
 * `Mrk 10:33` Saying, "Behold, we go up to Jerusalem, and the Son of man will be delivered to the *_chief_* priests and to the scribes, and they will condemn him to death and will deliver him to the Gentiles,
 * `Mrk 10:44` And whoever of you wishes to be the *_chief_* shall be servant of all.
 * `Mrk 11:18` And the scribes and *_chief_* priests heard it and sought how they might destroy him, for they feared him, because all the people were astonished at his doctrine.
-* `Mrk 11:27` And they come again to Jerusalem. And as he was walking in the temple, there come to him the *_chief_* priests, the scribes, and the elders,
+* `Mrk 11:27` And they come again to Jerusalem. And as he was walking in the temple, there come to him the *_chief_* priests, the scribes, and the elders.
 * `Mrk 12:39` The *_chief_* seats in the synagogues, and the uppermost rooms at feasts,
 * `Mrk 14:1` After two days was the feast of the passover and of unleavened bread. And the *_chief_* priests and the scribes sought how they might take him by craft and put him to death.
 * `Mrk 14:10` And Judas Iscariot, one of the twelve, went to the *_chief_* priests to betray him to them.
@@ -1130,7 +1130,7 @@ _18 verses containing CHIEFS_
 * `Mrk 9:21` And he asked his father, "How long has it been since this came to him?" And he said, "From a *_child_*.
 * `Mrk 9:24` And immediately the father of the *_child_* cried out and said with tears, "Lord, I believe. Help my unbelief."
 * `Mrk 9:36` And he took a *_child_* and set him in the midst of them, and when he had taken him in his arms, he said to them,
-* `Mrk 10:15` Truly I say to you, whoever does not receive the kingdom of God as a little *_child_*, he shall not enter it."
+* `Mrk 10:15` Truly I say to you, whoever does not receive the kingdom of God like a little *_child_*, he shall not enter it."
 * `Mrk 13:17` But woe to those who are with *_child_* and to those who nurse infants in those days.
 * `Luk 1:7` And they had no *_child_* because Elizabeth was barren and they were both far advanced in years.
 * `Luk 1:59` And it came to pass on the eighth day, that they came to circumcise the *_child_*, and they called him Zechariah, after the name of his father.
@@ -2618,8 +2618,8 @@ _6 verses containing CHILDLESS_
 * `Mrk 9:37` "Whoever receives one of such *_children_* in my name receives me, and whoever receives me does not receive me, but him who sent me."
 * `Mrk 10:13` And they brought young *_children_* to him so that he might touch them, and his disciples rebuked those who brought them.
 * `Mrk 10:14` But when Jesus saw it, he was much displeased and said to them, "Allow the little *_children_* to come to me and do not forbid them, for of such is the kingdom of God.
-* `Mrk 10:24` And the disciples were astonished at his words. But Jesus answers again, and says to them, "*_Children_*, how hard it is for those who trust in riches to enter into the kingdom of God!
-* `Mrk 10:29` Jesus answered and said, "Truly I say to you, there is no man who has left house, brothers, sisters, father, mother, wife, *_children_*, or lands for my sake and the gospel's,
+* `Mrk 10:24` And the disciples were astonished at his words. But Jesus answers again and says to them, "*_Children_*, how hard it is for those who trust in riches to enter into the kingdom of God!
+* `Mrk 10:29` Jesus answered and said, "Truly I say to you, there is no man who has left house, brothers, sisters, father, mother, wife, *_children_*, or lands for my sake and the gospel's
 * `Mrk 10:30` Who shall not receive one hundred-fold now in this time—houses, brothers, sisters, mothers, *_children_*, and lands, along with persecutions—and in the age to come, eternal life.
 * `Mrk 12:19` "Master, Moses wrote to us, 'If a man's brother dies and leaves his wife and leaves no *_children_*, his brother should take his wife and raise *_children_* for his brother.'
 * `Mrk 12:20` Now there were seven brothers: the first took a wife, and dying left no *_children_*;
