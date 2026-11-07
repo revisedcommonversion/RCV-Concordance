@@ -678,7 +678,7 @@ _6 verses containing FORT_
 * `Mrk 9:29` And he said to them, "This kind can come *_forth_* by nothing except by prayer and fasting."
 * `Mrk 10:17` And when he had gone *_forth_* into the way, someone came running, kneeled to him, and asked him, "Good Master, what shall I do so that I may inherit eternal life?"
 * `Mrk 11:1` And when they came near to Jerusalem, to Bethphage and Bethany, at the Mount of Olives, he sends *_forth_* two of his disciples
-* `Mrk 13:28` "Now learn a parable of the fig-tree: when its branch is yet tender and puts *_forth_* leaves, you know that summer is near.
+* `Mrk 13:28` "Now learn a parable of the fig-tree: when its branch becomes tender and puts *_forth_* leaves, you know that summer is near.
 * `Mrk 16:20` And they went *_forth_* and preached everywhere, the Lord working with them and confirming the word with signs following. Amen.
 * `Luk 1:1` Because many have taken in hand to set *_forth_* in order a declaration of those things which are most surely believed among us,
 * `Luk 1:31` And behold, you shall conceive in your womb and bring *_forth_* a son, and you shall call his name JESUS.
@@ -1595,7 +1595,7 @@ _1 verse containing FOULED_
 * `Mrk 11:13` And seeing a fig-tree afar off having leaves, he came, if perhaps he might find anything on it. And when he came to it, he *_found_* nothing but leaves, for the time of figs had not yet come.
 * `Mrk 14:16` And his disciples went and came into the city and *_found_* it as he had said to them. And they made ready the passover.
 * `Mrk 14:40` And when he returned, he *_found_* them asleep again (for their eyes were heavy), neither did they know what to answer him.
-* `Mrk 14:55` And the chief priests and all the council sought for testimony against Jesus to put him to death, and *_found_* none.
+* `Mrk 14:55` And the chief priests and all the council sought for testimony against Jesus to put him to death, but *_found_* none.
 * `Luk 1:30` And the angel said to her, "Do not fear, Mary, for you have *_found_* favor with God.
 * `Luk 2:16` And they came with haste and *_found_* Mary and Joseph, and the baby lying in a manger.
 * `Luk 2:46` And it came to pass after three days, that they *_found_* him in the temple sitting in the midst of the teachers, both hearing them and asking them questions.
@@ -2973,7 +2973,7 @@ _1 verse containing FROZEN_
 * `Mrk 4:29` But when the *_fruit_* is brought forth, immediately he puts in the sickle because the harvest has come."
 * `Mrk 11:14` And Jesus answered and said to it, "Let no man eat *_fruit_* from you hereafter forever." And his disciples heard it.
 * `Mrk 12:2` And at the season, he sent to the farmers a servant so that he might receive from the farmers some of the *_fruit_* of the vineyard.
-* `Mrk 14:25` Truly I say to you, I will no longer drink of the *_fruit_* of the vine until the day that I drink it new in the kingdom of God."
+* `Mrk 14:25` Truly I say to you, I will no longer drink from the *_fruit_* of the vine until the day that I drink it new in the kingdom of God."
 * `Luk 1:42` And she spoke with a loud voice and said, "Blessed are you among women, and blessed is the *_fruit_* of your womb.
 * `Luk 3:9` And now also the ax is laid to the root of the trees. Every tree therefore which does not bring forth good *_fruit_* is hewn down and cast into the fire."
 * `Luk 6:43` For a good tree does not bring forth corrupt *_fruit_*, neither does a corrupt tree bring forth good *_fruit_*.
@@ -3777,7 +3777,7 @@ _8 verses containing FURROWS_
 * `Mth 26:39` And he went a little *_further_*, fell on his face, and prayed, saying, "O my Father, if it is possible, let this cup pass from me. Nevertheless, not as I will, but as you will."
 * `Mth 26:65` Then the high priest rent his clothes, saying, "He has spoken blasphemy. What *_further_* need do we have of witnesses? Behold, now you have heard his blasphemy.
 * `Mrk 5:35` While he was still speaking, there came from the ruler of the synagogue's house some who said, "Your daughter is dead. Why do you trouble the Master any *_further_*?"
-* `Mrk 14:63` Then the high priest rent his clothes, and says, "What need do we have of any *_further_* witnesses?
+* `Mrk 14:63` Then the high priest rent his clothes and says, "What need do we have of any *_further_* witnesses?
 * `Luk 22:71` And they said, "What need do we have of any *_further_* testimony? For we ourselves have heard from his own mouth."
 * `Luk 24:28` And they drew near to the village where they were going, and he acted as though he would go *_further_*.
 * `Act 4:17` But so that it may spread no *_further_* among the people, let us strictly threaten them that they speak from now on to no man in this name."

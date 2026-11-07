@@ -320,7 +320,7 @@ _3 verses containing LEAPING_
 * `Mth 9:13` But go and *_learn_* what this means: 'I will have mercy and not sacrifice.' For I have not come to call the righteous, but sinners to repentance."
 * `Mth 11:29` Take my yoke upon you and *_learn_* from me. For I am meek and lowly in heart, 'and you shall find rest for your souls.'
 * `Mth 24:32` "Now *_learn_* a parable of the fig-tree. When its branch becomes tender and puts forth leaves, you know that summer is near.
-* `Mrk 13:28` "Now *_learn_* a parable of the fig-tree: when its branch is yet tender and puts forth leaves, you know that summer is near.
+* `Mrk 13:28` "Now *_learn_* a parable of the fig-tree: when its branch becomes tender and puts forth leaves, you know that summer is near.
 * `1Co 4:6` And these things, brothers, I have in a figure transferred to myself and to Apollos for your sakes so that you may *_learn_* in us not to think of men above that which is written. This is so that none of you on account of one may be puffed up against another.
 * `1Co 14:31` For you may all prophesy one by one so that all may *_learn_* and all may be comforted.
 * `1Co 14:35` And if they will *_learn_* anything, let them ask their husbands at home, for it is a shame for women to speak in the church.
@@ -645,7 +645,7 @@ _2 verses containing LEAVENS_
 * `Mrk 10:7` 'For this cause a man *_leaves_* his father and mother and cleaves to his wife,
 * `Mrk 11:13` And seeing a fig-tree afar off having *_leaves_*, he came, if perhaps he might find anything on it. And when he came to it, he found nothing but *_leaves_*, for the time of figs had not yet come.
 * `Mrk 12:19` "Master, Moses wrote to us, 'If a man's brother dies and *_leaves_* his wife and *_leaves_* no children, his brother should take his wife and raise children for his brother.'
-* `Mrk 13:28` "Now learn a parable of the fig-tree: when its branch is yet tender and puts forth *_leaves_*, you know that summer is near.
+* `Mrk 13:28` "Now learn a parable of the fig-tree: when its branch becomes tender and puts forth *_leaves_*, you know that summer is near.
 * `Jhn 10:12` But he who is a hireling and not the shepherd, who does not own the sheep, sees the wolf coming and *_leaves_* the sheep and flees, and the wolf catches them and scatters the sheep.
 * `Rev 22:2` In the midst of its street. And on each side of the river was the tree of life, which bore twelve kinds of fruits and yielded her fruit every month. And the *_leaves_* of the tree were for the healing of the nations.
 
@@ -1166,7 +1166,7 @@ _1 verse containing LEEKS_
 * `Mrk 12:12` And they sought to lay hold upon him, but feared the people, for they knew that he had spoken the parable against them. And they *_left_* him and departed.
 * `Mrk 12:20` Now there were seven brothers: the first took a wife, and dying *_left_* no children;
 * `Mrk 12:22` And the seven had her and *_left_* no children. Last of all the woman also died.
-* `Mrk 13:2` And Jesus answering said to him, "Do you see these great buildings? There shall not be *_left_* one stone upon another that shall not be thrown down."
+* `Mrk 13:2` And Jesus, answering, said to him, "Do you see these great buildings? There shall not be *_left_* one stone upon another that shall not be thrown down."
 * `Mrk 13:34` For the Son of man is like a man taking a long journey, who *_left_* his house and gave authority to his servants, each to his work, and commanded the gatekeeper to watch.
 * `Mrk 14:52` And he *_left_* the linen cloth and fled from them naked.
 * `Mrk 15:27` And with him they crucified two thieves: one on his right hand and the other on his *_left_*.
@@ -1739,7 +1739,7 @@ _1 verse containing LESSON_
 * `Mth 27:64` Therefore, command that the sepulcher be made secure until the third day, *_lest_* his disciples come by night and steal him away and say to the people, 'He has risen from the dead.' Thus the last error will be worse than the first."
 * `Mrk 3:9` And he told his disciples that a small boat should wait on him because of the multitude, *_lest_* they should throng him.
 * `Mrk 4:12` So that 'seeing they may see and not perceive, and hearing they may hear and not understand, *_lest_* at any time they should be converted and their sins should be forgiven.'"
-* `Mrk 13:5` And Jesus answering them, began to say, "Take heed *_lest_* any man deceive you.
+* `Mrk 13:5` And Jesus, answering them, began to say, "Take heed *_lest_* any man deceive you.
 * `Mrk 13:36` *_Lest_* coming suddenly, he should find you sleeping.
 * `Mrk 14:2` But they said, "Not on the feast-day, *_lest_* there should be an uproar of the people."
 * `Mrk 14:38` Watch and pray, *_lest_* you enter into temptation. The spirit truly is ready, but the flesh is weak."

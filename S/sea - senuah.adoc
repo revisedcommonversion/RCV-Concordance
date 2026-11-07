@@ -1656,7 +1656,7 @@ _1 verse containing SEDUCING_
 * `Mrk 8:24` And he looked up and said, "I *_see_* men, but I *_see_* them like trees walking."
 * `Mrk 12:15` Shall we give or shall we not give?" But he, knowing their hypocrisy, said to them, "Why do you test me? Bring me a denarius so that I may *_see_* it."
 * `Mrk 13:1` And as he was going out of the temple, one of his disciples says to him, "Master, *_see_* what manner of stones and what buildings are here!"
-* `Mrk 13:2` And Jesus answering said to him, "Do you *_see_* these great buildings? There shall not be left one stone upon another that shall not be thrown down."
+* `Mrk 13:2` And Jesus, answering, said to him, "Do you *_see_* these great buildings? There shall not be left one stone upon another that shall not be thrown down."
 * `Mrk 13:14` "But when you *_see_* 'the abomination of desolation' spoken of by Daniel the prophet standing where it ought not (let him who reads understand), then let those who are in Judea flee to the mountains.
 * `Mrk 13:26` And then they shall *_see_* 'the Son of man coming in the clouds' with great power and glory.
 * `Mrk 13:29` Thus you, in a like manner, when you *_see_* these things come to pass, know that it is near, even at the doors.
@@ -3400,7 +3400,7 @@ _14 verses containing SENDING_
 * `Mth 5:45` So that you may be the children of your Father who is in heaven. For he makes his sun to rise on the evil and on the good, and *_sends_* rain on the just and on the unjust.
 * `Mth 12:20` A bruised reed he shall not break and smoking flax he shall not quench until he *_sends_* forth judgment to victory.
 * `Mrk 11:1` And when they came near to Jerusalem, to Bethphage and Bethany, at the Mount of Olives, he *_sends_* forth two of his disciples
-* `Mrk 14:13` And he *_sends_* two of his disciples, and says to them, "Go into the city, and there a man shall meet you bearing a pitcher of water. Follow him.
+* `Mrk 14:13` And he *_sends_* two of his disciples and says to them, "Go into the city, and there a man shall meet you bearing a pitcher of water. Follow him.
 * `Luk 14:32` Or else, while the other is still a great way off, he *_sends_* an embassy and desires conditions of peace.
 * `Act 23:26` "Claudius Lysias, to the most excellent governor Felix, *_sends_* greeting.
 

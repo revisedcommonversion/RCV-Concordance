@@ -1715,14 +1715,14 @@
 * `Mrk 12:14` And when they had come, they say to him, "Master, we know that you are true and care for no *_man_*, for you do not regard the person of men, but teach the way of God in truth. Is it lawful to give tribute to Caesar or not?
 * `Mrk 12:19` "Master, Moses wrote to us, 'If a *_man_*'s brother dies and leaves his wife and leaves no children, his brother should take his wife and raise children for his brother.'
 * `Mrk 12:34` And when Jesus saw that he answered discreetly, he said to him, "You are not far from the kingdom of God." And no *_man_* after that dared to question him.
-* `Mrk 13:5` And Jesus answering them, began to say, "Take heed lest any *_man_* deceive you.
+* `Mrk 13:5` And Jesus, answering them, began to say, "Take heed lest any *_man_* deceive you.
 * `Mrk 13:21` And then, if any *_man_* says to you, 'Behold, here is Christ,' or, 'Behold, he is there,' do not believe him.
 * `Mrk 13:26` And then they shall see 'the Son of *_man_* coming in the clouds' with great power and glory.
 * `Mrk 13:32` But of that day and that hour no *_man_* knows, not even the angels which are in heaven, neither the Son, but the Father.
 * `Mrk 13:34` For the Son of *_man_* is like a *_man_* taking a long journey, who left his house and gave authority to his servants, each to his work, and commanded the gatekeeper to watch.
-* `Mrk 14:13` And he sends two of his disciples, and says to them, "Go into the city, and there a *_man_* shall meet you bearing a pitcher of water. Follow him.
+* `Mrk 14:13` And he sends two of his disciples and says to them, "Go into the city, and there a *_man_* shall meet you bearing a pitcher of water. Follow him.
 * `Mrk 14:21` The Son of *_man_* indeed goes, as it is written concerning him. But woe to that *_man_* by whom the Son of *_man_* is betrayed! It would have been good for that *_man_* if he had never been born."
-* `Mrk 14:41` And he comes the third time, and says to them, "Sleep on now and take your rest. It is enough. The hour has come. Behold, the Son of *_man_* is betrayed into the hands of sinners.
+* `Mrk 14:41` And he comes the third time and says to them, "Sleep on now and take your rest. It is enough. The hour has come. Behold, the Son of *_man_* is betrayed into the hands of sinners.
 * `Mrk 14:51` And there followed him a certain young *_man_*, having a linen cloth cast around his naked body, and the young men laid hold upon him.
 * `Mrk 14:62` And Jesus said, "I am. And you shall see the Son of *_man_* sitting on the right hand of power and 'coming in the clouds of heaven.'"
 * `Mrk 14:71` But he began to curse and to swear, saying, "I do not know this *_man_* of whom you speak."
@@ -4245,7 +4245,7 @@ _2 verses containing MAST_
 * `Mrk 13:1` And as he was going out of the temple, one of his disciples says to him, "*_Master_*, see what manner of stones and what buildings are here!"
 * `Mrk 13:35` Watch therefore, for you do not know when the *_master_* of the house comes—at evening, at midnight, at the cock-crowing, or in the morning—
 * `Mrk 14:14` And wherever he goes in, say to the *_master_* of the house, 'The *_Master_* says, "Where is the guest-chamber where I may eat the passover with my disciples?"'
-* `Mrk 14:45` And as soon as he had come, he goes immediately to him, and says, "*_Master_*, *_master_*," and kissed him.
+* `Mrk 14:45` And as soon as he had come, he goes immediately to him and says, "*_Master_*, *_master_*," and kissed him.
 * `Luk 3:12` Then tax collectors also came to be baptized and said to him, "*_Master_*, what shall we do?"
 * `Luk 5:5` And Simon, answering, said to him, "*_Master_*, we have toiled all the night and have taken nothing. Nevertheless, at your word I will let down the net."
 * `Luk 6:40` The disciple is not above his *_master_*, but everyone who is perfect shall be as his *_master_*.

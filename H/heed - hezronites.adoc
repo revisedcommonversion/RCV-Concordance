@@ -55,8 +55,8 @@
 * `Mth 24:4` And Jesus answered and said to them, "Take *_heed_* that no man deceives you.
 * `Mrk 4:24` And he said to them, "Take *_heed_* what you hear. With the measure which you give, it shall be measured to you. And to you who hear, more shall be given.
 * `Mrk 8:15` And he charged them saying, "Take *_heed_*, beware of the leaven of the Pharisees and of the leaven of Herod."
-* `Mrk 13:5` And Jesus answering them, began to say, "Take *_heed_* lest any man deceive you.
-* `Mrk 13:9` "But take *_heed_* to yourselves. For they will deliver you up to councils, and in the synagogues you will be beaten, and you will be brought before rulers and kings for my sake for a testimony against them.
+* `Mrk 13:5` And Jesus, answering them, began to say, "Take *_heed_* lest any man deceive you.
+* `Mrk 13:9` "But take *_heed_* to yourselves. For they will deliver you up to councils, and in the synagogues you will be beaten, and you will be brought before rulers and kings for my sake as a testimony against them.
 * `Mrk 13:23` But take *_heed_*. Behold, I have foretold you all things.
 * `Mrk 13:33` "Take *_heed_*, watch and pray, for you do not know when the time is.
 * `Luk 8:18` Take *_heed_* therefore how you hear. For whoever has, to him shall be given, and whoever does not have, from him shall be taken even that which he seems to have."
@@ -335,7 +335,7 @@ _1 verse containing HELBON_
 * `Mth 28:9` And as they were going to tell his disciples, behold, Jesus met them, saying, "All hail." And they came, *_held_* him by the feet, and worshiped him.
 * `Mrk 3:4` And he says to them, "Is it lawful to do good on the sabbath or to do evil, to save life or to kill?" But they *_held_* their peace.
 * `Mrk 9:34` But they *_held_* their peace, for on the way they had disputed among themselves who should be the greatest.
-* `Mrk 14:61` But he *_held_* his peace and answered nothing. Again the high priest asked him, and said to him, "Are you the Christ, the Son of the Blessed?"
+* `Mrk 14:61` But he *_held_* his peace and answered nothing. Again the high priest asked him and said to him, "Are you the Christ, the Son of the Blessed?"
 * `Mrk 15:1` And immediately in the morning the chief priests *_held_* a consultation with the elders, scribes, and the whole council, and bound Jesus, carried him away, and delivered him to Pilate.
 * `Luk 14:4` And they *_held_* their peace. And he took him, healed him, and let him go.
 * `Luk 20:26` And they could not take hold of his words before the people. And they marveled at his answer and *_held_* their peace.
@@ -1181,7 +1181,7 @@ _5 verses containing HERDSMEN_
 * `Mrk 13:1` And as he was going out of the temple, one of his disciples says to him, "Master, see what manner of stones and what buildings are *_here_*!"
 * `Mrk 13:21` And then, if any man says to you, 'Behold, *_here_* is Christ,' or, 'Behold, he is there,' do not believe him.
 * `Mrk 14:32` And they came to a place which was named Gethsemane. And he says to his disciples, "Sit *_here_* while I pray."
-* `Mrk 14:34` And says to them, "My soul is exceedingly sorrowful to death. Remain *_here_* and watch."
+* `Mrk 14:34` And he says to them, "My soul is exceedingly sorrowful to death. Remain *_here_* and watch."
 * `Mrk 16:6` And he says to them, "Do not be frightened. You seek Jesus of Nazareth, who was crucified. He has risen. He is not *_here_*. Behold the place where they laid him.
 * `Luk 4:9` And he brought him to Jerusalem and set him on a pinnacle of the temple and said to him, "If you are the son of God, cast yourself down from *_here_*,
 * `Luk 4:23` And he said to them, "You will surely say to me this proverb, 'Physician, heal yourself. Whatever we have heard done in Capernaum, do *_here_* in your country also.'"

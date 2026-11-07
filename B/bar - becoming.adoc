@@ -1349,7 +1349,7 @@ _5 verses containing BEARERS_
 * `1Sa 17:7` And the staff of his spear was like a weaver's beam and his spear's head weighed six hundred shekels of iron. And someone *_bearing_* a shield went before him.
 * `2Sa 15:24` And behold, Zadok also came, and all the Levites were with him *_bearing_* the ark of the covenant of God. And they set down the ark of God, and Abiathar went up until all the people finished passing out of the city.
 * `Psa 126:6` He who goes forth and weeps, *_bearing_* precious seed, shall doubtless return with rejoicing, bringing his sheaves with him.
-* `Mrk 14:13` And he sends two of his disciples, and says to them, "Go into the city, and there a man shall meet you *_bearing_* a pitcher of water. Follow him.
+* `Mrk 14:13` And he sends two of his disciples and says to them, "Go into the city, and there a man shall meet you *_bearing_* a pitcher of water. Follow him.
 * `Luk 22:10` And he said to them, "Behold, when you have entered into the city, a man *_bearing_* a pitcher of water shall meet you there. Follow him into the house where he enters.
 * `Jhn 19:17` And he, *_bearing_* his cross, went forth into a place called The Place of a Skull (which is called in the Hebrew, Golgotha).
 * `Rom 2:15` In that they show the work of the law written in their hearts, their conscience also *_bearing_* testimony and their thoughts between one another accusing, or else excusing one another—
@@ -1764,7 +1764,7 @@ _38 verses containing BEAT_
 * `Isa 30:31` For through the voice of the LORD the Assyrian shall be *_beaten_* down, who smote with a rod.
 * `Jer 46:5` Why have I seen them dismayed and turned away back? And their mighty ones are *_beaten_* down, have fled apace, and do not look back, for fear was on all sides," says the LORD.
 * `Mic 1:7` And all her engraved images shall be *_beaten_* to pieces, all her wages shall be burned with the fire, and all her idols I will lay desolate, for she gathered it from the payment of a harlot, and they shall return to the payment of a harlot."
-* `Mrk 13:9` "But take heed to yourselves. For they will deliver you up to councils, and in the synagogues you will be *_beaten_*, and you will be brought before rulers and kings for my sake for a testimony against them.
+* `Mrk 13:9` "But take heed to yourselves. For they will deliver you up to councils, and in the synagogues you will be *_beaten_*, and you will be brought before rulers and kings for my sake as a testimony against them.
 * `Luk 12:47` And that servant who knew his lord's will and did not prepare himself, neither did according to his will, shall be *_beaten_* with many stripes.
 * `Luk 12:48` But he who did not know and committed things worthy of stripes shall be *_beaten_* with few stripes. For to whomever much is given, much shall be required of him, and to whom men have committed much, they will ask the more from him.
 * `Act 5:40` And they assented to him. And when they had called the apostles and *_beaten_* them, they commanded that they should not speak in the name of Jesus and let them go.
@@ -3496,8 +3496,9 @@ _173 verses containing BECOME_
 * `Mth 24:32` "Now learn a parable of the fig-tree. When its branch *_becomes_* tender and puts forth leaves, you know that summer is near.
 * `Mrk 4:19` And the cares of this world, the deceitfulness of riches, and the lusts of other things entering in, choke the word, and it *_becomes_* unfruitful.
 * `Mrk 4:32` But when it is sown, it grows up, *_becomes_* greater than all herbs, and shoots out great branches so that the 'birds of the air may lodge under its shade.'"
+* `Mrk 13:28` "Now learn a parable of the fig-tree: when its branch *_becomes_* tender and puts forth leaves, you know that summer is near.
 
-_14 verses containing BECOMES_
+_15 verses containing BECOMES_
 
 == BECOMING
 

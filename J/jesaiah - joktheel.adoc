@@ -441,19 +441,19 @@ _1 verse containing JESURUN_
 * `Mrk 12:34` And when *_Jesus_* saw that he answered discreetly, he said to him, "You are not far from the kingdom of God." And no man after that dared to question him.
 * `Mrk 12:35` And while he taught in the temple, *_Jesus_* answered and said, "How is it that the scribes say that Christ is the son of David?
 * `Mrk 12:41` And *_Jesus_* sat over against the treasury and beheld how the people cast money into the treasury. And many who were rich cast in much.
-* `Mrk 13:2` And *_Jesus_* answering said to him, "Do you see these great buildings? There shall not be left one stone upon another that shall not be thrown down."
-* `Mrk 13:5` And *_Jesus_* answering them, began to say, "Take heed lest any man deceive you.
+* `Mrk 13:2` And *_Jesus_*, answering, said to him, "Do you see these great buildings? There shall not be left one stone upon another that shall not be thrown down."
+* `Mrk 13:5` And *_Jesus_*, answering them, began to say, "Take heed lest any man deceive you.
 * `Mrk 14:6` And *_Jesus_* said, "Leave her alone. Why do you trouble her? She has wrought a good work on me.
 * `Mrk 14:18` And as they sat and were eating, *_Jesus_* said, "Truly I say to you, one of you who eats with me will betray me."
-* `Mrk 14:22` And as they were eating, *_Jesus_* took bread, blessed it, broke it, and gave it to them, and said, "Take, eat. This is my body."
+* `Mrk 14:22` And as they were eating, *_Jesus_* took bread, blessed it, broke it, and gave it to them and said, "Take, eat. This is my body."
 * `Mrk 14:27` And *_Jesus_* says to them, "All of you will be offended because of me this night, for it is written, 'I will "smite the shepherd, and the sheep shall be scattered."'
 * `Mrk 14:30` And *_Jesus_* says to him, "Truly I say to you, that this day, even in this night, before the cock crows twice, you will deny me three times."
 * `Mrk 14:48` And *_Jesus_* answered and said to them, "Have you come out as against a robber, with swords and with staffs to take me?
 * `Mrk 14:53` And they led *_Jesus_* away to the high priest. And with him all the chief priests, the elders, and the scribes were assembled.
-* `Mrk 14:55` And the chief priests and all the council sought for testimony against *_Jesus_* to put him to death, and found none.
+* `Mrk 14:55` And the chief priests and all the council sought for testimony against *_Jesus_* to put him to death, but found none.
 * `Mrk 14:60` And the high priest stood up in the midst and asked *_Jesus_*, saying, "Do you answer nothing? What is it which these testify against you?"
 * `Mrk 14:62` And *_Jesus_* said, "I am. And you shall see the Son of man sitting on the right hand of power and 'coming in the clouds of heaven.'"
-* `Mrk 14:67` And when she saw Peter warming himself, she looked at him, and said, "And you were also with *_Jesus_* of Nazareth."
+* `Mrk 14:67` And when she saw Peter warming himself, she looked at him and said, "And you were also with *_Jesus_* of Nazareth."
 * `Mrk 14:72` And the second time the cock crowed. And Peter called to mind the word that *_Jesus_* said to him: "Before the cock crows twice, you will deny me three times." And when he thought thereon, he wept.
 * `Mrk 15:1` And immediately in the morning the chief priests held a consultation with the elders, scribes, and the whole council, and bound *_Jesus_*, carried him away, and delivered him to Pilate.
 * `Mrk 15:5` But *_Jesus_* still answered nothing; therefore, Pilate marveled.
@@ -3191,7 +3191,7 @@ _27 verses containing JOHANAN_
 * `Mrk 11:30` The baptism of *_John_*, was it from heaven or from men? Answer me."
 * `Mrk 11:32` But if we say, 'From men'—" They feared the people, for all men counted *_John_* that he was a prophet indeed.
 * `Mrk 13:3` And as he sat upon the Mount of Olives, over against the temple, Peter, James, *_John_*, and Andrew asked him privately,
-* `Mrk 14:33` And he takes with him Peter, James, and *_John_* and began to be greatly amazed and to be very heavy,
+* `Mrk 14:33` And he takes with him Peter, James, and *_John_* and began to be greatly amazed and to be very heavy.
 * `Luk 1:13` But the angel said to him, "Do not fear, Zechariah, for your prayer is heard. Your wife Elizabeth shall bear you a son, and you shall call his name *_John_*.
 * `Luk 1:60` And his mother answered and said, "Not so, but he shall be called *_John_*."
 * `Luk 1:63` And he asked for a writing-tablet and wrote, saying, "His name is *_John_*." And they all wondered.

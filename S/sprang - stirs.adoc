@@ -501,7 +501,7 @@ _43 verses containing STAFF_
 * `Zch 11:7` And I will feed the flock of slaughter, even you, O poor of the flock. And I took for myself two *_staffs_*: one I called Beauty and the other I called Union. And I fed the flock.
 * `Mth 26:47` And while he was still speaking, behold, Judas, one of the twelve, came, and with him a great multitude with swords and *_staffs_* from the chief priests and elders of the people.
 * `Mth 26:55` In that same hour, Jesus said to the multitudes, "Have you come out as against a thief with swords and *_staffs_* to take me? I sat daily with you teaching in the temple and you laid no hold upon me.
-* `Mrk 14:43` And immediately while he was yet speaking, Judas comes, one of the twelve, and with him a great multitude with swords and *_staffs_* from the chief priests, the scribes, and the elders.
+* `Mrk 14:43` And immediately while he was still speaking, Judas comes, one of the twelve, and with him a great multitude with swords and *_staffs_* from the chief priests, the scribes, and the elders.
 * `Mrk 14:48` And Jesus answered and said to them, "Have you come out as against a robber, with swords and with *_staffs_* to take me?
 * `Luk 9:3` And he said to them, "Take nothing for your journey, neither *_staffs_*, nor bag, neither bread, neither money, neither have two coats apiece.
 * `Luk 22:52` Then Jesus said to the chief priests, the captains of the temple, and the elders who had come to him, "Have you come out as against a thief with swords and *_staffs_*?
@@ -2090,6 +2090,7 @@ _1 verse containing STIFFENED_
 * `Mrk 5:35` While he was *_still_* speaking, there came from the ruler of the synagogue's house some who said, "Your daughter is dead. Why do you trouble the Master any further?"
 * `Mrk 8:17` And when Jesus knew it, he says to them, "Why do you discuss that you have no bread? Do you *_still_* not perceive or understand? Is your heart *_still_* hardened?
 * `Mrk 10:49` And Jesus stood *_still_* and commanded him to be called. And they called the blind man, saying to him, "Be of good comfort. Rise. He calls you."
+* `Mrk 14:43` And immediately while he was *_still_* speaking, Judas comes, one of the twelve, and with him a great multitude with swords and staffs from the chief priests, the scribes, and the elders.
 * `Mrk 15:5` But Jesus *_still_* answered nothing; therefore, Pilate marveled.
 * `Luk 7:14` And he came and touched the bier. And those who bore him stood *_still_*. And he said, "Young man, I say to you, arise."
 * `Luk 8:49` While he was *_still_* speaking, there comes someone from the house of the ruler of the synagogue, saying to him, "Your daughter is dead. Do not trouble the Master."
@@ -2132,7 +2133,7 @@ _1 verse containing STIFFENED_
 * `Rev 9:20` And the rest of the men who were not killed by these plagues *_still_* did not repent of the works of their hands, that they should not worship demons and idols of gold, silver, brass, stone, and of wood, which neither can see, hear, nor walk.
 * `Rev 22:11` He who is unjust, let him be unjust *_still_*. He who is filthy, let him be filthy *_still_*. He who is righteous, let him be righteous *_still_*. He who is holy, let him be holy *_still_*."
 
-_214 verses containing STILL_
+_215 verses containing STILL_
 
 == STILLED
 

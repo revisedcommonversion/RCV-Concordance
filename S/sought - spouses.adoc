@@ -92,7 +92,7 @@
 * `Mrk 12:12` And they *_sought_* to lay hold upon him, but feared the people, for they knew that he had spoken the parable against them. And they left him and departed.
 * `Mrk 14:1` After two days was the feast of the passover and of unleavened bread. And the chief priests and the scribes *_sought_* how they might take him by craft and put him to death.
 * `Mrk 14:11` And when they heard it, they were glad and promised to give him money. And he *_sought_* how he might conveniently betray him.
-* `Mrk 14:55` And the chief priests and all the council *_sought_* for testimony against Jesus to put him to death, and found none.
+* `Mrk 14:55` And the chief priests and all the council *_sought_* for testimony against Jesus to put him to death, but found none.
 * `Luk 2:44` But they, supposing him to be in the company, went a day's journey, and they *_sought_* him among their relatives and acquaintances.
 * `Luk 2:48` And when they saw him, they were amazed. And his mother said to him, "Son, why have you thus dealt with us? Behold, your father and I have *_sought_* you sorrowing."
 * `Luk 2:49` And he said to them, "How is it that you *_sought_* me? Did you not know that I must be about my Father's business?"
@@ -532,7 +532,7 @@ _117 verses containing SOUGHT_
 * `Mrk 8:37` Or what will a man give in exchange for his *_soul_*?
 * `Mrk 12:30` And you shall love the Lord your God with all your heart, with all your *_soul_*, with all your mind, and with all your strength.' This is the first commandment.
 * `Mrk 12:33` And to love him with all the heart, with all the understanding, with all the *_soul_*, and with all the strength, and to love his neighbor as himself, is more than all whole burnt-offerings and sacrifices."
-* `Mrk 14:34` And says to them, "My *_soul_* is exceedingly sorrowful to death. Remain here and watch."
+* `Mrk 14:34` And he says to them, "My *_soul_* is exceedingly sorrowful to death. Remain here and watch."
 * `Luk 1:46` And Mary said, "My *_soul_* magnifies the Lord,
 * `Luk 2:35` (And a sword shall pierce through your own *_soul_* also), so that the thoughts of many hearts may be revealed."
 * `Luk 10:27` And answering, he said, "'You shall love the Lord your God with all your heart, with all your *_soul_*, with all your strength, and with all your mind,' and 'your neighbor as yourself.'"
@@ -1842,7 +1842,7 @@ _2 verses containing SPEAKER_
 * `Mth 17:5` While he was still *_speaking_*, behold, a bright cloud overshadowed them, and behold, a voice out of the cloud, which said, "This is my beloved Son, in whom I am well pleased. Hear him."
 * `Mth 26:47` And while he was still *_speaking_*, behold, Judas, one of the twelve, came, and with him a great multitude with swords and staffs from the chief priests and elders of the people.
 * `Mrk 5:35` While he was still *_speaking_*, there came from the ruler of the synagogue's house some who said, "Your daughter is dead. Why do you trouble the Master any further?"
-* `Mrk 14:43` And immediately while he was yet *_speaking_*, Judas comes, one of the twelve, and with him a great multitude with swords and staffs from the chief priests, the scribes, and the elders.
+* `Mrk 14:43` And immediately while he was still *_speaking_*, Judas comes, one of the twelve, and with him a great multitude with swords and staffs from the chief priests, the scribes, and the elders.
 * `Luk 5:4` Now when he had finished *_speaking_*, he said to Simon, "Launch out into the deep and let down your nets for a catch."
 * `Luk 8:49` While he was still *_speaking_*, there comes someone from the house of the ruler of the synagogue, saying to him, "Your daughter is dead. Do not trouble the Master."
 * `Luk 9:34` While he was thus *_speaking_*, there came a cloud and overshadowed them, and they feared as they entered into the cloud.
