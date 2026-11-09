@@ -586,8 +586,8 @@ _1 verse containing SOLACE_
 * `Jhn 2:14` And he found in the temple those who *_sold_* oxen, sheep, and doves, and the changers of money sitting.
 * `Jhn 2:16` And he said to those who *_sold_* doves, "Take these things from here. Do not make my Father's house a house of merchandise."
 * `Jhn 12:5` "Why was this ointment not *_sold_* for three hundred denarii and given to the poor?"
-* `Act 2:45` And *_sold_* their possessions and goods and parted them to all men, as every man had need.
-* `Act 4:34` Neither was there anyone among them who was in need, for as many as were possessors of lands or houses *_sold_* them and brought the money from the things that were *_sold_*
+* `Act 2:45` And they *_sold_* their possessions and goods and parted them to all men, as every man had need.
+* `Act 4:34` For neither was there anyone among them who was in need, for as many as were possessors of lands or houses *_sold_* them and brought the money from the things that were *_sold_*
 * `Act 4:37` Having land, *_sold_* it, brought the money, and laid it at the apostles' feet.
 * `Act 5:1` But a certain man named Ananias, with Sapphira his wife, *_sold_* a possession,
 * `Act 5:4` While it remained, was it not your own? And after it was *_sold_*, was it not in your own power? Why have you conceived this thing in your heart? You have not lied to men, but to God."
@@ -3331,7 +3331,6 @@ _12 verses containing SOMEWHAT_
 * `Jhn 21:17` He says to him the third time, "Simon *_son_* of Jonah, do you love me?" Peter was grieved because he said to him the third time, "Do you love me?" And he said to him, "Lord, you know all things. You know that I love you." Jesus says to him, "Feed my sheep.
 * `Act 1:13` And when they had arrived, they went into the upper room where they were staying, namely, Peter, James, John, Andrew, Philip, Thomas, Bartholomew, Matthew, James the *_son_* of Alpheus, Simon Zelotes, and Judas the brother of James.
 * `Act 3:13` The God of Abraham, of Isaac, and of Jacob, the God of our fathers, has glorified his *_Son_* Jesus, whom you delivered up and denied in the presence of Pilate, when he was determined to let him go.
-* `Act 3:26` God, having raised up his *_Son_* Jesus, sent him to you first to bless you in turning away each of you from his iniquities."
 * `Act 4:36` And Joseph, who by the apostles was surnamed Barnabas (which is, being interpreted, The *_Son_* of Consolation), a Levite and from the country of Cyprus,
 * `Act 7:21` And when he was cast out, Pharaoh's daughter took him up and nourished him as her own *_son_*.
 * `Act 7:56` And said, "Behold, I see the heavens opened and the *_Son_* of man standing on the right hand of God."
@@ -3418,7 +3417,7 @@ _12 verses containing SOMEWHAT_
 * `Rev 14:14` And I looked, and behold, a white cloud, and someone like the *_Son_* of man sat upon the cloud having a golden crown on his head and a sharp sickle in his hand.
 * `Rev 21:7` He who overcomes shall inherit all things. And I will be his God, and he shall be my *_son_*.
 
-_1812 verses containing SON_
+_1811 verses containing SON_
 
 == SON-IN-LAW
 

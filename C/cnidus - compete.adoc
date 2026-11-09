@@ -3354,7 +3354,7 @@ _110 verses containing COMMAND_
 * `Jhn 8:5` Now in the law, Moses *_commanded_* us that such should be stoned, but what do you say?"
 * `Act 1:4` And being assembled with them, *_commanded_* them that they should not depart from Jerusalem, but wait for the promise of the Father, which, he says, "You have heard from me.
 * `Act 4:15` But when they had *_commanded_* them to withdraw from the council, they conferred among themselves,
-* `Act 4:18` And they called them and *_commanded_* them not to speak at all, nor teach in the name of Jesus.
+* `Act 4:18` And they called them and *_commanded_* them not to speak at all or teach in the name of Jesus.
 * `Act 5:34` Then someone in the council, a Pharisee named Gamaliel, a teacher of the law, had in reputation among all the people, stood up and *_commanded_* to put the apostles forth a little time.
 * `Act 5:40` And they assented to him. And when they had called the apostles and beaten them, they *_commanded_* that they should not speak in the name of Jesus and let them go.
 * `Act 8:38` And he *_commanded_* the chariot to stand still. And they both went down into the water, both Philip and the eunuch, and he baptized him.
@@ -4038,7 +4038,7 @@ _3 verses containing COMMITTING_
 * `Ezk 23:42` And a voice of a multitude being at ease was with her. And with the men of the *_common_* sort were brought Sabeans from the wilderness, who put bracelets upon their hands and beautiful crowns upon their heads.
 * `Mth 27:27` Then the soldiers of the governor took Jesus into the *_common_* hall and gathered the whole band of soldiers to him.
 * `Mrk 12:37` Therefore, David himself calls him Lord, and how is he then his son?" And the *_common_* people heard him gladly.
-* `Act 2:44` And all who believed were together and had all things *_common_*,
+* `Act 2:44` And all who believed were together and had all things *_common_*.
 * `Act 4:32` And the multitude of those who believed were of one heart and of one soul, neither did any of them say that anything of the things which he possessed was his own, but they had all things in *_common_*.
 * `Act 5:18` Laid their hands on the apostles, and put them in the *_common_* prison.
 * `Act 10:14` But Peter said, "Not so, Lord, for I have never eaten anything that is *_common_* or unclean."
