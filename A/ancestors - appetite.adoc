@@ -240,9 +240,9 @@ _1 verse containing ANETOTHITE_
 * `Act 5:19` But during the night the *_angel_* of the Lord opened the prison-doors and brought them forth and said,
 * `Act 6:15` And all who sat in the council, looking steadfastly at him, saw his face as it had been the face of an *_angel_*.
 * `Act 7:30` "And when forty years had expired, there 'appeared to him' in the wilderness of mount Sinai, 'an *_angel_* of the Lord in a flame of fire in a bush.'
-* `Act 7:35` "This Moses, whom they refused, saying, 'Who made you a ruler and a judge?' the same, God sent to be a ruler and a deliverer by the hand of the *_angel_* who appeared to him in the bush.
+* `Act 7:35` "This Moses, whom they refused, saying, 'Who made you a ruler and a judge?'—this one God sent to be a ruler and a deliverer by the hand of the *_angel_* who appeared to him in the bush.
 * `Act 7:38` This is he who was in the church in the wilderness with the *_angel_* who spoke to him on the mount Sinai and with our fathers, who received the living oracles to give to us,
-* `Act 8:26` And the *_angel_* of the Lord spoke to Philip, saying, "Arise, and go toward the south, to the way that goes down from Jerusalem to Gaza, which is desert."
+* `Act 8:26` And the *_angel_* of the Lord spoke to Philip, saying, "Arise and go toward the south, to the way that goes down from Jerusalem to Gaza, which is desert."
 * `Act 10:3` About the ninth hour of the day, he clearly saw in a vision an *_angel_* of God coming to him and saying to him, "Cornelius."
 * `Act 10:7` And when the *_angel_* who spoke to Cornelius had departed, he called two of his household servants and a devout soldier from among those who waited on him continually.
 * `Act 10:22` And they said, "Cornelius the centurion, a just man and one who fears God and of good report among all the nation of the Jews, was warned from God by a holy *_angel_* to send for you into his house and to hear words from you."
@@ -2103,8 +2103,8 @@ _139 verses containing ANSWER_
 * `Act 4:19` But Peter and John *_answered_* and said to them, "Whether it is right in the sight of God to listen to you rather than to God, judge for yourselves.
 * `Act 5:8` And Peter *_answered_* to her, "Tell me whether you sold the land for so much?" And she said, "Yes, for so much."
 * `Act 5:29` Then Peter and the other apostles *_answered_* and said, "We ought to obey God rather than men.
-* `Act 8:24` Then Simon *_answered_*, and said, "Pray to the Lord for me that none of these things which you have spoken come upon me."
-* `Act 8:34` And the eunuch *_answered_* Philip, and said, "I pray you, of whom does the prophet speak this? Of himself, or of some other man?"
+* `Act 8:24` Then Simon *_answered_* and said, "Pray to the Lord for me that none of these things which you have spoken come upon me."
+* `Act 8:34` And the eunuch *_answered_* Philip and said, "I pray you, of whom does the prophet speak this? Of himself or of some other man?"
 * `Act 8:37` And Philip said, "If you believe with all your heart, you may." And he *_answered_* and said, "I believe that Jesus Christ is the Son of God."
 * `Act 9:13` Then Ananias *_answered_*, "Lord, I have heard by many of this man, how much evil he has done to your saints at Jerusalem.
 * `Act 10:46` For they heard them speak in languages and magnify God. Then Peter *_answered_*,
@@ -2795,6 +2795,7 @@ _1 verse containing ANXIOUSLY_
 * `Jhn 18:31` Then Pilate said to them, "Take him and judge him according to your law." The Jews therefore said to him, "It is not lawful for us to put *_any_* man to death,"
 * `Jhn 21:5` Then Jesus says to them, "Children, do you have *_any_* food?" They answered him, "No."
 * `Act 4:32` And the multitude of those who believed were of one heart and of one soul, neither did *_any_* of them say that anything of the things which he possessed was his own, but they had all things in common.
+* `Act 8:16` (For he had not yet fallen upon *_any_* of them. Only they were baptized in the name of the Lord Jesus.)
 * `Act 9:2` And desired from him letters to the synagogues in Damascus so that if he should find *_any_* of this way, whether they were men or women, he might bring them bound to Jerusalem.
 * `Act 10:28` And he said to them, "You know that it is an unlawful thing for a man who is a Jew to keep company or come to one of another nation. But God has shown me that I should not call *_any_* man common or unclean.
 * `Act 10:47` "Can *_any_* man forbid water that these should not be baptized who have received the Holy Spirit just as we have?"
@@ -2931,7 +2932,7 @@ _1 verse containing ANXIOUSLY_
 * `Rev 22:18` For I testify to every man who hears the words of the prophecy of this book, if *_any_* man adds to these things, God will add to him the plagues that are written in this book.
 * `Rev 22:19` And if *_any_* man takes away from the words of the book of this prophecy, God will take away his part out of the tree of life, out of the holy city, and from the things which are written in this book.
 
-_618 verses containing ANY_
+_619 verses containing ANY_
 
 == ANYMORE
 
@@ -3712,7 +3713,7 @@ _2 verses containing APPEARANCES_
 * `Act 2:3` And there *_appeared_* to them tongues like fire that separated and sat upon each of them.
 * `Act 7:2` And he said, "Men, brothers, and fathers, listen. The God of glory *_appeared_* to our father Abraham when he was in Mesopotamia, before he dwelt in Haran,
 * `Act 7:30` "And when forty years had expired, there '*_appeared_* to him' in the wilderness of mount Sinai, 'an angel of the Lord in a flame of fire in a bush.'
-* `Act 7:35` "This Moses, whom they refused, saying, 'Who made you a ruler and a judge?' the same, God sent to be a ruler and a deliverer by the hand of the angel who *_appeared_* to him in the bush.
+* `Act 7:35` "This Moses, whom they refused, saying, 'Who made you a ruler and a judge?'—this one God sent to be a ruler and a deliverer by the hand of the angel who *_appeared_* to him in the bush.
 * `Act 9:17` And Ananias went and entered into the house, and putting his hands on him, said, "Brother Saul, the Lord—even Jesus who *_appeared_* to you in the way as you came—has sent me so that you may receive your sight and be filled with the Holy Spirit."
 * `Act 16:9` And a vision *_appeared_* to Paul in the night: a man of Macedonia stood there and implored him, saying, "Come over into Macedonia and help us."
 * `Act 26:16` But rise and stand upon your feet, for I have *_appeared_* to you for this purpose: to make you a minister and a witness both of the things which you have seen and of the things in which I will appear to you,

@@ -1469,7 +1469,7 @@ _1 verse containing HEALINGS_
 * `Psa 103:3` It is he who forgives all your iniquities, who *_heals_* all your diseases,
 * `Psa 147:3` He *_heals_* the broken in heart and binds up their wounds.
 * `Isa 30:26` Moreover, the light of the moon shall be like the light of the sun, and the light of the sun shall be seven-fold, like the light of seven days, in the day that the LORD binds up the breach of his people and *_heals_* the stroke of their wound.
-* `Act 9:34` And Peter said to him, "Eneas, Jesus Christ *_heals_* you. Arise, and make your bed." And he arose immediately.
+* `Act 9:34` And Peter said to him, "Eneas, Jesus Christ *_heals_* you. Arise and make your bed." And he arose immediately.
 
 _5 verses containing HEALS_
 
@@ -2622,10 +2622,10 @@ _523 verses containing HEAR_
 * `Act 7:34` I have seen, I have seen the affliction of my people who are in Egypt and I have *_heard_* their groaning. And I have come down to deliver them. And now come, I will send you into Egypt.'
 * `Act 7:54` When they *_heard_* these things, they were cut to the heart and they gnashed at him with their teeth.
 * `Act 8:14` Now when the apostles who were at Jerusalem *_heard_* that Samaria had received the word of God, they sent to them Peter and John,
-* `Act 8:30` And Philip ran there to him and *_heard_* him reading the prophet Isaiah, and said, "Do you understand what you read?"
+* `Act 8:30` And Philip ran there to him and *_heard_* him reading the prophet Isaiah. And he said, "Do you understand what you read?"
 * `Act 9:4` And he fell to the earth and *_heard_* a voice saying to him, "Saul, Saul, why do you persecute me?"
 * `Act 9:13` Then Ananias answered, "Lord, I have *_heard_* by many of this man, how much evil he has done to your saints at Jerusalem.
-* `Act 9:21` But all who *_heard_* him were amazed, and said, "Is this not he who destroyed those who called on this name in Jerusalem and came here for that intent so that he might bring them bound to the chief priests?"
+* `Act 9:21` But all who *_heard_* him were amazed and said, "Is this not he who destroyed those who called on this name in Jerusalem and came here for that intent so that he might bring them bound to the chief priests?"
 * `Act 9:38` And as Lydda was near Joppa, and the disciples had *_heard_* that Peter was there, they sent to him two men, desiring him that he would not delay to come to them.
 * `Act 10:31` And said, 'Cornelius, your prayer is *_heard_* and your alms are remembered in the sight of God.
 * `Act 10:44` While Peter was still speaking these words, the Holy Spirit fell on all those who *_heard_* the word.
@@ -4496,8 +4496,8 @@ _1 verse containing HEAVED_
 * `Act 4:24` And when they heard that, they lifted up their voice to God with one accord and said, "'Lord, you are God, who made *_heaven_*, earth, the sea, and all that is in them,'
 * `Act 7:42` Then God turned and gave them up to worship the host of *_heaven_*, as it is written in the book of the prophets, 'O house of Israel, have you offered to me slain beasts and sacrifices during forty years in the wilderness?
 * `Act 7:49` '*_Heaven_* is my throne, and earth is my footstool. What house will you build for me?' says the Lord. 'And what is the place of my rest?
-* `Act 7:55` But he, being full of the Holy Spirit, looked up steadfastly into *_heaven_* and saw the glory of God and Jesus standing on the right hand of God,
-* `Act 9:3` And as he journeyed, he came near Damascus, and suddenly there shined around him a light from *_heaven_*,
+* `Act 7:55` But he, being full of the Holy Spirit, looked up steadfastly into *_heaven_* and saw the glory of God, and Jesus standing on the right hand of God.
+* `Act 9:3` And as he journeyed, he came near to Damascus, and suddenly there shined around him a light from *_heaven_*.
 * `Act 10:11` And saw *_heaven_* opened and a certain vessel descending to him like a great sheet knit at the four corners being let down to the earth,
 * `Act 10:16` This was done three times, and the vessel was received back into *_heaven_*.
 * `Act 11:5` "I was in the city of Joppa praying, and in a trance I saw a vision: a certain vessel descending, like a great sheet, let down from *_heaven_* by four corners, and it even came to me,
@@ -4744,7 +4744,7 @@ _22 verses containing HEAVENLY_
 * `Mrk 1:10` And immediately coming up out of the water, he saw the *_heavens_* opened and the Spirit like a dove descending upon him.
 * `Luk 12:33` "Sell what you have and give alms. Provide yourselves bags which do not become old, a treasure in the *_heavens_* that does not fail, where no thief approaches, neither moth corrupts.
 * `Act 2:34` "For David did not ascend into the *_heavens_*, but he says himself, 'The LORD said to my Lord, "Sit on my right hand,
-* `Act 7:56` And said, "Behold, I see the *_heavens_* opened and the Son of man standing on the right hand of God."
+* `Act 7:56` And he said, "Behold, I see the *_heavens_* opened and the Son of man standing on the right hand of God."
 * `2Co 5:1` For we know that if our earthly house of this tabernacle were dissolved, we have a building from God, a house not made with hands, eternal in the *_heavens_*.
 * `Eph 4:10` He who descended is the same also who ascended far above all *_heavens_* so that he might fill all things.
 * `Heb 1:10` And, "You, Lord, in the beginning have laid the foundation of the earth, and the *_heavens_* are the works of your hands.

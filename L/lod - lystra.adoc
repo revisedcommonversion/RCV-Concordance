@@ -902,7 +902,7 @@ _145 verses containing LOOK_
 * `Luk 22:61` And the Lord turned and *_looked_* upon Peter. And Peter remembered the word of the Lord, how he had said to him, "Before the cock crows, you will deny me three times."
 * `Jhn 13:22` Then the disciples *_looked_* at one another, doubting of whom he spoke.
 * `Act 1:10` And while they *_looked_* steadfastly toward heaven as he went up, behold, two men stood by them in white apparel,
-* `Act 7:55` But he, being full of the Holy Spirit, *_looked_* up steadfastly into heaven and saw the glory of God and Jesus standing on the right hand of God,
+* `Act 7:55` But he, being full of the Holy Spirit, *_looked_* up steadfastly into heaven and saw the glory of God, and Jesus standing on the right hand of God.
 * `Act 10:4` And when he *_looked_* at him, he was afraid, and said, "What is it, Lord?" And he said to him, "Your prayers and your alms have come up for a memorial before God.
 * `Act 22:13` Came and stood by me and said to me, 'Brother Saul, receive your sight.' And the same hour I *_looked_* up at him.
 * `Heb 11:10` For he *_looked_* for a city which has foundations, whose builder and maker is God.
@@ -7394,18 +7394,18 @@ _1 verse containing LOP_
 * `Act 7:33` Then the *_Lord_* said to him, 'Take off your shoes from your feet, for the place where you stand is holy ground.
 * `Act 7:37` This is that Moses who said to the children of Israel, 'The *_Lord_* your God will raise up to you a prophet like me from your brothers. You will hear him.'
 * `Act 7:49` 'Heaven is my throne, and earth is my footstool. What house will you build for me?' says the *_Lord_*. 'And what is the place of my rest?
-* `Act 7:59` And they stoned Stephen as he was calling upon God, and saying, "*_Lord_* Jesus, receive my spirit."
+* `Act 7:59` And they stoned Stephen as he was calling upon God and saying, "*_Lord_* Jesus, receive my spirit."
 * `Act 7:60` And he kneeled down and cried with a loud voice, "*_Lord_*, do not lay this sin to their charge." And when he had said this, he fell asleep.
-* `Act 8:16` (For as yet he had fallen upon none of them. Only they were baptized in the name of the *_Lord_* Jesus.)
-* `Act 8:24` Then Simon answered, and said, "Pray to the *_Lord_* for me that none of these things which you have spoken come upon me."
+* `Act 8:16` (For he had not yet fallen upon any of them. Only they were baptized in the name of the *_Lord_* Jesus.)
+* `Act 8:24` Then Simon answered and said, "Pray to the *_Lord_* for me that none of these things which you have spoken come upon me."
 * `Act 8:25` And they, when they had testified and preached the word of the *_Lord_*, returned to Jerusalem and preached the gospel in many villages of the Samaritans.
-* `Act 8:26` And the angel of the *_Lord_* spoke to Philip, saying, "Arise, and go toward the south, to the way that goes down from Jerusalem to Gaza, which is desert."
+* `Act 8:26` And the angel of the *_Lord_* spoke to Philip, saying, "Arise and go toward the south, to the way that goes down from Jerusalem to Gaza, which is desert."
 * `Act 8:39` And when they had come up out of the water, the Spirit of the *_Lord_* took Philip away so that the eunuch no longer saw him. Then he went on his way rejoicing.
-* `Act 9:1` And Saul, still breathing out threatenings and slaughter against the disciples of the *_Lord_*, went to the high priest,
+* `Act 9:1` And Saul, still breathing out threatenings and slaughter against the disciples of the *_Lord_*, went to the high priest
 * `Act 9:5` And he said, "Who are you, *_Lord_*?" And the *_Lord_* said, "I am Jesus whom you persecute. It is hard for you to kick against the goads."
 * `Act 9:6` And he, trembling and astonished, said, "*_Lord_*, what do you wish for me to do?" And the *_Lord_* said to him, "Arise and go into the city, and it shall be told to you what you must do."
 * `Act 9:10` And there was a certain disciple at Damascus named Ananias, and the *_Lord_* said to him in a vision, "Ananias." And he said, "Behold, I am here, *_Lord_*."
-* `Act 9:11` And the *_Lord_* said to him, "Arise, and go into the street which is called Straight and inquire in the house of Judas for one called Saul of Tarsus. For behold, he prays
+* `Act 9:11` And the *_Lord_* said to him, "Arise and go into the street which is called Straight and inquire in the house of Judas for one called Saul of Tarsus. For behold, he prays
 * `Act 9:13` Then Ananias answered, "*_Lord_*, I have heard by many of this man, how much evil he has done to your saints at Jerusalem.
 * `Act 9:15` But the *_Lord_* said to him, "Go, for he is a chosen vessel for me to bear my name before the Gentiles, kings, and the children of Israel.
 * `Act 9:17` And Ananias went and entered into the house, and putting his hands on him, said, "Brother Saul, the *_Lord_*—even Jesus who appeared to you in the way as you came—has sent me so that you may receive your sight and be filled with the Holy Spirit."
@@ -9077,7 +9077,7 @@ _1 verse containing LYCIA_
 
 == LYDDA
 
-* `Act 9:32` And it came to pass, as Peter passed throughout all quarters, he also came down to the saints who dwelt at *_Lydda_*.
+* `Act 9:32` And it came to pass as Peter passed throughout all quarters, that he also came down to the saints who dwelt at *_Lydda_*.
 * `Act 9:35` And all who dwelt at *_Lydda_* and Saron saw him and turned to the Lord.
 * `Act 9:38` And as *_Lydda_* was near Joppa, and the disciples had heard that Peter was there, they sent to him two men, desiring him that he would not delay to come to them.
 

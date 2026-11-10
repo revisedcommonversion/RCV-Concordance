@@ -921,7 +921,7 @@ _1 verse containing SOURCE_
 * `Luk 11:31` The queen of the *_south_* shall rise up in the judgment with the men of this generation and condemn them. For she came from the utmost parts of the earth to hear the wisdom of Solomon, and behold, someone greater than Solomon is here.
 * `Luk 12:55` And when you perceive the *_south_* wind blowing, you say, 'There will be heat,' and it comes to pass.
 * `Luk 13:29` And they will come from the east, from the west, from the north, and from the *_south_* and will sit down in the kingdom of God.
-* `Act 8:26` And the angel of the Lord spoke to Philip, saying, "Arise, and go toward the *_south_*, to the way that goes down from Jerusalem to Gaza, which is desert."
+* `Act 8:26` And the angel of the Lord spoke to Philip, saying, "Arise and go toward the *_south_*, to the way that goes down from Jerusalem to Gaza, which is desert."
 * `Act 27:13` And when the *_south_* wind blew softly, supposing that they had obtained their purpose, they raised the anchor and sailed close by Crete.
 * `Act 28:13` And from there we made a circuit and came to Rhegium. And after one day the *_south_* wind blew, and on the second day we came to Puteoli.
 * `Rev 21:13` On the east were three gates, on the north three gates, on the *_south_* three gates, and on the west three gates.
@@ -1681,7 +1681,7 @@ _4 verses containing SPARROWS_
 * `Act 5:40` And they assented to him. And when they had called the apostles and beaten them, they commanded that they should not *_speak_* in the name of Jesus and let them go.
 * `Act 6:11` Then they suborned men, who said, "We have heard him *_speak_* blasphemous words against Moses and against God."
 * `Act 6:13` And set up false witnesses, who said, "This man does not cease to *_speak_* blasphemous words against this holy place and the law.
-* `Act 8:34` And the eunuch answered Philip, and said, "I pray you, of whom does the prophet *_speak_* this? Of himself, or of some other man?"
+* `Act 8:34` And the eunuch answered Philip and said, "I pray you, of whom does the prophet *_speak_* this? Of himself or of some other man?"
 * `Act 10:32` Send therefore to Joppa and call here Simon, whose surname is Peter. He lodges in the house of one, Simon, a tanner, by the sea-side. When he comes, he will *_speak_* to you.'
 * `Act 10:46` For they heard them *_speak_* in languages and magnify God. Then Peter answered,
 * `Act 11:15` And as I began to *_speak_*, the Holy Spirit fell on them, even as on us at the beginning.
@@ -2687,10 +2687,10 @@ _1 verse containing SPINDLE_
 * `Act 6:5` And the saying pleased the whole multitude and they chose Stephen, a man full of faith and of the Holy *_Spirit_*, and also Philip, Prochorus, Nicanor, Timon, Parmenas, and Nicolas a proselyte of Antioch.
 * `Act 6:10` And they were not able to resist the wisdom and the *_Spirit_* by which he spoke.
 * `Act 7:51` "You stiff-necked and uncircumcised in heart and ears, you always resist the Holy *_Spirit_*. As your fathers did, so do you.
-* `Act 7:55` But he, being full of the Holy *_Spirit_*, looked up steadfastly into heaven and saw the glory of God and Jesus standing on the right hand of God,
-* `Act 7:59` And they stoned Stephen as he was calling upon God, and saying, "Lord Jesus, receive my *_spirit_*."
+* `Act 7:55` But he, being full of the Holy *_Spirit_*, looked up steadfastly into heaven and saw the glory of God, and Jesus standing on the right hand of God.
+* `Act 7:59` And they stoned Stephen as he was calling upon God and saying, "Lord Jesus, receive my *_spirit_*."
 * `Act 8:15` Who, when they had come down, prayed for them that they might receive the Holy *_Spirit_*.
-* `Act 8:17` Then they laid their hands on them and they received the Holy *_Spirit_*.
+* `Act 8:17` Then they laid their hands on them, and they received the Holy *_Spirit_*.
 * `Act 8:18` And when Simon saw that through the laying on of the apostles' hands the Holy *_Spirit_* was given, he offered them money,
 * `Act 8:19` Saying, "Give me this power also so that on whomever I lay hands, he may receive the Holy *_Spirit_*."
 * `Act 8:29` Then the *_Spirit_* said to Philip, "Go near and join yourself to this chariot."
@@ -3602,7 +3602,7 @@ _4 verses containing SPLIT_
 * `Act 7:6` And God *_spoke_* in this way, that 'his offspring should sojourn in a foreign land, and that they should bring them into bondage and treat them ill four hundred years.'
 * `Act 7:38` This is he who was in the church in the wilderness with the angel who *_spoke_* to him on the mount Sinai and with our fathers, who received the living oracles to give to us,
 * `Act 8:6` And the people with one accord gave heed to those things which Philip *_spoke_*, hearing and seeing the miracles which he performed.
-* `Act 8:26` And the angel of the Lord *_spoke_* to Philip, saying, "Arise, and go toward the south, to the way that goes down from Jerusalem to Gaza, which is desert."
+* `Act 8:26` And the angel of the Lord *_spoke_* to Philip, saying, "Arise and go toward the south, to the way that goes down from Jerusalem to Gaza, which is desert."
 * `Act 9:29` And he *_spoke_* boldly in the name of the Lord Jesus and disputed against the Grecians, but they were seeking to slay him.
 * `Act 10:7` And when the angel who *_spoke_* to Cornelius had departed, he called two of his household servants and a devout soldier from among those who waited on him continually.
 * `Act 10:15` And the voice *_spoke_* to him again the second time, "What God has cleansed, do not call unclean."
@@ -3883,7 +3883,7 @@ _565 verses containing SPOKE_
 * `Act 2:16` But this is that which was *_spoken_* by the prophet Joel:
 * `Act 3:21` Whom the heaven must receive until the times of restitution of all things, which God has *_spoken_* by the mouth of all his holy prophets since the world began.
 * `Act 3:24` And also all the prophets from Samuel, and those who follow, as many as have *_spoken_* have likewise foretold these days.
-* `Act 8:24` Then Simon answered, and said, "Pray to the Lord for me that none of these things which you have *_spoken_* come upon me."
+* `Act 8:24` Then Simon answered and said, "Pray to the Lord for me that none of these things which you have *_spoken_* come upon me."
 * `Act 9:27` But Barnabas took him, brought him to the apostles, and declared to them how he had seen the Lord in the way and that he had *_spoken_* to him, and how he had preached boldly at Damascus in the name of Jesus.
 * `Act 13:40` Beware therefore, lest that come upon you which is *_spoken_* in the prophets,
 * `Act 13:46` Then Paul and Barnabas became bold, and said, "It was necessary that the word of God should first be *_spoken_* to you. But seeing you reject it and judge yourselves unworthy of everlasting life, behold, we turn to the Gentiles.

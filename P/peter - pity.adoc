@@ -117,8 +117,8 @@
 * `Act 5:29` Then *_Peter_* and the other apostles answered and said, "We ought to obey God rather than men.
 * `Act 8:14` Now when the apostles who were at Jerusalem heard that Samaria had received the word of God, they sent to them *_Peter_* and John,
 * `Act 8:20` But *_Peter_* said to him, "May your money perish with you because you have thought that the gift of God may be purchased with money.
-* `Act 9:32` And it came to pass, as *_Peter_* passed throughout all quarters, he also came down to the saints who dwelt at Lydda.
-* `Act 9:34` And *_Peter_* said to him, "Eneas, Jesus Christ heals you. Arise, and make your bed." And he arose immediately.
+* `Act 9:32` And it came to pass as *_Peter_* passed throughout all quarters, that he also came down to the saints who dwelt at Lydda.
+* `Act 9:34` And *_Peter_* said to him, "Eneas, Jesus Christ heals you. Arise and make your bed." And he arose immediately.
 * `Act 9:38` And as Lydda was near Joppa, and the disciples had heard that *_Peter_* was there, they sent to him two men, desiring him that he would not delay to come to them.
 * `Act 9:39` Then *_Peter_* arose and went with them. When he had come, they brought him into the upper chamber. And all the widows stood by him weeping and showing the coats and garments which Dorcas made while she was with them.
 * `Act 9:40` But *_Peter_* put them all forth, kneeled down, and prayed, and turning to the body, said, "Tabitha, arise." She opened her eyes, and when she saw *_Peter_*, she sat up.
@@ -739,11 +739,11 @@ _1 verse containing PHILETUS_
 * `Act 8:6` And the people with one accord gave heed to those things which *_Philip_* spoke, hearing and seeing the miracles which he performed.
 * `Act 8:12` But when they believed *_Philip_* as he preached the things concerning the kingdom of God and the name of Jesus Christ, they were baptized, both men and women.
 * `Act 8:13` Then Simon himself believed also. And when he was baptized, he continued with *_Philip_* and wondered, beholding the miracles and signs which were done.
-* `Act 8:26` And the angel of the Lord spoke to *_Philip_*, saying, "Arise, and go toward the south, to the way that goes down from Jerusalem to Gaza, which is desert."
+* `Act 8:26` And the angel of the Lord spoke to *_Philip_*, saying, "Arise and go toward the south, to the way that goes down from Jerusalem to Gaza, which is desert."
 * `Act 8:29` Then the Spirit said to *_Philip_*, "Go near and join yourself to this chariot."
-* `Act 8:30` And *_Philip_* ran there to him and heard him reading the prophet Isaiah, and said, "Do you understand what you read?"
+* `Act 8:30` And *_Philip_* ran there to him and heard him reading the prophet Isaiah. And he said, "Do you understand what you read?"
 * `Act 8:31` And he said, "How can I unless someone guides me?" And he entreated *_Philip_* to come up and sit with him.
-* `Act 8:34` And the eunuch answered *_Philip_*, and said, "I pray you, of whom does the prophet speak this? Of himself, or of some other man?"
+* `Act 8:34` And the eunuch answered *_Philip_* and said, "I pray you, of whom does the prophet speak this? Of himself or of some other man?"
 * `Act 8:35` Then *_Philip_* opened his mouth and began at the same Scripture and preached to him Jesus.
 * `Act 8:37` And *_Philip_* said, "If you believe with all your heart, you may." And he answered and said, "I believe that Jesus Christ is the Son of God."
 * `Act 8:38` And he commanded the chariot to stand still. And they both went down into the water, both *_Philip_* and the eunuch, and he baptized him.
