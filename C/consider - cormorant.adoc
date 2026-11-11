@@ -98,7 +98,7 @@ _75 verses containing CONSIDER_
 * `Ecc 9:1` For all this I *_considered_* in my heart even to declare all this: that the righteous and the wise, and their works, are in the hand of God. No man knows either love or hatred by all that is before them.
 * `Dan 7:8` I *_considered_* the horns, and behold, there came up among them another little horn, before which there were three of the first horns plucked up by the roots. And behold, in this horn were eyes like the eyes of a man and a mouth speaking great things.
 * `Luk 1:29` And when she saw him, she was troubled at his saying and *_considered_* what kind of salutation this might be.
-* `Act 11:6` Upon which when I had fastened my eyes, I *_considered_*, and saw four-footed beasts of the earth, wild beasts, creeping animals, and birds of the air.
+* `Act 11:6` Upon which when I had fastened my eyes and *_considered_*, I saw four-footed beasts of the earth, wild beasts, creeping animals, and birds of the air.
 * `Act 12:12` And when he had *_considered_* the thing, he came to the house of Mary the mother of John whose surname was Mark, where many were assembled and praying.
 
 _17 verses containing CONSIDERED_
@@ -211,19 +211,6 @@ _1 verse containing CONSPIRATORS_
 * `Amo 7:10` Then Amaziah the priest of Beth-el sent to Jeroboam king of Israel, saying, "Amos has *_conspired_* against you in the midst of the house of Israel. The land is not able to bear all his words.
 
 _19 verses containing CONSPIRED_
-
-== CONSTANT
-
-* `1Ch 28:7` Moreover, I will establish his kingdom forever if he is *_constant_* to do my commandments and my judgments, as at this day.'
-
-_1 verse containing CONSTANT_
-
-== CONSTANTLY
-
-* `Act 12:15` And they said to her, "You are insane." But she *_constantly_* affirmed that it was even so. Then they said, "It is his angel."
-* `Tit 3:8` This is a faithful saying, and these things I wish that you affirm *_constantly_* so that those who have believed in God may be careful to maintain good works. These things are good and profitable to men.
-
-_2 verses containing CONSTANTLY_
 
 == CONSTELLATIONS
 
@@ -921,11 +908,12 @@ _32 verses containing CONTINUED_
 
 == CONTINUES
 
+* `1Ch 28:7` Moreover, I will establish his kingdom forever if he *_continues_* to do my commandments and my judgments, as at this day.'
 * `1Ti 5:5` Now she who is a widow indeed and desolate trusts in God and *_continues_* in supplications and prayers night and day.
 * `Heb 7:24` But this man, because he *_continues_* forever, has an unchangeable priesthood;
 * `Jms 1:25` But he who looks into the perfect law of liberty and *_continues_* in it, not being a forgetful hearer, but a doer of the work, this man shall be blessed in his deed.
 
-_3 verses containing CONTINUES_
+_4 verses containing CONTINUES_
 
 == CONTINUING
 

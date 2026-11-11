@@ -1821,8 +1821,8 @@ _3 verses containing ABOUNDS_
 * `Act 4:4` But many of them who heard the word believed. And the number of the men was *_about_* five thousand.
 * `Act 5:7` And it was *_about_* three hours later when his wife, not knowing what was done, came in.
 * `Act 5:36` For before these days, Theudas rose, boasting himself to be somebody, to whom a number of *_about_* four hundred men joined themselves. He was slain, and as many as obeyed him were all scattered and brought to nothing.
-* `Act 10:3` *_About_* the ninth hour of the day, he clearly saw in a vision an angel of God coming to him and saying to him, "Cornelius."
-* `Act 10:9` On the next day, as they were going on their journey and drew near to the city, Peter went up upon the house-top *_about_* the sixth hour to pray.
+* `Act 10:3` At *_about_* the ninth hour of the day, he clearly saw in a vision an angel of God coming to him and saying to him, "Cornelius."
+* `Act 10:9` On the next day, as they were going on their journey and drew near to the city, Peter went up upon the house-top at *_about_* the sixth hour to pray.
 * `Act 11:19` Now those who were dispersed upon the persecution that arose *_about_* Stephen traveled as far as Phenice, Cyprus, and Antioch, preaching the word to no one but to the Jews only.
 * `Act 12:1` Now *_about_* that time, Herod the king stretched forth his hands to afflict some of the church.
 * `Act 12:18` Now as soon as it was day, there was no small stir among the soldiers *_about_* what had become of Peter.
@@ -2785,6 +2785,7 @@ _29 verses containing ACCEPT_
 * `Jer 6:20` For what purpose does incense come to me from Sheba and the sweet cane from a distant country? Your burnt-offerings are not *_acceptable_*, nor are your sacrifices sweet to me."
 * `Dan 4:27` Therefore, O king, let my counsel be *_acceptable_* to you, and break off your sins by righteousness and your iniquities by showing mercy to the poor, if it may be a lengthening of your tranquility.'
 * `Luk 4:19` To preach the *_acceptable_* year of the Lord."
+* `Act 10:35` But in every nation he who fears him and works righteousness is *_acceptable_* to him.
 * `Rom 12:1` I implore you therefore, brothers, by the mercies of God, that you present your bodies as a living sacrifice, holy, *_acceptable_* to God, which is your reasonable service.
 * `Rom 12:2` And do not be conformed to this world, but be transformed by the renewing of your mind so that you may prove what is that good, *_acceptable_*, and perfect will of God.
 * `Rom 14:18` For he who in these things serves Christ is *_acceptable_* to God and approved by men.
@@ -2797,7 +2798,7 @@ _29 verses containing ACCEPT_
 * `1Pe 2:5` You also, as living stones, are built up as a spiritual house, a holy priesthood, to offer up spiritual sacrifices *_acceptable_* to God by Jesus Christ.
 * `1Pe 2:20` For what glory is it if, when you are buffeted for your sins, you bear it patiently? But if you do good and suffer for it and you bear it patiently, this is *_acceptable_* with God.
 
-_24 verses containing ACCEPTABLE_
+_25 verses containing ACCEPTABLE_
 
 == ACCEPTABLY
 
@@ -2841,7 +2842,6 @@ _2 verses containing ACCEPTATION_
 * `Jer 37:20` Now therefore, hear, I pray you, O my lord the king. Let my supplication, I pray you, be *_accepted_* before you, that you do not cause me to return to the house of Jonathan the scribe, lest I die there."
 * `Jer 42:2` And said to Jeremiah the prophet, "We implore you, let our supplication be *_accepted_* before you, and pray for us to the LORD your God, even for all this remnant (for we are left but a few of many, as your eyes behold us),
 * `Luk 4:24` And he said, "Truly I say to you, no prophet is *_accepted_* in his own country.
-* `Act 10:35` But in every nation he who fears him and works righteousness is *_accepted_* with him.
 * `2Co 5:9` Therefore also we make it our aim, whether present or absent, to be *_accepted_* by him.
 * `2Co 6:2` (For he says, "I have heard you in a time *_accepted_*, and in the day of salvation I have helped you." Behold, now is the *_accepted_* time. Behold, now is the day of salvation.)
 * `2Co 8:12` For if there is first a willing mind, it is *_accepted_* according to what a man has and not according to what he does not have.
@@ -2849,7 +2849,7 @@ _2 verses containing ACCEPTATION_
 * `2Co 11:4` For if he who comes preaches another Jesus whom we have not preached, or if you receive another spirit which you have not received, or another gospel which you have not *_accepted_*, you do well to put up with him.
 * `Eph 1:6` To the praise of the glory of his grace in which he has made us *_accepted_* in the beloved,
 
-_28 verses containing ACCEPTED_
+_27 verses containing ACCEPTED_
 
 == ACCEPTING
 

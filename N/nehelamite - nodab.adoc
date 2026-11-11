@@ -1806,7 +1806,7 @@ _2 verses containing NEWS_
 * `Act 4:3` And they laid hands on them and put them in custody until the *_next_* day, for it was now evening.
 * `Act 4:5` And it came to pass on the *_next_* day, that their rulers, elders, and scribes,
 * `Act 7:26` And the *_next_* day he showed himself to them as they were contending and would have constrained them to be at peace again, saying, 'Sirs, you are brothers. Why do you do wrong to one another?'
-* `Act 10:9` On the *_next_* day, as they were going on their journey and drew near to the city, Peter went up upon the house-top about the sixth hour to pray.
+* `Act 10:9` On the *_next_* day, as they were going on their journey and drew near to the city, Peter went up upon the house-top at about the sixth hour to pray.
 * `Act 10:23` Then he called them in and lodged them. And on the *_next_* day, Peter went with them, and some brothers from Joppa accompanied him.
 * `Act 10:24` And on the *_next_* day, they entered into Caesarea. And Cornelius waited for them and had called together his kinsmen and near friends.
 * `Act 13:42` And when the Jews had gone out of the synagogue, the Gentiles implored that these words might be preached to them the *_next_* sabbath.
@@ -2466,8 +2466,8 @@ _1 verse containing NINEVITES_
 * `Mrk 15:34` And at the *_ninth_* hour Jesus cried with a loud voice, saying, "Eloi, Eloi, lama sabachthani?" (which is, being interpreted, "My God, my God, why have you forsaken me?")
 * `Luk 23:44` And it was about the sixth hour, and there was a darkness over all the land until the *_ninth_* hour.
 * `Act 3:1` Now Peter and John went up together into the temple at the hour of prayer, being the *_ninth_* hour.
-* `Act 10:3` About the *_ninth_* hour of the day, he clearly saw in a vision an angel of God coming to him and saying to him, "Cornelius."
-* `Act 10:30` And Cornelius said, "Four days ago I was fasting until this hour, and at the *_ninth_* hour I prayed in my house, and behold, a man stood before me in bright clothing,
+* `Act 10:3` At about the *_ninth_* hour of the day, he clearly saw in a vision an angel of God coming to him and saying to him, "Cornelius."
+* `Act 10:30` And Cornelius said, "Four days ago I was fasting until this hour, and at the *_ninth_* hour I prayed in my house, and behold, a man stood before me in bright clothing
 * `Rev 21:20` The fifth, sardonyx; the sixth, sardius; the seventh, chrysolite; the eighth, beryl; the *_ninth_*, a topaz; the tenth, a chrysoprase; the eleventh, a jacinth; and the twelfth, an amethyst.
 
 _35 verses containing NINTH_
@@ -3803,7 +3803,7 @@ _2 verses containing NISROCH_
 * `Act 8:39` And when they had come up out of the water, the Spirit of the Lord took Philip away so that the eunuch *_no_* longer saw him. Then he went on his way rejoicing.
 * `Act 9:7` And the men who journeyed with him stood speechless, hearing a voice, but seeing *_no_* man.
 * `Act 9:8` And Saul arose from the earth, but when his eyes were opened, he saw *_no_* man. So they led him by the hand and brought him into Damascus.
-* `Act 10:34` Then Peter opened his mouth, and said, "In truth I perceive that God is *_no_* respecter of persons.
+* `Act 10:34` Then Peter opened his mouth and said, "In truth I perceive that God is *_no_* respecter of persons.
 * `Act 11:19` Now those who were dispersed upon the persecution that arose about Stephen traveled as far as Phenice, Cyprus, and Antioch, preaching the word to *_no_* one but to the Jews only.
 * `Act 12:18` Now as soon as it was day, there was *_no_* small stir among the soldiers about what had become of Peter.
 * `Act 13:28` And though they found *_no_* cause of death in him, yet they desired of Pilate that he should be put to death.
