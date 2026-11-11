@@ -1598,12 +1598,12 @@ _1 verse containing PAU_
 * `Act 13:16` Then *_Paul_* stood up, and beckoning with his hand, said, "Men of Israel and you who fear God, give audience.
 * `Act 13:43` Now when the congregation was broken up, many of the Jews and religious proselytes followed *_Paul_* and Barnabas, who, speaking to them, persuaded them to continue in the grace of God.
 * `Act 13:45` But when the Jews saw the multitudes, they were filled with envy and spoke against those things which were uttered by *_Paul_*, contradicting and blaspheming.
-* `Act 13:46` Then *_Paul_* and Barnabas became bold, and said, "It was necessary that the word of God should first be spoken to you. But seeing you reject it and judge yourselves unworthy of everlasting life, behold, we turn to the Gentiles.
+* `Act 13:46` Then *_Paul_* and Barnabas became bold and said, "It was necessary that the word of God should first be spoken to you. But seeing you reject it and judge yourselves unworthy of everlasting life, behold, we turn to the Gentiles.
 * `Act 13:50` But the Jews stirred up the devout and honorable women and the chief men of the city, raised persecution against *_Paul_* and Barnabas, and expelled them from their borders.
 * `Act 14:9` The same heard *_Paul_* speak, who, steadfastly beholding him and perceiving that he had faith to be healed,
 * `Act 14:11` And when the people saw what *_Paul_* had done, they lifted up their voices, saying in the speech of Lycaonia, "The gods have come down to us in the likeness of men."
 * `Act 14:12` And they called Barnabas, "Zeus," and *_Paul_*, "Hermes," because he was the chief speaker.
-* `Act 14:14` But when the apostles Barnabas and *_Paul_* heard of it, they rent their clothes and ran in among the people, crying out,
+* `Act 14:14` But when the apostles Barnabas and *_Paul_* heard of it, they rent their clothes and ran in among the people, crying out
 * `Act 14:19` And some Jews from Antioch and Iconium came there, who persuaded the people. And having stoned *_Paul_*, they drew him out of the city supposing him to be dead.
 * `Act 15:2` Therefore, when *_Paul_* and Barnabas had no small dissension and disputation with them, they determined that *_Paul_*, Barnabas, and some others of them should go to Jerusalem to the apostles and elders about this question.
 * `Act 15:12` Then all the multitude kept silence and gave audience to Barnabas and *_Paul_*, declaring what miracles and wonders God had wrought by them among the Gentiles.
@@ -4548,10 +4548,10 @@ _2 verses containing PENURY_
 * `Act 13:15` And after the reading of the law and the prophets, the rulers of the synagogue sent to them, saying, "Men, brothers, if you have any word of exhortation for the *_people_*, speak."
 * `Act 13:17` The God of this *_people_* Israel chose our fathers and exalted the *_people_* when they dwelt as strangers in the land of Egypt, and with a high arm he brought them out of it.
 * `Act 13:24` Before his coming, John had first preached the baptism of repentance to all the *_people_* of Israel.
-* `Act 13:31` And he was seen many days by those who came up with him from Galilee to Jerusalem, who are his witnesses to the *_people_*.
+* `Act 13:31` And he was seen for many days by those who came up with him from Galilee to Jerusalem, who are his witnesses to the *_people_*.
 * `Act 14:11` And when the *_people_* saw what Paul had done, they lifted up their voices, saying in the speech of Lycaonia, "The gods have come down to us in the likeness of men."
 * `Act 14:13` Then the priest of Zeus who was before their city brought oxen and garlands to the gates and would have done sacrifice with the *_people_*,
-* `Act 14:14` But when the apostles Barnabas and Paul heard of it, they rent their clothes and ran in among the *_people_*, crying out,
+* `Act 14:14` But when the apostles Barnabas and Paul heard of it, they rent their clothes and ran in among the *_people_*, crying out
 * `Act 14:18` And with these sayings they scarcely restrained the *_people_* from doing sacrifice to them.
 * `Act 14:19` And some Jews from Antioch and Iconium came there, who persuaded the *_people_*. And having stoned Paul, they drew him out of the city supposing him to be dead.
 * `Act 15:14` Simon has declared how God at the first visited the Gentiles to take from among them a *_people_* for his name.

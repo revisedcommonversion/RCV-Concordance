@@ -1933,7 +1933,7 @@ _1 verse containing BOISTEROUS_
 == BOLD
 
 * `Pro 28:1` The wicked flee when no man pursues, but the righteous are as *_bold_* as a lion.
-* `Act 13:46` Then Paul and Barnabas became *_bold_*, and said, "It was necessary that the word of God should first be spoken to you. But seeing you reject it and judge yourselves unworthy of everlasting life, behold, we turn to the Gentiles.
+* `Act 13:46` Then Paul and Barnabas became *_bold_* and said, "It was necessary that the word of God should first be spoken to you. But seeing you reject it and judge yourselves unworthy of everlasting life, behold, we turn to the Gentiles.
 * `Rom 10:20` But Isaiah is very *_bold_*, and says, "I was found by those who did not seek me. I was made manifest to those who did not ask for me."
 * `2Co 10:1` Now I, Paul, myself implore you by the meekness and gentleness of Christ—I who in presence am base among you, but being absent am *_bold_* toward you.
 * `2Co 10:2` But I implore you that when I am present I may not be *_bold_* with the confidence with which I intend to be *_bold_* against some, who think of us as if we walked according to the flesh.
