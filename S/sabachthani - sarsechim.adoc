@@ -4333,16 +4333,16 @@ _1 verse containing SAFFRON_
 * `Act 15:1` And some men who came down from Judea taught the brothers and *_said_*, "Unless you are circumcised after the manner of Moses you cannot be saved."
 * `Act 15:7` And when there had been much disputing, Peter rose and *_said_* to them, "Men, brothers, you know that a good while ago God made a choice among us, that by my mouth the Gentiles should hear the word of the gospel and believe.
 * `Act 15:36` And some days after, Paul *_said_* to Barnabas, "Let us go back and visit our brothers in every city where we have preached the word of the Lord and see how they are."
-* `Act 16:18` And she did this many days. But Paul being grieved, turned and *_said_* to the spirit, "I command you in the name of Jesus Christ to come out of her." And he came out the same hour.
-* `Act 16:30` Then he brought them out, and *_said_*, "Sirs, what must I do to be saved?"
+* `Act 16:18` And she did this for many days. But Paul being grieved, turned and *_said_* to the spirit, "I command you in the name of Jesus Christ to come out of her." And he came out the same hour.
+* `Act 16:30` Then he brought them out and *_said_*, "Sirs, what must I do to be saved?"
 * `Act 16:31` And they *_said_*, "Believe in the Lord Jesus Christ and you and your house shall be saved."
-* `Act 16:37` But Paul *_said_* to them, "They have beaten us openly and uncondemned—we being Romans—and have cast us into prison, and now they thrust us out privately? By no means. But let them come themselves and bring us out."
+* `Act 16:37` But Paul *_said_* to them, "They have beaten us openly and uncondemned—we being Romans—and have cast us into prison. And now they thrust us out privately? By no means. But let them come themselves and bring us out."
 * `Act 17:18` Then some philosophers of the Epicureans and of the Stoics encountered him. And some *_said_*, "What will this babbler say?" and others *_said_*, "He seems to be a proclaimer of strange gods," because he preached to them Jesus and the resurrection.
-* `Act 17:22` Then Paul stood in the midst of Mars-hill, and *_said_*, "Men of Athens, I perceive that in all things you are too superstitious.
+* `Act 17:22` Then Paul stood in the midst of Mars-hill and *_said_*, "Men of Athens, I perceive that in all things you are too superstitious.
 * `Act 17:28` For in him we live, move, and have our being, as some of your own poets have also *_said_*, 'For we are also his offspring.'
 * `Act 17:32` And when they heard of the resurrection of the dead, some mocked, but others *_said_*, "We will hear you again concerning this matter."
 * `Act 18:6` And when they opposed themselves and blasphemed, he shook his clothing and *_said_* to them, "May your blood be upon your own heads. I am clean. From now on I will go to the Gentiles."
-* `Act 18:14` And when Paul was now about to open his mouth, Gallio *_said_* to the Jews, "If it were a matter of wrong, or heinous crime, O Jews, it would be reasonable that I should bear with you.
+* `Act 18:14` And when Paul was now about to open his mouth, Gallio *_said_* to the Jews, "If it were a matter of wrong or heinous crime, O Jews, it would be reasonable that I should bear with you.
 * `Act 19:2` He *_said_* to them, "Have you received the Holy Spirit since you believed?" And they *_said_* to him, "We have not so much as heard whether there is any Holy Spirit."
 * `Act 19:3` And he *_said_* to them, "Into what then were you baptized?" And they *_said_*, "Into John's baptism."
 * `Act 19:4` Then Paul *_said_*, "John truly baptized with the baptism of repentance, telling the people that they should believe in him who should come after him, that is, in Christ Jesus."
@@ -5161,7 +5161,7 @@ _6 verses containing SALUTES_
 * `Act 4:12` And in none other is there *_salvation_*, for there is no other name under heaven that is given among men by which we must be saved."
 * `Act 13:26` "Men, brothers, children of the stock of Abraham, and whoever among you fears God, to you the word of this *_salvation_* is sent.
 * `Act 13:47` For thus the Lord has commanded us, saying, 'I have set you "to be a light of the Gentiles so that you should bring *_salvation_* to the ends of the earth."'"
-* `Act 16:17` The same followed Paul and us, and cried, saying, "These men are the servants of the most high God, who show the way of *_salvation_* to us."
+* `Act 16:17` The same followed Paul and us and cried, saying, "These men are the servants of the most high God, who show the way of *_salvation_* to us."
 * `Act 28:28` "May it be known therefore to you, that the *_salvation_* of God is sent to the Gentiles, and they will hear it."
 * `Rom 1:16` For I am not ashamed of the gospel of Christ, for it is the power of God for *_salvation_* to everyone who believes, to the Jew first and also to the Greek.
 * `Rom 10:10` For with the heart man believes to righteousness and with the mouth confession is made to *_salvation_*.
@@ -5584,8 +5584,8 @@ _7 verses containing SAMARITANS_
 * `Act 13:33` God has fulfilled the *_same_* to us their children in that he has raised up Jesus again, as it is also written in the second psalm, 'You are my Son. This day I have begotten you.'
 * `Act 14:9` The *_same_* heard Paul speak, who, steadfastly beholding him and perceiving that he had faith to be healed,
 * `Act 15:27` We have therefore sent Judas and Silas, who will also tell you the *_same_* things by mouth.
-* `Act 16:17` The *_same_* followed Paul and us, and cried, saying, "These men are the servants of the most high God, who show the way of salvation to us."
-* `Act 16:18` And she did this many days. But Paul being grieved, turned and said to the spirit, "I command you in the name of Jesus Christ to come out of her." And he came out the *_same_* hour.
+* `Act 16:17` The *_same_* followed Paul and us and cried, saying, "These men are the servants of the most high God, who show the way of salvation to us."
+* `Act 16:18` And she did this for many days. But Paul being grieved, turned and said to the spirit, "I command you in the name of Jesus Christ to come out of her." And he came out the *_same_* hour.
 * `Act 16:33` And he took them the *_same_* hour of the night and washed their stripes. Then he was baptized—he and all his household—without delay.
 * `Act 18:3` And because he was of the *_same_* occupation, he stayed with them and worked (for by their occupation they were tent-makers),
 * `Act 19:23` And the *_same_* time there arose no small stir about that way.

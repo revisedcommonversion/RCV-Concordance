@@ -964,7 +964,7 @@ _172 verses containing SAVE_
 * `Act 11:14` Who shall tell you words by which you and all your house shall be *_saved_*.'
 * `Act 15:1` And some men who came down from Judea taught the brothers and said, "Unless you are circumcised after the manner of Moses you cannot be *_saved_*."
 * `Act 15:11` But we believe that through the grace of the Lord Jesus Christ we shall be *_saved_* even as they are."
-* `Act 16:30` Then he brought them out, and said, "Sirs, what must I do to be *_saved_*?"
+* `Act 16:30` Then he brought them out and said, "Sirs, what must I do to be *_saved_*?"
 * `Act 16:31` And they said, "Believe in the Lord Jesus Christ and you and your house shall be *_saved_*."
 * `Act 27:20` And when neither sun nor stars in many days appeared and no small tempest lay on us, all hope that we should be *_saved_* was then taken away.
 * `Act 27:31` Paul said to the centurion and to the soldiers, "Unless these abide in the ship, you cannot be *_saved_*."
@@ -1635,7 +1635,7 @@ _6 verses containing SAVORY_
 * `Act 13:37` But he whom God raised again *_saw_* no corruption.
 * `Act 13:45` But when the Jews *_saw_* the multitudes, they were filled with envy and spoke against those things which were uttered by Paul, contradicting and blaspheming.
 * `Act 14:11` And when the people *_saw_* what Paul had done, they lifted up their voices, saying in the speech of Lycaonia, "The gods have come down to us in the likeness of men."
-* `Act 16:19` And when her masters *_saw_* that the hope of their gains was gone, they caught Paul and Silas and drew them into the market-place to the rulers,
+* `Act 16:19` And when her masters *_saw_* that the hope of their gains was gone, they caught Paul and Silas and drew them into the market-place to the rulers.
 * `Act 17:16` Now, while Paul waited for them at Athens, his spirit was stirred in him when he *_saw_* the city wholly given to idolatry.
 * `Act 21:27` And when the seven days were almost completed, the Jews who were from Asia, when they *_saw_* him in the temple, stirred up all the people and laid hands on him,
 * `Act 21:32` Who immediately took soldiers and centurions and ran down to them. And when they *_saw_* the chief captain and the soldiers, they stopped beating Paul.
@@ -4051,14 +4051,14 @@ _1010 verses containing SAY_
 * `Act 15:5` But there rose some of the sect of the Pharisees who believed, *_saying_* that it was needful to circumcise them and to command them to keep the law of Moses.
 * `Act 15:13` And after they held their peace, James answered, *_saying_*, "Men, brothers, listen to me.
 * `Act 15:24` Because we have heard that some who went out from us have troubled you with words, subverting your souls, *_saying_*, 'You must be circumcised and keep the law,' to whom we gave no such commandment,
-* `Act 16:9` And a vision appeared to Paul in the night: a man of Macedonia stood there and implored him, *_saying_*, "Come over into Macedonia and help us."
+* `Act 16:9` And a vision appeared to Paul in the night: a man from Macedonia stood there and implored him, *_saying_*, "Come over into Macedonia and help us."
 * `Act 16:15` And when she was baptized, along with her household, she implored us, *_saying_*, "If you have judged me to be faithful to the Lord, come into my house and stay there." And she constrained us.
-* `Act 16:17` The same followed Paul and us, and cried, *_saying_*, "These men are the servants of the most high God, who show the way of salvation to us."
-* `Act 16:20` And brought them to the magistrates, *_saying_*, "These men, being Jews, exceedingly trouble our city
+* `Act 16:17` The same followed Paul and us and cried, *_saying_*, "These men are the servants of the most high God, who show the way of salvation to us."
+* `Act 16:20` And they brought them to the magistrates, *_saying_*, "These men, being Jews, exceedingly trouble our city
 * `Act 16:28` But Paul cried with a loud voice, *_saying_*, "Do yourself no harm, for we are all here."
 * `Act 16:35` And when it was day, the magistrates sent the sergeants, *_saying_*, "Let those men go."
 * `Act 16:36` And the keeper of the prison told this *_saying_* to Paul: "The magistrates have sent to let you go. Now therefore, depart and go in peace."
-* `Act 17:3` Opening and alleging that it was needful that Christ should suffer and rise again from the dead, and *_saying_*, "This Jesus, whom I preach to you, is Christ."
+* `Act 17:3` Opening and alleging that it was needful that Christ should suffer and rise again from the dead and *_saying_*, "This Jesus, whom I preach to you, is Christ."
 * `Act 17:7` Whom Jason has received, and they all do contrary to the decrees of Caesar, *_saying_* that there is another king, Jesus."
 * `Act 17:19` And they took him and brought him to Areopagus, *_saying_*, "May we know what this new doctrine is of which you speak?
 * `Act 18:13` *_Saying_*, "This man persuades men to worship God contrary to the law."

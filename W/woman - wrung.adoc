@@ -378,7 +378,7 @@
 * `Act 12:13` And as Peter knocked at the door of the gate, a *_woman_*-servant named Rhoda came to listen.
 * `Act 16:1` Then he came to Derbe and Lystra, and behold, a certain disciple was there named Timothy, the son of a certain Jewish *_woman_* who believed, but his father was a Greek.
 * `Act 16:14` And a certain *_woman_* named Lydia, a seller of purple from the city of Thyatira who worshiped God, heard us, whose heart the Lord opened so that she attended to the things which were spoken by Paul.
-* `Act 16:16` And it came to pass as we went to prayer, a certain *_woman_*-servant possessed with a spirit of divination met us, who brought her masters much gain by soothsaying.
+* `Act 16:16` And it came to pass as we went to prayer, that a certain *_woman_*-servant possessed with a spirit of divination met us, who brought her masters much gain by soothsaying.
 * `Act 17:34` But some men adhered to him and believed, among whom was Dionysius the Areopagite, a *_woman_* named Damaris, and others with them.
 * `Rom 1:27` And likewise also, the men, leaving the natural use of the *_woman_*, burned in their lust toward one another, men with men working that which is unseemly and receiving in themselves that recompense of their error which was proper.
 * `Rom 7:2` For the *_woman_* who has a husband is bound by the law to her husband so long as he lives. But if the husband is dead, she is released from the law of her husband.
@@ -465,7 +465,7 @@ _420 verses containing WOMAN_
 * `Luk 22:56` But a certain *_woman-servant_* beheld him as he sat by the fire and earnestly looked upon him and said, "This man was also with him."
 * `Jhn 18:17` Then the *_woman-servant_* who kept the door says to Peter, "Are you not also one of this man's disciples?" He says, "I am not."
 * `Act 12:13` And as Peter knocked at the door of the gate, a *_woman-servant_* named Rhoda came to listen.
-* `Act 16:16` And it came to pass as we went to prayer, a certain *_woman-servant_* possessed with a spirit of divination met us, who brought her masters much gain by soothsaying.
+* `Act 16:16` And it came to pass as we went to prayer, that a certain *_woman-servant_* possessed with a spirit of divination met us, who brought her masters much gain by soothsaying.
 * `Gal 4:22` For it is written that Abraham had two sons: one by a *_woman-servant_*, the other by a free woman.
 * `Gal 4:23` But he who was of the *_woman-servant_* was born according to the flesh, but he of the free woman was by promise.
 * `Gal 4:30` Nevertheless, what does the Scripture say? "Cast out the *_woman-servant_* and her son. For the son of the *_woman-servant_* shall not be heir with the son of the free woman."
@@ -1766,7 +1766,7 @@ _5 verses containing WOOLEN_
 * `Act 16:32` And they spoke the *_word_* of the Lord to him and to all who were in his house.
 * `Act 17:11` These were more noble than those in Thessalonica in that they received the *_word_* with all readiness of mind and searched the Scriptures daily, whether those things were so.
 * `Act 17:13` But when the Jews of Thessalonica had knowledge that the *_word_* of God was preached by Paul at Berea, they came there also and stirred up the people.
-* `Act 18:11` And he continued there one year and six months teaching the *_word_* of God among them.
+* `Act 18:11` And he continued there for one year and six months teaching the *_word_* of God among them.
 * `Act 19:10` And this continued for two years so that all those who dwelt in Asia heard the *_word_* of the Lord Jesus—both Jews and Greeks.
 * `Act 19:20` So the *_word_* of God mightily grew and prevailed.
 * `Act 20:32` And now, brothers, I commend you to God and to the *_word_* of his grace which is able to build you up and to give you an inheritance among all those who are sanctified.
@@ -4228,7 +4228,7 @@ _73 verses containing WORTHY_
 * `Act 9:38` And as Lydda was near Joppa, and the disciples had heard that Peter was there, they sent to him two men, desiring him that he *_would_* not delay to come to them.
 * `Act 12:6` And when Herod *_would_* have brought him forth, the same night Peter was sleeping between two soldiers, bound with two chains, and the keepers before the door kept the prison.
 * `Act 14:13` Then the priest of Zeus who was before their city brought oxen and garlands to the gates and *_would_* have done sacrifice with the people,
-* `Act 18:14` And when Paul was now about to open his mouth, Gallio said to the Jews, "If it were a matter of wrong, or heinous crime, O Jews, it *_would_* be reasonable that I should bear with you.
+* `Act 18:14` And when Paul was now about to open his mouth, Gallio said to the Jews, "If it were a matter of wrong or heinous crime, O Jews, it *_would_* be reasonable that I should bear with you.
 * `Act 19:31` And some of the chief of Asia who were his friends sent to him, desiring him that he *_would_* not venture himself into the theater.
 * `Act 20:16` For Paul had determined to sail by Ephesus because he *_would_* not spend the time in Asia, for he hastened, if it were possible for him, to be at Jerusalem on the day of Pentecost.
 * `Act 21:14` And when he *_would_* not be persuaded, we ceased, saying, "May the will of the Lord be done."
@@ -5196,7 +5196,7 @@ _269 verses containing WRITTEN_
 * `Act 7:24` And seeing one of them suffer *_wrong_*, he defended him and avenged him who was oppressed and smote the Egyptian.
 * `Act 7:26` And the next day he showed himself to them as they were contending and would have constrained them to be at peace again, saying, 'Sirs, you are brothers. Why do you do *_wrong_* to one another?'
 * `Act 7:27` But he who did his neighbor *_wrong_* thrust him away, saying, 'Who made you a ruler and a judge over us?
-* `Act 18:14` And when Paul was now about to open his mouth, Gallio said to the Jews, "If it were a matter of *_wrong_*, or heinous crime, O Jews, it would be reasonable that I should bear with you.
+* `Act 18:14` And when Paul was now about to open his mouth, Gallio said to the Jews, "If it were a matter of *_wrong_* or heinous crime, O Jews, it would be reasonable that I should bear with you.
 * `Act 25:10` Then Paul said, "I stand at Caesar's tribunal where I ought to be judged. I have done no *_wrong_* to the Jews as you very well know.
 * `1Co 6:7` Now therefore, there is utterly a fault among you because you go to law with one another. Why do you not rather take *_wrong_*? Why do you not rather allow yourselves to be defrauded?
 * `1Co 6:8` But you do *_wrong_* and defraud, and that to your brothers.
