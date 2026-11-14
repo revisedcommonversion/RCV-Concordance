@@ -1594,7 +1594,7 @@ _21 verses containing CENTURION_
 == CENTURIONS
 
 * `Act 21:32` Who immediately took soldiers and *_centurions_* and ran down to them. And when they saw the chief captain and the soldiers, they stopped beating Paul.
-* `Act 23:17` Then Paul called one of the *_centurions_* to him, and said, "Bring this young man to the chief captain, for he has a certain thing to tell him."
+* `Act 23:17` Then Paul called one of the *_centurions_* to him and said, "Bring this young man to the chief captain, for he has a certain thing to tell him."
 * `Act 23:23` And he called two *_centurions_* to him, saying, "Make ready two hundred soldiers, seventy horsemen, and two hundred spearmen to go to Caesarea at the third hour of the night.
 
 _3 verses containing CENTURIONS_
@@ -1720,7 +1720,7 @@ _1 verse containing CEREMONIES_
 * `Act 19:24` For a *_certain_* man named Demetrius, a silver-smith who made silver shrines for Diana, brought no small gain to the craftsmen,
 * `Act 20:9` And a *_certain_* young man named Eutychus sat in a window, having fallen into a deep sleep. And as Paul discoursed longer still, he sunk down with sleep, fell from the third loft, and was taken up dead.
 * `Act 21:10` And as we remained there many days, a *_certain_* prophet named Agabus came down from Judea.
-* `Act 23:17` Then Paul called one of the centurions to him, and said, "Bring this young man to the chief captain, for he has a *_certain_* thing to tell him."
+* `Act 23:17` Then Paul called one of the centurions to him and said, "Bring this young man to the chief captain, for he has a *_certain_* thing to tell him."
 * `Act 24:1` And after five days, Ananias the high priest came down with the elders and with a *_certain_* orator named Tertullus, who brought charges to the governor against Paul.
 * `Act 25:14` And when they had been there many days, Festus declared Paul's cause to the king, saying, "There is a *_certain_* man left in bonds by Felix,
 * `Act 25:26` Of whom I have no *_certain_* thing to write to my lord. Therefore, I have brought him forth before you, and specially before you, O king Agrippa, so that after examination has been made, I may have something to write.
@@ -2440,7 +2440,7 @@ _1 verse containing CHARCHEMISH_
 * `Act 7:60` And he kneeled down and cried with a loud voice, "Lord, do not lay this sin to their *_charge_*." And when he had said this, he fell asleep.
 * `Act 8:27` And he arose and went, and behold, there was a man of Ethiopia, a eunuch of great authority under Candace queen of the Ethiopians who had the *_charge_* of all her treasure. He had come to Jerusalem to worship
 * `Act 16:24` Who, having received such a *_charge_*, thrust them into the inner prison and secured their feet in the stocks.
-* `Act 23:29` Whom I perceived to be accused of questions of their law, but to have nothing laid to his *_charge_* worthy of death, or of bonds.
+* `Act 23:29` Whom I perceived to be accused of questions of their law, but to have nothing laid to his *_charge_* worthy of death or of bonds.
 * `Rom 8:33` Who will lay anything to the *_charge_* of God's elect? It is God who justifies.
 * `1Co 9:18` What is my reward then? Truly that, when I preach the gospel, I may make the gospel of Christ without *_charge_*, so as not to abuse my power in the gospel.
 * `1Th 5:27` I *_charge_* you by the Lord that this epistle be read to all the holy brothers.
@@ -2514,11 +2514,10 @@ _4 verses containing CHARGEABLE_
 * `Luk 5:14` And he *_charged_* him, "Tell no man. But go, show yourself to the priest, and offer for your cleansing according as Moses commanded for a testimony to them."
 * `Luk 8:56` And her parents were astonished, but he *_charged_* them that they should tell no man what was done.
 * `Luk 9:21` And he strictly *_charged_* them and commanded them to tell no man that thing,
-* `Act 23:22` So the chief captain then let the young man depart, and *_charged_* him, "See that you tell no man that you have revealed these things to me."
 * `1Th 2:11` As you know how we exhorted, comforted, and *_charged_* each of you, as a father does his children,
 * `1Ti 5:16` If any man or woman who believes has widows, let them relieve them, and do not let the church be *_charged_*, so that it may relieve those who are widows indeed.
 
-_50 verses containing CHARGED_
+_49 verses containing CHARGED_
 
 == CHARGER
 
@@ -2561,9 +2560,10 @@ _8 verses containing CHARGES_
 == CHARGING
 
 * `Act 16:23` And when they had laid many stripes upon them, they cast them into prison, *_charging_* the jailer to keep them safely,
+* `Act 23:22` So the chief captain let the young man depart, *_charging_* him, "Tell no man that you have revealed these things to me."
 * `2Ti 2:14` Put others in remembrance of these things, *_charging_* them before the Lord that they do not contend about words to no profit, but to the subverting of the hearers.
 
-_2 verses containing CHARGING_
+_3 verses containing CHARGING_
 
 == CHARIOT
 

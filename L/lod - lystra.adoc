@@ -7468,7 +7468,7 @@ _1 verse containing LOP_
 * `Act 22:10` And I said, 'What shall I do, *_Lord_*?' And the *_Lord_* said to me, 'Arise, go into Damascus, and there it shall be told to you concerning all things which are appointed for you to do.'
 * `Act 22:16` And now why do you wait? Arise, be baptized, and wash away your sins, calling on the name of the *_Lord_*.'
 * `Act 22:19` And I said, '*_Lord_*, they know that I imprisoned and beat in every synagogue those who believed in you.
-* `Act 23:11` And the following night, the *_Lord_* stood by him, and said, "Be of good cheer, Paul, for as you have testified concerning me in Jerusalem, so you must bear testimony also at Rome."
+* `Act 23:11` And the following night, the *_Lord_* stood by him and said, "Be of good cheer, Paul, for as you have testified concerning me in Jerusalem, so you must bear testimony also at Rome."
 * `Act 25:26` Of whom I have no certain thing to write to my *_lord_*. Therefore, I have brought him forth before you, and specially before you, O king Agrippa, so that after examination has been made, I may have something to write.
 * `Act 26:15` And I said, 'Who are you, *_Lord_*?' And he said, 'I am Jesus whom you persecute.
 * `Act 28:31` Preaching the kingdom of God and teaching those things which concern the *_Lord_* Jesus Christ, with all confidence, no man forbidding him.
@@ -9189,7 +9189,7 @@ _1 verse containing LYSANIUS_
 
 * `Act 23:26` "Claudius *_Lysias_*, to the most excellent governor Felix, sends greeting.
 * `Act 24:7` But the chief captain *_Lysias_* came, and with great violence took him out of our hands,
-* `Act 24:22` And when Felix heard these things, having more perfect knowledge of that way, he deferred them, and said, "When *_Lysias_* the chief captain comes down, I will know the uttermost of your matter."
+* `Act 24:22` And when Felix heard these things, having more perfect knowledge of that way, he deferred them and said, "When *_Lysias_* the chief captain comes down, I will know the uttermost of your matter."
 
 _3 verses containing LYSIAS_
 
