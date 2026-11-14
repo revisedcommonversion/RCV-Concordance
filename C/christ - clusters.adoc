@@ -838,7 +838,7 @@ _1 verse containing CIRCUITS_
 * `Luk 1:59` And it came to pass on the eighth day, that they came to *_circumcise_* the child, and they called him Zechariah, after the name of his father.
 * `Jhn 7:22` Moses therefore gave to you circumcision (not because it is from Moses, but from the fathers), and you on the sabbath *_circumcise_* a man.
 * `Act 15:5` But there rose some of the sect of the Pharisees who believed, saying that it was needful to *_circumcise_* them and to command them to keep the law of Moses.
-* `Act 21:21` And they are informed concerning you, that you teach all the Jews who are among the Gentiles to forsake Moses, saying that they ought not to *_circumcise_* their children, neither to walk after the customs.
+* `Act 21:21` And they are informed concerning you, that you teach all the Jews who are among the Gentiles to forsake Moses, saying that they ought not to *_circumcise_* their children or walk after the customs.
 
 _9 verses containing CIRCUMCISE_
 
@@ -2109,7 +2109,7 @@ _1 verse containing CITIZENSHIP_
 * `Act 20:23` Except that the Holy Spirit testifies in every *_city_* saying that bonds and afflictions wait for me.
 * `Act 21:5` And when we had accomplished those days, we departed and proceeded on our way. And they all conducted us with wives and children until we were out of the *_city_*. And we kneeled down on the shore and prayed.
 * `Act 21:29` For they had seen Trophimus, an Ephesian, with him before in the *_city_*, whom they supposed that Paul had brought into the temple.
-* `Act 21:30` And all the *_city_* was moved and the people ran together. And they took Paul and drew him out of the temple. And immediately the doors were shut.
+* `Act 21:30` And all the *_city_* was moved, and the people ran together. And they took Paul and drew him out of the temple. And immediately the doors were shut.
 * `Act 21:39` But Paul said, "I am a Jew of Tarsus, a *_city_* of Cilicia, a citizen of no mean *_city_*, and I implore you to allow me to speak to the people."
 * `Act 22:3` "I am truly a Jew, born in Tarsus, a *_city_* in Cilicia, yet brought up in this *_city_* at the feet of Gamaliel and taught according to the perfect manner of the law of the fathers, being zealous toward God as you all are this day.
 * `Act 24:12` And they neither found me in the temple disputing with any man; neither exciting the people to sedition, neither in the synagogues, nor in the *_city_*;

@@ -4069,7 +4069,7 @@ _1010 verses containing SAY_
 * `Act 19:28` And when they heard these sayings, they were full of wrath and cried out, *_saying_*, "Diana of the Ephesians is great."
 * `Act 20:23` Except that the Holy Spirit testifies in every city *_saying_* that bonds and afflictions wait for me.
 * `Act 21:14` And when he would not be persuaded, we ceased, *_saying_*, "May the will of the Lord be done."
-* `Act 21:21` And they are informed concerning you, that you teach all the Jews who are among the Gentiles to forsake Moses, *_saying_* that they ought not to circumcise their children, neither to walk after the customs.
+* `Act 21:21` And they are informed concerning you, that you teach all the Jews who are among the Gentiles to forsake Moses, *_saying_* that they ought not to circumcise their children or walk after the customs.
 * `Act 22:7` And I fell to the ground and heard a voice *_saying_* to me, 'Saul, Saul, why do you persecute me?'
 * `Act 22:18` And saw him *_saying_* to me, 'Make haste, and depart quickly from Jerusalem, for they will not receive your testimony concerning me.'
 * `Act 22:26` When the centurion heard that, he went and told the chief captain, *_saying_*, "Take heed what you do, for this man is a Roman."
@@ -5335,7 +5335,7 @@ _31 verses containing SAYINGS_
 * `Act 12:8` And the angel said to him, "Gird yourself and put on your sandals." And he did so. And he *_says_* to him, "Put on your cloak and follow me."
 * `Act 13:35` Therefore, he also *_says_* in another psalm, 'You will not allow your Holy One to see corruption.'
 * `Act 15:17` So that the remnant of men and all the Gentiles, upon whom my name is called, may seek after the Lord," *_says_* the Lord who does all these things.'
-* `Act 21:11` And when he had come to us, he took Paul's girdle and bound his own hands and feet, and said, "Thus *_says_* the Holy Spirit: 'Thus the Jews at Jerusalem will bind the man who owns this girdle and deliver him into the hands of the Gentiles.'"
+* `Act 21:11` And when he had come to us, he took Paul's girdle and bound his own hands and feet and said, "Thus *_says_* the Holy Spirit: 'Thus the Jews at Jerusalem will bind the man who owns this girdle and deliver him into the hands of the Gentiles.'"
 * `Act 22:2` And when they heard that he spoke to them in the Hebrew language, they were even more silent. He *_says_*,
 * `Rom 3:19` Now we know that whatever things the law *_says_*, it *_says_* to those who are under the law so that every mouth may be stopped and all the world may become guilty before God.
 * `Rom 9:15` For he *_says_* to Moses, "I will have mercy on whom I will have mercy, and I will have compassion on whom I will have compassion."
