@@ -925,8 +925,8 @@ _2 verses containing DIFFERS_
 == DIFFICULTY
 
 * `Mth 19:23` Then Jesus said to his disciples, "Truly I say to you, that a rich man shall enter into the kingdom of heaven with *_difficulty_*.
-* `Act 27:7` And when we had sailed slowly many days and with *_difficulty_* had come over against Cnidus, the wind not allowing us, we sailed under Crete, over against Salmone,
-* `Act 27:16` And running under the sheltered side of a small island which is called Clauda, we were able, with *_difficulty_*, to secure the boat.
+* `Act 27:7` And when we had sailed slowly many days and with *_difficulty_* had come over against Cnidus, the wind not allowing us, we sailed under the lee of Crete, over against Salmone,
+* `Act 27:16` And running under the lee of a small island which is called Clauda, we were able, with *_difficulty_*, to secure the boat.
 
 _3 verses containing DIFFICULTY_
 

@@ -743,7 +743,7 @@ _1 verse containing NOTED_
 * `Act 26:31` And when they had gone aside, they talked between themselves, saying, "This man does *_nothing_* worthy of death or of bonds."
 * `Act 27:33` And as the day was about to come, Paul implored them all to take food, saying, "This day is the fourteenth day that you have waited and continued fasting, having taken *_nothing_*.
 * `Act 28:6` But they expected that he would have swollen or suddenly fallen down dead. But after they had waited a long time and saw *_nothing_* amiss happen to him, they changed their minds and said that he was a god.
-* `Act 28:17` And it came to pass, that after three days, Paul called together the chief of the Jews. And when they were assembled, he said to them, "Men, brothers, though I have committed *_nothing_* against the people or customs of our fathers, yet I was delivered prisoner from Jerusalem into the hands of the Romans,
+* `Act 28:17` And it came to pass after three days, that Paul called together the chief of the Jews. And when they were assembled, he said to them, "Men, brothers, though I have committed *_nothing_* against the people or customs of our fathers, yet I was delivered prisoner from Jerusalem into the hands of the Romans,
 * `Rom 14:14` I know and am persuaded by the Lord Jesus that there is *_nothing_* unclean by itself. But to him who esteems anything to be unclean, to him it is unclean.
 * `1Co 1:19` For it is written, "I will destroy the wisdom of the wise and will bring to *_nothing_* the understanding of the prudent."
 * `1Co 1:28` And God has chosen the base things of the world, the things which are despised, and the things which are not, to bring to *_nothing_* the things that are,
@@ -2015,7 +2015,7 @@ _1 verse containing NOVICE_
 * `Act 26:6` And *_now_* I stand and am judged for the hope of the promise made by God to our fathers,
 * `Act 26:17` Delivering you from the people and from the Gentiles, to whom *_now_* I send you,
 * `Act 27:9` *_Now_* when much time was spent and when sailing was *_now_* dangerous, because the fast was *_now_* already past, Paul admonished them,
-* `Act 27:22` And *_now_* I exhort you to be of good cheer, for there shall be no loss of life among you, but of the ship.
+* `Act 27:22` And *_now_* I exhort you to be of good cheer, for there shall be no loss of life among you, but only of the ship.
 * `Rom 1:10` Making request (if by any means *_now_* at length I may have a prosperous journey by the will of God) to come to you.
 * `Rom 1:13` *_Now_* I would not have you ignorant, brothers, that I have often purposed to come to you (but have been until *_now_* hindered) so that I might have some fruit among you also, even as among other Gentiles.
 * `Rom 3:19` *_Now_* we know that whatever things the law says, it says to those who are under the law so that every mouth may be stopped and all the world may become guilty before God.
