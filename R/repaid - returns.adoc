@@ -1538,6 +1538,12 @@ _6 verses containing RESTS_
 
 _2 verses containing RESULT_
 
+== RESULTED
+
+* `Rom 5:18` Therefore, as one offence *_resulted_* in condemnation for all men, so also one righteous act *_resulted_* in justification of life for all men.
+
+_1 verse containing RESULTED_
+
 == RESURRECTION
 
 * `Mth 22:23` The same day the Sadducees came to him, who say that there is no *_resurrection_*, and asked him,

@@ -2465,7 +2465,7 @@ _47 verses containing JUDEA_
 * `Act 18:15` But if it is a question of words and names and of your law, you look to it, for I will be no *_judge_* of such matters."
 * `Act 23:3` Then Paul said to him, "God shall smite you, you whited wall. And do you sit to *_judge_* me according to the law, and contrary to the law command me to be smitten?"
 * `Act 24:10` Then Paul, after the governor had beckoned to him to speak, answered, "Because I know that you have been for many years a *_judge_* to this nation, I do the more cheerfully answer for myself
-* `Rom 2:1` Therefore, you are inexcusable, O man, whoever you are who *_judge_*. For wherein you *_judge_* another, you condemn yourself, for you who *_judge_* do the same things.
+* `Rom 2:1` Therefore, you are inexcusable, O man, whoever you are who judges. For wherein you *_judge_* another, you condemn yourself, for you who *_judge_* do the same things.
 * `Rom 2:27` And shall uncircumcision which is by nature, if it fulfills the law, not *_judge_* you who by the letter and circumcision transgress the law?
 * `Rom 3:6` By no means. For then how shall God *_judge_* the world?
 * `Rom 14:3` Do not let him who eats despise him who does not eat, and do not let him who does not eat *_judge_* him who eats, for God has received him.
@@ -2627,6 +2627,7 @@ _62 verses containing JUDGED_
 * `Jhn 8:50` And I do not seek my own glory. There is one who seeks and *_judges_*.
 * `Jhn 12:48` He who rejects me and does not receive my words has one who *_judges_* him. The word that I have spoken, the same shall judge him in the last day.
 * `Act 13:20` And after that, he gave *_judges_* to them, for about four hundred and fifty years, until Samuel the prophet.
+* `Rom 2:1` Therefore, you are inexcusable, O man, whoever you are who *_judges_*. For wherein you judge another, you condemn yourself, for you who judge do the same things.
 * `Rom 2:3` And do you think this, O man, who *_judges_* those who do such things and does the same, that you shall escape the judgment of God?
 * `Rom 2:16` On the day when God *_judges_* the secrets of men by Jesus Christ, according to my gospel.
 * `1Co 2:15` But he who is spiritual *_judges_* all things, yet he himself is judged by no man.
@@ -2639,7 +2640,7 @@ _62 verses containing JUDGED_
 * `Rev 18:8` Therefore, her plagues shall come in one day: death, mourning, and famine. And she shall be utterly burned with fire, for the Lord God who *_judges_* her is strong.
 * `Rev 19:11` And I saw heaven opened, and behold, a white horse. And he who sat upon him was called Faithful and True, and in righteousness he *_judges_* and makes war.
 
-_71 verses containing JUDGES_
+_72 verses containing JUDGES_
 
 == JUDGING
 
@@ -2911,7 +2912,6 @@ _6 verses containing JUDGING_
 * `Rom 2:3` And do you think this, O man, who judges those who do such things and does the same, that you shall escape the *_judgment_* of God?
 * `Rom 2:5` But because of your hardness and impenitent heart, you treasure up for yourself wrath against the day of wrath and revelation of the righteous *_judgment_* of God,
 * `Rom 5:16` And the gift is not as through one who sinned. For the *_judgment_* was by one to condemnation, but the free gift is of many offenses to justification.
-* `Rom 5:18` Therefore, as by the offense of one, *_judgment_* came upon all men to condemnation, so also by the righteousness of one the free gift came upon all men to justification of life.
 * `Rom 14:10` But why do you judge your brother? Or why do you despise your brother? For we shall all stand before the *_judgment_*-seat of Christ.
 * `1Co 1:10` Now I implore you, brothers, by the name of our Lord Jesus Christ, that you all speak the same thing and that there be no divisions among you, but that you be perfectly joined together in the same mind and in the same *_judgment_*.
 * `1Co 4:3` But with me it is a very small thing that I should be judged by you or by man's *_judgment_*. Indeed, I do not judge my own self.
@@ -2934,13 +2934,13 @@ _6 verses containing JUDGING_
 * `2Pe 3:7` But the present heavens and the earth are kept in store by the same word, reserved to fire against the day of *_judgment_* and perdition of ungodly men.
 * `1Jn 4:17` In this our love is made perfect so that we may have boldness in the day of *_judgment_*, because as he is, so are we in this world.
 * `Jde 1:6` And the angels who did not keep their first state, but left their own habitation, he has reserved in everlasting chains under darkness to the *_judgment_* of the great day,
-* `Jde 1:15` To execute *_judgment_* upon all and to convict all who are ungodly among them of all their ungodly deeds which they have impiously committed and of all their hard speeches which ungodly sinners have spoken against him."
+* `Jde 1:15` To execute *_judgment_* upon all, and to convict all who are ungodly among them of all their ungodly deeds which they have impiously committed and of all their hard speeches which ungodly sinners have spoken against him."
 * `Rev 14:7` Saying with a loud voice, "Fear God and give glory to him, because the hour of his *_judgment_* has come. And worship him who made heaven, earth, the sea, and the fountains of waters."
 * `Rev 17:1` And one of the seven angels who had the seven vials came and talked with me, saying to me, "Come here. I will show to you the *_judgment_* of the great harlot who sits upon many waters,
 * `Rev 18:10` Standing afar off because of the fear of her torment, saying, 'Alas, alas, that great city Babylon, that mighty city! For in one hour your *_judgment_* has come.'
 * `Rev 20:4` And I saw thrones, and they sat upon them, and *_judgment_* was given to them. And I saw the souls of those who were beheaded for the testimony of Jesus and for the word of God, and who had not worshiped the beast nor his image, neither had received his mark upon their foreheads or on their hands. And they lived and reigned with Christ a thousand years.
 
-_285 verses containing JUDGMENT_
+_284 verses containing JUDGMENT_
 
 == JUDGMENT-HALL
 
@@ -3308,7 +3308,7 @@ _32 verses containing JUSTICE_
 
 * `Rom 4:25` Who was delivered for our offenses and raised again for our *_justification_*.
 * `Rom 5:16` And the gift is not as through one who sinned. For the judgment was by one to condemnation, but the free gift is of many offenses to *_justification_*.
-* `Rom 5:18` Therefore, as by the offense of one, judgment came upon all men to condemnation, so also by the righteousness of one the free gift came upon all men to *_justification_* of life.
+* `Rom 5:18` Therefore, as one offence resulted in condemnation for all men, so also one righteous act resulted in *_justification_* of life for all men.
 
 _3 verses containing JUSTIFICATION_
 
