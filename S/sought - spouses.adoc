@@ -555,7 +555,7 @@ _117 verses containing SOUGHT_
 * `Heb 10:39` But we are not of those who draw back to perdition, but of those who believe to the saving of the *_soul_*.
 * `Jms 5:20` Let him know, that he who converts a sinner from the error of his way will save a *_soul_* from death and will hide a multitude of sins.
 * `1Pe 2:11` Dearly beloved, I implore you as strangers and pilgrims, abstain from fleshly lusts which war against the *_soul_*,
-* `2Pe 2:8` (For that righteous man dwelling among them, in seeing and hearing, grieved his righteous *_soul_* from day to day with their unlawful deeds),
+* `2Pe 2:8` (For that righteous man dwelling among them, in seeing and hearing, grieved his righteous *_soul_* from day to day with their unlawful deeds)—
 * `3Jn 1:2` Beloved, I wish above all things that you may prosper and be in health, even as your *_soul_* prospers.
 * `Rev 16:3` And the second angel poured out his vial upon the sea, and it became like the blood of a dead man. And every living *_soul_* died in the sea.
 * `Rev 18:14` And the fruits that your *_soul_* lusted after have departed from you, and all things which were dainty and splendid have departed from you, and you shall no longer find them at all.
@@ -626,7 +626,7 @@ _434 verses containing SOUL_
 * `Jms 1:21` Therefore, lay apart all filthiness and overflow of wickedness and receive with meekness the implanted word, which is able to save your *_souls_*.
 * `1Pe 1:9` Receiving the end of your faith, even the salvation of your *_souls_*.
 * `1Pe 1:22` Seeing you have purified your *_souls_* in obeying the truth through the Spirit to unfeigned love of the brothers, see that you love one another with a pure heart fervently,
-* `1Pe 2:25` For you were as sheep going astray, but are now returned to the Shepherd and Overseer of your *_souls_*.
+* `1Pe 2:25` For you were like sheep going astray, but are now returned to the Shepherd and Overseer of your *_souls_*.
 * `1Pe 3:20` Who formerly were disobedient when the patience of God waited in the days of Noah while the ark was preparing, in which few, that is, eight *_souls_*, were saved by water.
 * `1Pe 4:19` Therefore, let those who suffer according to the will of God commit their *_souls_* in well-doing to a faithful Creator.
 * `2Pe 2:14` Having eyes full of adultery that cannot cease from sin, beguiling unstable *_souls_*. They have a heart exercised with covetous practices. They are cursed children.
@@ -1180,8 +1180,8 @@ _1 verse containing SPANNED_
 * `1Co 7:28` But if you marry, you have not sinned, and if a virgin marries, she has not sinned. Nevertheless, such will have trouble in the flesh, but I *_spare_* you.
 * `2Co 1:23` Moreover, I call God for a witness upon my soul, that to *_spare_* you, I have not yet come to Corinth.
 * `2Co 13:2` I have told you before and tell you again, as when I was present the second time. So now being absent, I write to those who before have sinned and to all the rest, that, if I come again I will not *_spare_*,
-* `2Pe 2:4` For if God did not *_spare_* the angels who sinned, but cast them down to hell and delivered them into chains of darkness to be reserved to judgment,
-* `2Pe 2:5` And did not *_spare_* the old world, but saved Noah the eighth person, a preacher of righteousness, bringing the flood upon the world of the ungodly,
+* `2Pe 2:4` For if God did not *_spare_* the angels who sinned, but cast them down to hell and delivered them into chains of darkness to be reserved to judgment;
+* `2Pe 2:5` And did not *_spare_* the old world, but saved Noah the eighth person, a preacher of righteousness, bringing the flood upon the world of the ungodly;
 
 _45 verses containing SPARE_
 
@@ -1767,18 +1767,17 @@ _4 verses containing SPARROWS_
 * `1Pe 3:16` Have a good conscience so that, whereas they *_speak_* evil of you as of evildoers, they may be ashamed who falsely accuse your good deportment in Christ.
 * `1Pe 4:11` If any man speaks, let him *_speak_* as the oracles of God. If any man ministers, let him do it as of the ability which God gives so that in all things God may be glorified through Jesus Christ, to whom be praise and dominion forever and ever. Amen.
 * `2Pe 2:10` But chiefly those who walk after the flesh in the lust of uncleanness and despise government. They are presumptuous and self-willed. They are not afraid to *_speak_* evil of glorious [ones],
-* `2Pe 2:12` But these, as natural brute beasts made to be taken and destroyed, *_speak_* evil of the things that they do not understand. They shall utterly perish in their own corruption,
 * `2Pe 2:18` For when they *_speak_* great swelling words of vanity, they allure through the lusts of the flesh, through much wantonness, those who had quite escaped from those who live in error.
 * `1Jn 1:6` If we say that we have fellowship with him and walk in darkness, we lie and do not *_speak_* the truth.
 * `1Jn 4:5` They are of the world; therefore, they *_speak_* from the world, and the world hears them.
 * `2Jn 1:12` Having many things to write to you, I do not wish to write with paper and ink. But I trust to come to you and *_speak_* face to face so that our joy may be full.
 * `3Jn 1:14` But I trust I shall see you shortly and we shall *_speak_* face to face. Peace be to you. Our friends salute you. Greet the friends by name.
 * `Jde 1:8` Likewise also, these filthy dreamers defile the flesh, despise dominion, and *_speak_* evil of glorious [ones].
-* `Jde 1:10` But these *_speak_* evil of those things which they do not know. But what they know naturally as brute beasts, in those things they corrupt themselves.
+* `Jde 1:10` But these *_speak_* evil of those things which they do not know. But what they know naturally, like creatures without reason, in those things they corrupt themselves.
 * `Rev 2:24` But to you I say, and to the rest in Thyatira, as many as do not have this doctrine and who have not known the depths of Satan, as they *_speak_*, I will put upon you no other burden.
 * `Rev 13:15` And he had power to give life to the image of the beast so that the image of the beast should both *_speak_* and cause as many as would not worship the image of the beast to be killed.
 
-_520 verses containing SPEAK_
+_519 verses containing SPEAK_
 
 == SPEAKER
 
@@ -1871,11 +1870,12 @@ _2 verses containing SPEAKER_
 * `1Ti 4:2` *_Speaking_* lies in hypocrisy, having their conscience seared with a hot iron,
 * `1Ti 5:13` And at the same time, they learn to be idle, wandering around from house to house, and not only idle, but tattlers also, and busy-bodies, *_speaking_* things which they ought not.
 * `1Pe 4:4` In which they think it strange that you do not run with them to the same excess of riot, *_speaking_* evil of you.
+* `2Pe 2:12` But these, as creatures without reason, born natural animals to be taken and destroyed, *_speaking_* evil of the things that they do not understand, shall utterly perish in their own corruption.
 * `2Pe 2:16` But was rebuked for his iniquity—the mute donkey *_speaking_* with man's voice hindered the madness of the prophet.
 * `2Pe 3:16` As also in all his epistles, *_speaking_* in them about these things, in which are some things hard to understand, which those who are unlearned and unstable wrest, as they also do the other Scriptures, to their own destruction.
 * `Rev 13:5` And there was given to him a mouth *_speaking_* great things and blasphemies, and power was given to him to continue forty-two months.
 
-_85 verses containing SPEAKING_
+_86 verses containing SPEAKING_
 
 == SPEAKS
 
@@ -2869,7 +2869,7 @@ _1 verse containing SPINDLE_
 * `Jms 4:5` Do you think that the Scripture says in vain, "The *_spirit_* which dwells in us earnestly desires to envy"?
 * `1Pe 1:2` Elect according to the foreknowledge of God the Father, through sanctification of the *_Spirit_*, to obedience and sprinkling of the blood of Jesus Christ: Grace to you and peace be multiplied.
 * `1Pe 1:11` Searching for what or what manner of time the *_Spirit_* of Christ which was in them signified when it testified beforehand the sufferings of Christ and the glory that should follow.
-* `1Pe 1:12` To them it was revealed, that not to themselves, but to us they ministered the things which are now reported to you by those who have preached the gospel to you through the Holy *_Spirit_* sent down from heaven—which things the angels desire to look into.
+* `1Pe 1:12` To them it was revealed that not to themselves, but to us, they ministered the things which are now reported to you by those who have preached the gospel to you through the Holy *_Spirit_* sent down from heaven—which things the angels desire to look into.
 * `1Pe 1:22` Seeing you have purified your souls in obeying the truth through the *_Spirit_* to unfeigned love of the brothers, see that you love one another with a pure heart fervently,
 * `1Pe 3:4` But let it be the hidden person of the heart, in that which is not corruptible, even the ornament of a meek and quiet *_spirit_*, which is in the sight of God of great price.
 * `1Pe 3:18` For Christ also has once suffered for sins, the just for the unjust, so that he might bring us to God, being put to death in the flesh, but made alive by the *_Spirit_*,
@@ -2981,7 +2981,7 @@ _46 verses containing SPIRITS_
 * `Eph 6:12` For we do not wrestle against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against *_spiritual_* wickedness in high places.
 * `Col 1:9` For this cause we also, since the day we heard it, do not cease praying for you and making request that you may be filled with the knowledge of his will in all wisdom and *_spiritual_* understanding,
 * `Col 3:16` Let the word of Christ dwell in you richly in all wisdom, teaching and admonishing one another in psalms, hymns, and *_spiritual_* songs, singing with grace in your hearts to the Lord.
-* `1Pe 2:5` You also, as living stones, are built up as a *_spiritual_* house, a holy priesthood, to offer up *_spiritual_* sacrifices acceptable to God by Jesus Christ.
+* `1Pe 2:5` You also, like living stones, are built up as a *_spiritual_* house, a holy priesthood, to offer up *_spiritual_* sacrifices acceptable to God by Jesus Christ.
 
 _23 verses containing SPIRITUAL_
 
@@ -4000,7 +4000,7 @@ _24 verses containing SPOT_
 * `Lev 13:38` "If also a man or a woman has in the skin of their flesh bright *_spots_*, even white bright *_spots_*,
 * `Lev 13:39` Then the priest shall look, and behold, if the bright *_spots_* in the skin of their flesh are darkish white, it is a freckled spot that grows in the skin. He is clean.
 * `Jer 13:23` Can the Ethiopian change his skin or the leopard his *_spots_*? Then you also may do good who are accustomed to do evil.
-* `2Pe 2:13` And shall receive the reward of unrighteousness, as those who count it pleasure to riot in the day-time. They are *_spots_* and blemishes, reveling in their own deceptions while they feast with you,
+* `2Pe 2:13` They shall receive the reward of unrighteousness, as those who count it pleasure to riot in the day-time. They are *_spots_* and blemishes, reveling in their own deceptions while they feast with you,
 * `Jde 1:12` These are *_spots_* in your feasts of charity when they feast with you, feeding themselves without fear. They are clouds without water carried along by winds. They are withered autumn trees, without fruit, twice dead, plucked out by the roots.
 
 _5 verses containing SPOTS_

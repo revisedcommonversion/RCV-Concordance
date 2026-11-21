@@ -767,7 +767,7 @@ _4 verses containing LONGS_
 * `Phl 3:20` For our citizenship is in heaven, from where we also *_look_* for the Savior, the Lord Jesus Christ,
 * `Heb 9:28` So Christ was once offered to bear the sins of many, and to those who *_look_* for him, he will appear the second time without sin for salvation.
 * `Heb 12:15` *_Look_* diligently, lest any man fall short of the grace of God; lest any root of bitterness springing up, trouble you, and by it many be defiled;
-* `1Pe 1:12` To them it was revealed, that not to themselves, but to us they ministered the things which are now reported to you by those who have preached the gospel to you through the Holy Spirit sent down from heaven—which things the angels desire to *_look_* into.
+* `1Pe 1:12` To them it was revealed that not to themselves, but to us, they ministered the things which are now reported to you by those who have preached the gospel to you through the Holy Spirit sent down from heaven—which things the angels desire to *_look_* into.
 * `2Pe 3:13` Nevertheless, we, according to his promise, *_look_* for new heavens and a new earth, in which dwells righteousness.
 * `2Pe 3:14` Therefore, beloved, seeing that you *_look_* for such things, be diligent that you may be found by him in peace, without spot, and blameless.
 * `2Jn 1:8` *_Look_* to yourselves so that we do not lose those things which we have wrought, but that we receive a full reward.
@@ -7760,7 +7760,7 @@ _1 verse containing LOP_
 * `1Pe 1:3` Blessed be the God and Father of our *_Lord_* Jesus Christ, who, according to his abundant mercy, has begotten us again to a living hope by the resurrection of Jesus Christ from the dead,
 * `1Pe 1:25` But the word of the *_Lord_* endures forever." This is the word which was the gospel preached to you.
 * `1Pe 2:3` If indeed you have "tasted that the *_Lord_* is gracious."
-* `1Pe 2:13` Submit yourselves to every ordinance of man for the *_Lord_*'s sake, whether to the king as supreme,
+* `1Pe 2:13` Submit yourselves to every ordinance of man for the *_Lord_*'s sake, whether to the king as supreme
 * `1Pe 3:6` Even as Sarah obeyed Abraham, calling him *_lord_*. You are her daughters as long as you do well and are "not afraid of sudden fear."
 * `1Pe 3:12` The eyes of the *_Lord_* are over the righteous, and his ears are open to their prayers. The face of the *_Lord_* is against those who do evil."
 * `1Pe 3:15` But "sanctify the *_Lord_*" God in your hearts. Always be ready to give an answer to every man who asks you a reason for the hope that is in you, but with meekness and fear.
@@ -7774,9 +7774,9 @@ _1 verse containing LOP_
 * `2Pe 2:11` Whereas angels, who are greater in power and might, do not bring railing accusation against them before the *_Lord_*.
 * `2Pe 2:20` For if, after they have escaped the pollutions of the world through the knowledge of the *_Lord_* and Savior Jesus Christ, they are again entangled in them and overcome, the latter end is worse with them than the beginning.
 * `2Pe 3:2` So that you may be mindful of the words which were spoken before by the holy prophets and of the commandment of us the apostles of the *_Lord_* and Savior.
-* `2Pe 3:8` But, beloved, do not be ignorant of this one thing: one day with the *_Lord_* is as a thousand years, and a thousand years as one day.
+* `2Pe 3:8` But, beloved, do not be ignorant of this one thing: one day with the *_Lord_* is like a thousand years, and a thousand years like one day.
 * `2Pe 3:9` The *_Lord_* is not slack concerning his promise, as some men count slackness, but is patient toward us, not willing that any should perish, but that all should come to repentance.
-* `2Pe 3:10` But the day of the *_Lord_* will come as a thief in the night, in which the heavens will pass away with a great noise, the elements will melt with fervent heat, and the earth and the works that are therein will be burned up.
+* `2Pe 3:10` But the day of the *_Lord_* will come like a thief in the night, in which the heavens will pass away with a great noise, the elements will melt with fervent heat, and the earth and the works that are therein will be burned up.
 * `2Pe 3:15` And regard the patience of our *_Lord_* as salvation, even as our beloved brother Paul also, according to the wisdom given to him, has written to you,
 * `2Pe 3:18` But grow in grace and in the knowledge of our *_Lord_* and Savior Jesus Christ. To him be glory both now and forever. Amen.
 * `2Jn 1:3` Grace, mercy, and peace shall be with you from God the Father and from the *_Lord_* Jesus Christ, the Son of the Father, in truth and love.
@@ -9032,7 +9032,7 @@ _1 verse containing LUSTING_
 * `1Pe 4:2` So that he no longer should live the rest of his time in the flesh to the *_lusts_* of men, but to the will of God.
 * `1Pe 4:3` For the past time is sufficient to have wrought the desire of the Gentiles, having walked in lasciviousness, *_lusts_*, excess of wine, revelings, banquetings, and abominable idolatries,
 * `2Pe 2:18` For when they speak great swelling words of vanity, they allure through the *_lusts_* of the flesh, through much wantonness, those who had quite escaped from those who live in error.
-* `2Pe 3:3` Know this first, that scoffers will come in the last days, walking after their own *_lusts_*,
+* `2Pe 3:3` Know this first, that scoffers will come in the last days, walking after their own *_lusts_*
 * `Jde 1:16` These are murmurers and complainers, walking after their own *_lusts_*, and their mouth speaks great swelling words, having men's persons in admiration for the sake of profit.
 * `Jde 1:18` That they told you, "There would be mockers in the last time who would walk after their own ungodly *_lusts_*."
 
