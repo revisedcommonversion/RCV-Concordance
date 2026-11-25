@@ -2095,11 +2095,11 @@
 * `Rom 10:10` For with the heart *_man_* believes to righteousness and with the mouth confession is made to salvation.
 * `Rom 12:3` For through the grace given to me, I say to every *_man_* who is among you not to think of himself more highly than he ought to think, but to think soberly, according as God has dealt to every *_man_* the measure of faith.
 * `Rom 12:17` Recompense to no *_man_* evil for evil. Provide things honest in the sight of all men.
-* `Rom 13:8` Owe no *_man_* anything, but to love one another, for he who loves another has fulfilled the law.
-* `Rom 14:4` Who are you who judge another *_man_*'s servant? To his own master he stands or falls. And he shall be held up, for God is able to make him stand.
+* `Rom 13:8` Owe no *_man_* anything, except to love one another, for he who loves another has fulfilled the law.
+* `Rom 14:4` Who are you to judge another *_man_*'s servant? To his own master he stands or falls. And he shall be held up, for God is able to make him stand.
 * `Rom 14:5` One *_man_* esteems one day above another, but another esteems every day alike. Let every *_man_* be fully persuaded in his own mind.
 * `Rom 14:7` For not one of us lives to himself, and no *_man_* dies to himself.
-* `Rom 14:13` Let us therefore not judge one another anymore. But rather judge this: that no *_man_* put a stumbling-block or an occasion to fall in his brother's way.
+* `Rom 14:13` Let us therefore ntimeot judge one another anymore. But rather judge this: that no *_man_* put a stumbling-block or an occasion to fall in his brother's way.
 * `Rom 14:20` For the sake of food, do not destroy the work of God. All things indeed are pure, but it is evil for that *_man_* who eats with offense.
 * `Rom 15:20` And so I have strived to preach the gospel, not where Christ was named, lest I should build upon another *_man_*'s foundation,
 * `1Co 2:4` And my speech and my preaching was not with enticing words of *_man_*'s wisdom, but in demonstration of the Spirit and of power,
@@ -2592,7 +2592,7 @@ _4 verses containing MANGER_
 * `Jhn 14:22` Judas, not Iscariot, says to him, "Lord, how is it that you will *_manifest_* yourself to us and not to the world?"
 * `Act 4:16` Saying, "What shall we do to these men? For that indeed a notable miracle has been done by them is *_manifest_* to all those who dwell in Jerusalem, and we cannot deny it.
 * `Rom 1:19` Because that which may be known of God is *_manifest_* in them, for God has shown it to them.
-* `Rom 10:20` But Isaiah is very bold, and says, "I was found by those who did not seek me. I was made *_manifest_* to those who did not ask for me."
+* `Rom 10:20` But Isaiah is very bold and says, "I was found by those who did not seek me. I was made *_manifest_* to those who did not ask for me."
 * `Rom 16:26` But now is made *_manifest_*, and by the Scriptures of the prophets, according to the commandment of the everlasting God, made known to all nations for the obedience of faith—
 * `1Co 3:13` Every man's work will be made *_manifest_*. For the day will declare it because it will be revealed by fire, and the fire will try every man's work, of what sort it is.
 * `1Co 4:5` Therefore, judge nothing before the time, until the Lord comes, who will both bring to light the hidden things of darkness and will make *_manifest_* the counsels of the hearts. And then every man shall have praise from God.
@@ -4282,7 +4282,7 @@ _2 verses containing MAST_
 * `Jhn 13:14` If I then, your Lord and *_Master_*, have washed your feet, you also ought to wash one another's feet.
 * `Jhn 20:16` Jesus says to her, "Mary." She turned herself and says to him, "Rabboni," (which is to say, *_Master_*).
 * `Act 27:11` Nevertheless, the centurion believed the *_master_* and the owner of the ship more than the things which were spoken by Paul.
-* `Rom 14:4` Who are you who judge another man's servant? To his own *_master_* he stands or falls. And he shall be held up, for God is able to make him stand.
+* `Rom 14:4` Who are you to judge another man's servant? To his own *_master_* he stands or falls. And he shall be held up, for God is able to make him stand.
 * `1Co 3:10` According to the grace of God which is given to me, I have laid the foundation like a wise *_master_*-builder, and another builds upon it. But let every man take heed how he builds upon it.
 * `Gal 3:24` Therefore, the law was our school-*_master_* to bring us to Christ so that we might be justified by faith.
 * `Gal 3:25` But after faith has come, we are no longer under a school-*_master_*.
@@ -5703,11 +5703,11 @@ _1 verse containing MAUL_
 * `Rom 12:2` And do not be conformed to this world, but be transformed by the renewing of your mind so that you *_may_* prove what is that good, acceptable, and perfect will of God.
 * `Rom 14:2` For one believes that he *_may_* eat all things, but another who is weak eats herbs.
 * `Rom 14:19` Let us therefore follow after the things which make for peace and things with which one *_may_* edify another.
-* `Rom 15:5` Now *_may_* the God of patience and consolation grant you to be like-minded toward one another according to Christ Jesus,
+* `Rom 15:5` Now *_may_* the God of patience and consolation grant you to be like-minded toward one another according to Christ Jesus
 * `Rom 15:6` So that you *_may_* with one mind and one mouth glorify God, even the Father of our Lord Jesus Christ.
 * `Rom 15:13` Now *_may_* the God of hope fill you with all joy and peace in believing so that you *_may_* abound in hope through the power of the Holy Spirit.
 * `Rom 15:24` Whenever I take my journey into Spain I will come to you. For I trust to see you on my journey and to be brought on my way there by you, if first I *_may_* in some measure enjoy your company.
-* `Rom 15:31` So that I *_may_* be delivered from those in Judea who do not believe and that my service which I have for Jerusalem *_may_* be acceptable to the saints,
+* `Rom 15:31` That I *_may_* be delivered from those in Judea who do not believe and that my service which I have for Jerusalem *_may_* be acceptable to the saints,
 * `Rom 15:32` So that I *_may_* come to you with joy by the will of God and *_may_* be refreshed with you.
 * `Rom 15:33` Now *_may_* the God of peace be with you all. Amen.
 * `Rom 16:2` That you receive her in the Lord, as it is worthy for saints, and that you assist her in whatever matter she *_may_* need from you, for she has been a helper of many and of myself also.

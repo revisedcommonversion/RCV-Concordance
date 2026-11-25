@@ -135,7 +135,7 @@ _1 verse containing LID_
 * `Act 23:21` But do not yield to them, for there are of those who *_lie_* in wait for him more than forty men who have bound themselves with an oath that they will neither eat nor drink until they have killed him. And now they are ready, looking for a promise from you."
 * `Rom 1:25` Who changed the truth of God into a *_lie_* and worshiped and served the creature more than the Creator, who is blessed forever. Amen.
 * `Rom 3:7` For if the truth of God has more abounded through my *_lie_* to his glory, why yet am I also judged as a sinner?
-* `Rom 9:1` I say the truth in Christ. I do not *_lie_*, my conscience also bearing me testimony in the Holy Spirit,
+* `Rom 9:1` I say the truth in Christ (I do not *_lie_*), my conscience also bearing me testimony in the Holy Spirit,
 * `2Co 11:31` The God and Father of our Lord Jesus Christ, who is blessed forevermore, knows that I do not *_lie_*.
 * `Gal 1:20` Now about the things which I write to you, behold, before God, I do not *_lie_*.
 * `Eph 4:14` That we may no longer be children, tossed to and fro and carried around by every wind of doctrine and by the trickery of men and cunning craftiness by which they *_lie_* in wait to deceive,
@@ -2321,8 +2321,9 @@ _1 verse containing LIGN-ALOES_
 * `Rom 1:23` And changed the glory of the incorruptible God into an image made *_like_* corruptible man, birds, four-footed beasts, and creeping animals.
 * `Rom 1:28` And even as they did not *_like_* to retain God in their knowledge, God gave them over to a reprobate mind to do those things which are not fitting,
 * `Rom 5:15` But the free gift is not *_like_* the offense. For if through the offense of one many are dead, much more have the grace of God and the gift by grace, which is by one man, Jesus Christ, abounded to many.
+* `Rom 9:27` Isaiah also cries concerning Israel: "Though the number of the children of Israel is *_like_* the sand of the sea, a remnant shall be saved.
 * `Rom 9:29` And as Isaiah said before, "Unless the Lord of Sabaoth had left us offspring, we would have become *_like_* Sodom, and we would have been made *_like_* Gomorrah."
-* `Rom 15:5` Now may the God of patience and consolation grant you to be *_like_*-minded toward one another according to Christ Jesus,
+* `Rom 15:5` Now may the God of patience and consolation grant you to be *_like_*-minded toward one another according to Christ Jesus
 * `1Co 3:10` According to the grace of God which is given to me, I have laid the foundation *_like_* a wise master-builder, and another builds upon it. But let every man take heed how he builds upon it.
 * `1Co 4:9` For I think that God has set forth us, the apostles, last, *_like_* men appointed to death. For we are made a spectacle to the world, both to angels and to men.
 * `1Co 16:13` Watch, stand firm in the faith, acquit yourselves *_like_* men, and be strong.
@@ -2386,11 +2387,11 @@ _1 verse containing LIGN-ALOES_
 * `Rev 21:18` And the building of its wall was of jasper. And the city was pure gold, *_like_* clear glass.
 * `Rev 21:21` And the twelve gates were twelve pearls. Every single gate was made of one pearl. And the street of the city was pure gold, *_like_* transparent glass.
 
-_1016 verses containing LIKE_
+_1017 verses containing LIKE_
 
 == LIKE-MINDED
 
-* `Rom 15:5` Now may the God of patience and consolation grant you to be *_like-minded_* toward one another according to Christ Jesus,
+* `Rom 15:5` Now may the God of patience and consolation grant you to be *_like-minded_* toward one another according to Christ Jesus
 * `Phl 2:2` Fulfill my joy, that you be *_like-minded_*, having the same love, being of one accord, of one mind.
 * `Phl 2:20` For I have no man *_like-minded_* who will naturally care for your state.
 
@@ -3823,8 +3824,8 @@ _215 verses containing LITTLE_
 * `Rom 8:13` For if you *_live_* according to the flesh, you shall die, but if you, through the Spirit, mortify the deeds of the body, you shall *_live_*.
 * `Rom 10:5` For Moses describes the righteousness which is by the law: "The man who does these things shall *_live_* by them."
 * `Rom 12:18` If it is possible, as much as lies in you, *_live_* peaceably with all men.
-* `Rom 14:8` For whether we *_live_*, we *_live_* to the Lord, and whether we die, we die to the Lord. Whether we *_live_* therefore, or die, we are the Lord's.
-* `Rom 14:11` For it is written, "'As I *_live_*,' says the Lord, 'every knee shall bow to me and every tongue shall confess to God.'"
+* `Rom 14:8` For whether we *_live_*, we *_live_* to the Lord, and whether we die, we die to the Lord. Therefore, whether we *_live_* or die, we are the Lord's.
+* `Rom 14:11` For it is written, "'As I *_live_*,' says the Lord, 'every knee shall bow to me, and every tongue shall confess to God.'"
 * `1Co 9:13` Do you not know that those who minister about holy things *_live_* from the things of the temple, and those who wait at the altar are partakers with the altar?
 * `1Co 9:14` Likewise also, the Lord has ordained that those who preach the gospel should *_live_* by the gospel.
 * `2Co 4:11` For we who *_live_* are always delivered to death for Jesus' sake so that the life of Jesus may also be made manifest in our mortal flesh.

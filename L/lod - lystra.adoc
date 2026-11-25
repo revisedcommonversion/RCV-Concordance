@@ -1381,7 +1381,7 @@ _1 verse containing LOP_
 * `Exo 12:14` 'And this day shall be to you for a memorial, and you shall keep it a feast to the *_LORD_* throughout your generations. You shall keep it a feast by an ordinance forever.
 * `Exo 12:23` For the *_LORD_* will pass through to smite the Egyptians. And when he sees the blood upon the lintel and on the two side-posts, the *_LORD_* will pass over the door and will not allow the destroyer to come into your houses to smite you.
 * `Exo 12:25` And it shall come to pass when you have come to the land which the *_LORD_* will give you, according as he has promised, that you shall keep this service.
-* `Exo 12:27` You shall say, 'It is the sacrifice of the *_LORD_*'S passover, who passed over the houses of the children of Israel in Egypt when he smote the Egyptians and delivered our houses.'" And the people bowed the head and worshiped.
+* `Exo 12:27` That you shall say, 'It is the sacrifice of the *_LORD_*'S passover, who passed over the houses of the children of Israel in Egypt when he smote the Egyptians and delivered our houses.'" And the people bowed the head and worshiped.
 * `Exo 12:28` And the children of Israel went away and did as the *_LORD_* had commanded Moses and Aaron. And they did so.
 * `Exo 12:29` And it came to pass, that at midnight the *_LORD_* smote all the first-born in the land of Egypt, from the first-born of Pharaoh who sat on his throne to the first-born of the captive who was in the dungeon, and all the first-born of livestock.
 * `Exo 12:31` And he called for Moses and Aaron by night and said, "Arise, and depart from among my people, both you and the children of Israel, and go, serve the *_LORD_* as you have said.
@@ -7495,13 +7495,13 @@ _1 verse containing LOP_
 * `Rom 12:19` Dearly beloved, do not avenge yourselves, but rather give place to wrath, for it is written, "Vengeance is mine and I will repay," says the *_Lord_*.
 * `Rom 13:14` But put on the *_Lord_* Jesus Christ and do not make provision for the lusts of flesh.
 * `Rom 14:6` He who regards the day, regards it to the *_Lord_*, and he who does not regard the day, to the *_Lord_* he does not regard it. He who eats, eats to the *_Lord_*, for he gives God thanks, and he who does not eat, to the *_Lord_* he does not eat, and gives God thanks.
-* `Rom 14:8` For whether we live, we live to the *_Lord_*, and whether we die, we die to the *_Lord_*. Whether we live therefore, or die, we are the *_Lord_*'s.
+* `Rom 14:8` For whether we live, we live to the *_Lord_*, and whether we die, we die to the *_Lord_*. Therefore, whether we live or die, we are the *_Lord_*'s.
 * `Rom 14:9` For to this end Christ both died, rose, and revived, so that he might be *_Lord_* both of the dead and the living.
-* `Rom 14:11` For it is written, "'As I live,' says the *_Lord_*, 'every knee shall bow to me and every tongue shall confess to God.'"
+* `Rom 14:11` For it is written, "'As I live,' says the *_Lord_*, 'every knee shall bow to me, and every tongue shall confess to God.'"
 * `Rom 14:14` I know and am persuaded by the *_Lord_* Jesus that there is nothing unclean by itself. But to him who esteems anything to be unclean, to him it is unclean.
 * `Rom 15:6` So that you may with one mind and one mouth glorify God, even the Father of our *_Lord_* Jesus Christ.
 * `Rom 15:11` And again, "Praise the *_Lord_*, all you Gentiles. Praise him, all you people."
-* `Rom 15:30` Now I implore you, brothers, for the *_Lord_* Jesus Christ's sake and for the love of the Spirit, that you strive together with me in your prayers to God for me,
+* `Rom 15:30` Now I implore you, brothers, for the *_Lord_* Jesus Christ's sake and for the love of the Spirit, that you strive together with me in your prayers to God for me
 * `Rom 16:2` That you receive her in the *_Lord_*, as it is worthy for saints, and that you assist her in whatever matter she may need from you, for she has been a helper of many and of myself also.
 * `Rom 16:8` Greet Amplias my beloved in the *_Lord_*.
 * `Rom 16:11` Salute Herodion my kinsman. Greet those who are of the household of Narcissus, who are in the *_Lord_*.
@@ -8358,10 +8358,10 @@ _1 verse containing LOUDER_
 * `Rom 8:39` Height, depth, nor any other creature will be able to separate us from the *_love_* of God which is in Christ Jesus our Lord.
 * `Rom 12:9` Let *_love_* be without dissimulation. Abhor that which is evil. Cleave to that which is good.
 * `Rom 12:10` Be kindly affectionate to one another with brotherly *_love_*, in honor preferring one another.
-* `Rom 13:8` Owe no man anything, but to *_love_* one another, for he who loves another has fulfilled the law.
+* `Rom 13:8` Owe no man anything, except to *_love_* one another, for he who loves another has fulfilled the law.
 * `Rom 13:9` For this, "You shall not commit adultery," "You shall not murder," "You shall not steal," "You shall not bear false witness," "You shall not covet," and if there is any other commandment, it is briefly comprehended in this saying, namely, "You shall *_love_* your neighbor as yourself."
 * `Rom 13:10` *_Love_* works no ill to one's neighbor; therefore, *_love_* is the fulfilling of the law.
-* `Rom 15:30` Now I implore you, brothers, for the Lord Jesus Christ's sake and for the *_love_* of the Spirit, that you strive together with me in your prayers to God for me,
+* `Rom 15:30` Now I implore you, brothers, for the Lord Jesus Christ's sake and for the *_love_* of the Spirit, that you strive together with me in your prayers to God for me
 * `1Co 2:9` But as it is written, "'Eye has not seen, nor ear heard,' neither have entered into the heart of man, 'the things which God has prepared for those who *_love_* him.'"
 * `1Co 4:21` What do you wish? Shall I come to you with a rod, or in *_love_* and in the spirit of meekness?
 * `1Co 16:22` If any man does not *_love_* the Lord Jesus Christ, let him be Anathema, Maran-atha.
@@ -8656,7 +8656,7 @@ _21 verses containing LOVERS_
 * `Jhn 14:21` He who has my commandments and keeps them, it is he who *_loves_* me. And he who *_loves_* me shall be loved by my Father, and I will love him and will manifest myself to him."
 * `Jhn 14:23` Jesus answered and said to him, "If a man *_loves_* me, he will keep my words. And my Father will love him, and we will come to him and make our dwelling with him.
 * `Jhn 16:27` For the Father himself *_loves_* you because you have loved me and have believed that I came from God.
-* `Rom 13:8` Owe no man anything, but to love one another, for he who *_loves_* another has fulfilled the law.
+* `Rom 13:8` Owe no man anything, except to love one another, for he who *_loves_* another has fulfilled the law.
 * `1Co 8:3` But if any man *_loves_* God, the same is known by him.
 * `2Co 9:7` Let every man give according as he purposes in his heart, not grudgingly or by constraint, for "God *_loves_* a cheerful giver."
 * `Eph 5:28` Likewise, men also ought to love their wives as their own bodies. He who *_loves_* his wife, *_loves_* himself.
@@ -8980,7 +8980,7 @@ _1 verse containing LURKING-PLACES_
 * `Pro 6:25` Do not *_lust_* after her beauty in your heart, neither let her take you with her eyelids.
 * `Mth 5:28` But I say to you, that whoever looks at a woman to *_lust_* after her has committed adultery with her already in his heart.
 * `Rom 1:27` And likewise also, the men, leaving the natural use of the woman, burned in their *_lust_* toward one another, men with men working that which is unseemly and receiving in themselves that recompense of their error which was proper.
-* `Rom 7:7` What shall we say then? Is the law sin? By no means. No, I had not known sin, but by the law. For I would not have known *_lust_* if the law had not said, "You shall not covet."
+* `Rom 7:7` What shall we say then? Is the law sin? By no means. On the contrary, I would not have known sin except through the law. For I would not have known *_lust_* if the law had not said, "You shall not covet."
 * `1Co 10:6` Now these things were our examples so that we should not *_lust_* after evil things as they also lusted,
 * `Gal 5:16` But I say, walk in the Spirit and you will not fulfill the *_lust_* of the flesh.
 * `1Th 4:5` Not in the *_lust_* of concupiscence, even as the Gentiles who do not know God;
