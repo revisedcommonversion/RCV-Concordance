@@ -2853,7 +2853,7 @@ _1 verse containing LANES_
 * `1Co 14:14` For if I pray in an unknown *_language_*, my spirit prays, but my understanding is unfruitful.
 * `1Co 14:19` Yet in the church I would rather speak five words with my understanding, so that by my voice I may teach others also, than ten thousand words in an unknown *_language_*.
 * `1Co 14:26` What is it then, brothers? When you are assembled, every one of you has a psalm, has a doctrine, has a *_language_*, has a revelation, has an interpretation. Let all things be done for edification.
-* `1Co 14:27` If any man speaks in an unknown *_language_*, let it be by two, or at the most by three, and that by course, and let someone interpret.
+* `1Co 14:27` If any man speaks in an unknown *_language_*, let it be by two or at the most by three, and that by course, and let someone interpret.
 * `Rev 5:9` And they sang a new song, saying, "You are worthy to take the book and to open its seals, for you were slain and have redeemed us for God by your blood out of every kindred, *_language_*, people, and nation,
 * `Rev 9:11` And they had a king over them, who is the angel of the bottomless pit, whose name in the Hebrew *_language_* is Abaddon, but in the Greek *_language_* he has his name: Apollyon.
 * `Rev 14:6` And I saw another angel fly in the midst of heaven, having the everlasting gospel to preach to those who dwell on the earth and to every nation, kindred, *_language_*, and people,
@@ -2882,7 +2882,7 @@ _45 verses containing LANGUAGE_
 * `1Co 12:10` To another, the working of miracles; to another, prophecy; to another, discerning of spirits; to another, diverse kinds of *_languages_*; to another, the interpretation of *_languages_*.
 * `1Co 12:28` And God has set some in the church: first apostles, second prophets, third teachers, next miracles, then gifts of healings, helps, governments, and diversities of *_languages_*.
 * `1Co 12:30` Do all have the gifts of healing? Do all speak in *_languages_*? Do all interpret?
-* `1Co 13:1` If I speak with the *_languages_* of men and of angels, but do not have charity, I have become as sounding brass or a tinkling cymbal.
+* `1Co 13:1` If I speak with the *_languages_* of men and of angels, but do not have charity, I have become sounding brass or a clanging cymbal.
 * `1Co 13:8` Charity never fails. But if there are prophecies, they shall fail. If there are *_languages_*, they shall cease. If there is knowledge, it shall vanish away.
 * `1Co 14:5` I wish that you all spoke in *_languages_*, but more so that you prophesied. For greater is he who prophesies than he who speaks in *_languages_*, unless he interprets, so that the church may receive edifying.
 * `1Co 14:6` Now, brothers, if I come to you speaking in *_languages_*, what shall I profit you unless I speak to you either by revelation, by knowledge, by prophesying, or by doctrine?

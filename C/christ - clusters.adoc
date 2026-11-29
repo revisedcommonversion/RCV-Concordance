@@ -174,7 +174,7 @@
 * `1Co 1:23` But we preach *_Christ_* crucified, to the Jews a stumbling-block and to the Greeks foolishness,
 * `1Co 1:24` But to those who are called, both Jews and Greeks, *_Christ_* the power of God and the wisdom of God.
 * `1Co 1:30` But because of him, you are in *_Christ_* Jesus, who was made to us wisdom from God—our righteousness, sanctification, and redemption—
-* `1Co 2:2` For I determined to not know anything among you, except Jesus *_Christ_* and him crucified.
+* `1Co 2:2` For I determined to not know anything among you except Jesus *_Christ_* and him crucified.
 * `1Co 2:16` "For who has known the mind of the Lord so that he may instruct him?" But we have the mind of *_Christ_*.
 * `1Co 3:1` And I, brothers, could not speak to you as to spiritual, but as to carnal, even as to babies in *_Christ_*.
 * `1Co 3:11` For no man can lay any other foundation than that which is laid, which is Jesus *_Christ_*.
@@ -187,7 +187,7 @@
 * `1Co 5:7` Therefore, cleanse out the old leaven so that you may be a new lump, as you are unleavened. For even *_Christ_* our passover is sacrificed for us.
 * `1Co 6:15` Do you not know that your bodies are the members of *_Christ_*? Shall I then take the members of *_Christ_* and make them the members of a harlot? By no means.
 * `1Co 7:22` For he who is called in the Lord, being a servant, is the Lord's free man. Likewise also, he who is called, being free, is *_Christ_*'s servant.
-* `1Co 8:6` Yet to us there is but one God, the Father, from whom are all things, and we in him, and one Lord Jesus *_Christ_*, by whom are all things, and we by him.
+* `1Co 8:6` Yet for us there is only one God, the Father, from whom are all things, and we in him, and one Lord Jesus *_Christ_*, by whom are all things, and we by him.
 * `1Co 8:11` And through your knowledge, shall the weak brother perish, for whom *_Christ_* died?
 * `1Co 8:12` But when you thus sin against the brothers and wound their weak conscience, you sin against *_Christ_*.
 * `1Co 9:1` Am I not an apostle? Am I not free? Have I not seen Jesus *_Christ_* our Lord? Are you not my work in the Lord?
@@ -212,7 +212,7 @@
 * `1Co 15:19` If in this life only we have hope in *_Christ_*, we are of all men most miserable.
 * `1Co 15:20` But now *_Christ_* has been raised from the dead and has become the first-fruits of those who slept.
 * `1Co 15:22` For as in Adam all die, even so in *_Christ_* all shall be made alive.
-* `1Co 15:23` But every man in his own order: *_Christ_* the first-fruits, afterward, those who are *_Christ_*'s at his coming.
+* `1Co 15:23` But every man in his own order: *_Christ_* the first-fruits; afterward, those who are *_Christ_*'s at his coming.
 * `1Co 15:31` I affirm, by the rejoicing in you which I have in *_Christ_* Jesus our Lord, I die daily.
 * `1Co 15:57` But thanks be to God who gives us the victory through our Lord Jesus *_Christ_*.
 * `1Co 16:22` If any man does not love the Lord Jesus *_Christ_*, let him be Anathema, Maran-atha.
@@ -2172,6 +2172,12 @@ _1 verse containing CLAMOR_
 
 _1 verse containing CLAMOROUS_
 
+== CLANGING
+
+* `1Co 13:1` If I speak with the languages of men and of angels, but do not have charity, I have become sounding brass or a *_clanging_* cymbal.
+
+_1 verse containing CLANGING_
+
 == CLAP
 
 * `Job 27:23` Men shall *_clap_* their hands at him and hiss him out of his place."
@@ -3183,8 +3189,8 @@ _7 verses containing CLOTHS_
 * `Luk 12:54` And he also said to the people, "When you see a *_cloud_* rising in the west, immediately you say, 'There comes a shower,' and it is so.
 * `Luk 21:27` And then they shall see 'the Son of man coming in a *_cloud_*' with power and great glory.
 * `Act 1:9` And when he had spoken these things, while they beheld, he was taken up, and a *_cloud_* received him out of their sight.
-* `1Co 10:1` Moreover, brothers, I do not wish that you should be ignorant, that all our fathers were under the *_cloud_*, and all passed through the sea,
-* `1Co 10:2` And were all baptized to Moses in the *_cloud_* and in the sea,
+* `1Co 10:1` Moreover, brothers, I do not wish that you should be ignorant that all our fathers were under the *_cloud_* and all passed through the sea,
+* `1Co 10:2` And all were baptized to Moses in the *_cloud_* and in the sea,
 * `Heb 12:1` Therefore, seeing we also are encompassed with so great a *_cloud_* of witnesses, let us lay aside every weight and the sin which so easily besets us, and let us run with patience the race that is set before us,
 * `Rev 10:1` And I saw another mighty angel come down from heaven clothed with a *_cloud_* and a rainbow upon his head. His face was like the sun and his feet like pillars of fire.
 * `Rev 11:12` And they heard a great voice from heaven saying to them, "Come up here." And they ascended to heaven in a *_cloud_*, and their enemies beheld them.
