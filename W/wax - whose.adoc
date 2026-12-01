@@ -1419,8 +1419,9 @@ _6 verses containing WEIGH_
 * `Dan 5:27` 'TEKEL': you have been *_weighed_* in the balances and found lacking;
 * `Zch 11:12` And I said to them, "If you think good, give me my price, and if not, forbear." So they *_weighed_* for my price thirty pieces of silver.
 * `Mth 26:15` And said, "What will you give me if I deliver him to you?" And they *_weighed_* out for him thirty pieces of silver.
+* `Luk 21:34` "And take heed to yourselves, lest at any time your hearts are *_weighed_* down with surfeiting, drunkenness, and cares of this life, and that day come upon you unexpectedly.
 
-_19 verses containing WEIGHED_
+_20 verses containing WEIGHED_
 
 == WEIGHING
 
@@ -4323,7 +4324,6 @@ _4 verses containing WHET_
 * `1Co 12:13` For by one Spirit we are all baptized into one body, *_whether_* Jews or Gentiles, *_whether_* bond or free, and have all been made to drink into one Spirit.
 * `1Co 14:7` And even lifeless things giving sound, *_whether_* pipe or harp, unless they give a distinction in the sounds, how shall it be known what is piped or harped?
 * `1Co 15:11` Therefore, *_whether_* it was I or they, that is what we preach and that is what you believed.
-* `2Co 1:6` And *_whether_* we are afflicted, it is for your consolation and salvation, which is effectual in the enduring of the same sufferings which we also suffer, or *_whether_* we are comforted, it is for your consolation and salvation.
 * `2Co 2:9` For to this end also I wrote so that I might know the proof of you, *_whether_* you are obedient in all things.
 * `2Co 5:9` Therefore also we make it our aim, *_whether_* present or absent, to be accepted by him.
 * `2Co 5:10` For we must all appear before the judgment-seat of Christ so that each one may receive the things done in his body, according to what he has done, *_whether_* good or bad.
@@ -4342,7 +4342,7 @@ _4 verses containing WHET_
 * `1Pe 2:13` Submit yourselves to every ordinance of man for the Lord's sake, *_whether_* to the king as supreme
 * `1Jn 4:1` Beloved, do not believe every spirit, but test the spirits *_whether_* they are from God, because many false prophets have gone out into the world.
 
-_135 verses containing WHETHER_
+_134 verses containing WHETHER_
 
 == WHILE
 

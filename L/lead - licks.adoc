@@ -1759,7 +1759,7 @@ _1 verse containing LESSON_
 * `Luk 14:12` Then he also said to him who invited him, "When you make a dinner or a supper, do not call your friends, your brothers, your kinsmen, nor your rich neighbors, *_lest_* they also invite you again and a recompense be made to you.
 * `Luk 16:28` For I have five brothers, so that he may testify to them, *_lest_* they also come into this place of torment.'
 * `Luk 18:5` Yet because this widow troubles me, I will avenge her, *_lest_* by her continual coming she weary me.'"
-* `Luk 21:34` "And take heed to yourselves, *_lest_* at any time your hearts are overcharged with surfeiting, drunkenness, and cares of this life, and that day come upon you unexpectedly.
+* `Luk 21:34` "And take heed to yourselves, *_lest_* at any time your hearts are weighed down with surfeiting, drunkenness, and cares of this life, and that day come upon you unexpectedly.
 * `Luk 22:46` And said to them, "Why do you sleep? Rise and pray, *_lest_* you enter into temptation."
 * `Jhn 3:20` For everyone who does evil hates the light, neither comes to the light, *_lest_* his deeds should be reproved.
 * `Jhn 5:14` Afterward, Jesus finds him in the temple and said to him, "Behold, you are cured. Sin no more, *_lest_* a worse thing come to you."
@@ -3097,7 +3097,7 @@ _35 verses containing LETTER_
 * `Act 22:5` As also the high priest and all the estate of the elders can bear me testimony. From them I also received *_letters_* to the brothers and went to Damascus to bring those who were there bound to Jerusalem to be punished.
 * `Act 28:21` And they said to him, "We have not received *_letters_* from Judea concerning you, neither have any of the brothers who came reported or spoken any harm about you.
 * `1Co 16:3` And when I come, whomever you approve by your *_letters_*, I will send them to bring your liberality to Jerusalem.
-* `2Co 3:1` Do we begin again to commend ourselves? Or do we need, as some others, epistles of commendation to you, or *_letters_* of commendation from you.
+* `2Co 3:1` Do we begin again to commend ourselves? Or do we need, like some others, epistles of commendation to you or *_letters_* of commendation from you.
 * `2Co 10:9` So that I may not seem as if I would terrify you by *_letters_*.
 * `2Co 10:10` "For his *_letters_*," they say, "are weighty and powerful, but his bodily presence is weak and his speech contemptible."
 * `2Co 10:11` Let such a one think this: that what we are in word by *_letters_* when we are absent, such we will also be in deed when we are present.
