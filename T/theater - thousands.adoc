@@ -1762,7 +1762,7 @@ _4 verses containing THEREBY_
 * `2Co 5:17` *_Therefore_*, if any man is in Christ, he is a new creature. Old things have passed away. Behold, all things have become new.
 * `2Co 6:17` *_Therefore_*, "Come out from among them and be separate," says the Lord. "'Do not touch the unclean thing,' and I will receive you.
 * `2Co 7:1` Having *_therefore_* these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God.
-* `2Co 7:12` *_Therefore_*, though I wrote to you, I did not do it for his cause who had done the wrong, nor for his cause who suffered wrong, but that our care for you in the sight of God might appear to you.
+* `2Co 7:12` *_Therefore_*, though I wrote to you, I did not do it for his cause who had done the wrong nor for his cause who suffered wrong, but that our care for you in the sight of God might appear to you.
 * `2Co 7:13` *_Therefore_*, we were comforted in your comfort. And exceedingly the more we rejoiced for the joy of Titus because his spirit was refreshed by you all.
 * `2Co 7:16` I rejoice *_therefore_* that I have confidence in you in all things.
 * `2Co 8:7` *_Therefore_*, as you abound in everything—in faith, utterance, knowledge, in all diligence, and in your love to us—see that you abound in this grace also.
@@ -3430,7 +3430,7 @@ _355 verses containing THING_
 * `2Co 1:17` When I therefore was thus minded, did I use levity? Or the *_things_* that I purpose, do I purpose according to the flesh so that with me there should be, "Yes, yes," and, "No, no"?
 * `2Co 2:9` For to this end also I wrote so that I might know the proof of you, whether you are obedient in all *_things_*.
 * `2Co 2:16` To one we are the savor of death to death, and to the other the savor of life to life. And who is sufficient for these *_things_*?
-* `2Co 4:2` But have renounced the hidden *_things_* of dishonesty, not walking in craftiness, nor handling the word of God deceitfully, but by manifestation of the truth, commending ourselves to every man's conscience in the sight of God.
+* `2Co 4:2` But have renounced the hidden *_things_* of dishonesty, not walking in craftiness or handling the word of God deceitfully, but by manifestation of the truth, commending ourselves to every man's conscience in the sight of God.
 * `2Co 4:15` For all *_things_* are for your sakes so that the abundant grace, through the thanksgiving of many, may abound to the glory of God.
 * `2Co 4:18` Since we do not look at the *_things_* which are seen, but at the *_things_* which are not seen. For the *_things_* which are seen are temporal, but the *_things_* which are not seen are eternal.
 * `2Co 5:10` For we must all appear before the judgment-seat of Christ so that each one may receive the *_things_* done in his body, according to what he has done, whether good or bad.
@@ -3705,7 +3705,7 @@ _1015 verses containing THINGS_
 * `1Co 12:23` And those members of the body which we *_think_* to be less honorable, upon these we bestow more abundant honor. And our unpresentable parts have more abundant modesty,
 * `2Co 3:5` Not that we are sufficient by ourselves to *_think_* anything as from ourselves, but our sufficiency is from God,
 * `2Co 10:2` But I implore you that when I am present I may not be bold with the confidence with which I intend to be bold against some, who *_think_* of us as if we walked according to the flesh.
-* `2Co 10:11` Let such a one *_think_* this: that what we are in word by letters when we are absent, such we will also be in deed when we are present.
+* `2Co 10:11` Let such a one *_think_* this: that what we are in word by letters when we are absent, such we are also in deed when we are present.
 * `2Co 11:16` I say again, let no man *_think_* me a fool. If otherwise, yet as a fool receive me so that I may boast myself a little.
 * `2Co 12:6` For though I would desire to glory, I shall not be a fool, for I will say the truth. But now I forbear, lest any man should *_think_* of me above that which he sees me to be or what he hears from me.
 * `2Co 12:19` Again, do you *_think_* that we excuse ourselves to you? We speak before God in Christ. And we do all things, dearly beloved, for your edification.
@@ -4659,11 +4659,11 @@ _16 verses containing THOROUGHLY_
 * `2Co 4:16` For which cause we do not faint, but *_though_* our outward man perishes, yet the inward man is renewed day by day.
 * `2Co 5:16` Therefore, from now on we know no man according to the flesh. Even *_though_* we have known Christ according to the flesh, yet now from now on we no longer know him this way.
 * `2Co 5:20` Now then we are ambassadors for Christ, as *_though_* God implored you by us. We pray you on behalf of Christ: be reconciled to God.
-* `2Co 7:8` For *_though_* I made you sorry with a letter, I do not repent, *_though_* I did repent. For I perceive that the same epistle has made you sorry, *_though_* it was only for a season.
-* `2Co 7:12` Therefore, *_though_* I wrote to you, I did not do it for his cause who had done the wrong, nor for his cause who suffered wrong, but that our care for you in the sight of God might appear to you.
+* `2Co 7:8` For *_though_* I made you sorry with a letter, I do not repent. *_Though_* I did repent (for I perceive that the same epistle has made you sorry, *_though_* it was only for a season),
+* `2Co 7:12` Therefore, *_though_* I wrote to you, I did not do it for his cause who had done the wrong nor for his cause who suffered wrong, but that our care for you in the sight of God might appear to you.
 * `2Co 8:9` For you know the grace of our Lord Jesus Christ, that *_though_* he was rich, yet for your sakes he became poor so that you, through his poverty, might be rich.
 * `2Co 10:3` For *_though_* we walk in the flesh, we do not war according to the flesh.
-* `2Co 10:8` For *_though_* I should boast somewhat more of our authority, which the Lord has given us for edification and not for your destruction, I should not be ashamed,
+* `2Co 10:8` For *_though_* I should boast somewhat more of our authority, which the Lord has given us for edification and not for your destruction, I will not be ashamed,
 * `2Co 10:14` For we do not stretch ourselves beyond our measure, as *_though_* we did not reach to you. For we have come as far as to you also in preaching the gospel of Christ,
 * `2Co 11:21` I speak as concerning reproach, as *_though_* we had been weak. But in whatever respect any is bold (I speak foolishly), I am bold also.
 * `2Co 12:6` For *_though_* I would desire to glory, I shall not be a fool, for I will say the truth. But now I forbear, lest any man should think of me above that which he sees me to be or what he hears from me.

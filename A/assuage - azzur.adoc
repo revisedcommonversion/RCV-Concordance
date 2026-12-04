@@ -926,7 +926,7 @@ _1 verse containing AUTHORITIES_
 * `Act 26:12` "Upon which, as I went to Damascus with *_authority_* and commission from the chief priests,
 * `1Co 11:10` For this cause, the woman ought to have [a token of] *_authority_* on her head, because of the angels.
 * `1Co 15:24` Then the end comes when he has delivered up the kingdom to God, even the Father, when he has put down all rule and all *_authority_* and power.
-* `2Co 10:8` For though I should boast somewhat more of our *_authority_*, which the Lord has given us for edification and not for your destruction, I should not be ashamed,
+* `2Co 10:8` For though I should boast somewhat more of our *_authority_*, which the Lord has given us for edification and not for your destruction, I will not be ashamed,
 * `1Th 2:6` Nor from men did we seek glory, neither from you, nor yet from others, when we might have asserted *_authority_* as the apostles of Christ.
 * `1Ti 2:2` For kings, and for all who are in *_authority_*, so that we may lead a quiet and peaceable life in all godliness and honesty.
 * `1Ti 2:12` But I do not allow a woman to teach, nor to usurp *_authority_* over the man, but to be in silence.
@@ -989,7 +989,7 @@ _10 verses containing AVEN_
 * `Luk 18:7` And will God not *_avenge_* his own elect who cry day and night to him, though he bears long with them?
 * `Luk 18:8` I tell you that he will *_avenge_* them speedily. Nevertheless, when the Son of man comes, will he find faith on the earth?"
 * `Rom 12:19` Dearly beloved, do not *_avenge_* yourselves, but rather give place to wrath, for it is written, "Vengeance is mine and I will repay," says the Lord.
-* `2Co 10:6` And we are ready to *_avenge_* all disobedience, when your obedience is fulfilled.
+* `2Co 10:6` And we are ready to *_avenge_* all disobedience when your obedience is fulfilled.
 * `Rev 6:10` And they cried with a loud voice, saying, "How long, O Lord, holy and true, do you not judge and *_avenge_* our blood on those who dwell on the earth?"
 
 _18 verses containing AVENGE_
@@ -1098,10 +1098,9 @@ _5 verses containing AVOID_
 
 == AVOIDING
 
-* `2Co 8:20` We are *_avoiding_* this: that no man should blame us in this abundance which is administered by us.
 * `1Ti 6:20` O Timothy, keep that which is committed to your trust, *_avoiding_* profane and vain babblings and oppositions of what is falsely called knowledge,
 
-_2 verses containing AVOIDING_
+_1 verse containing AVOIDING_
 
 == AVOUCHED
 

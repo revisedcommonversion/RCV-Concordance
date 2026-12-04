@@ -2483,7 +2483,6 @@ _47 verses containing JUDEA_
 * `1Co 11:13` *_Judge_* for yourselves. Is it proper that a woman should pray to God uncovered?
 * `1Co 11:31` For if we would *_judge_* ourselves, we should not be judged.
 * `1Co 14:29` Let two or three prophets speak, and let the others *_judge_*.
-* `2Co 5:14` For the love of Christ constrains us because we thus *_judge_*: that if one died for all, then all were dead,
 * `Col 2:16` Let no man therefore *_judge_* you in food, in drink, in respect of a holy-day, of the new-moon, or of the sabbaths,
 * `2Ti 4:1` I charge you therefore before God and the Lord Jesus Christ, who will *_judge_* the living and the dead at his appearing and his kingdom,
 * `2Ti 4:8` From now on, there is laid up for me a crown of righteousness, which the Lord, the righteous *_Judge_*, will give me at that day, and not to me only, but to all those also who love his appearing.
@@ -2496,7 +2495,7 @@ _47 verses containing JUDEA_
 * `1Pe 4:5` They shall give account to him who is ready to *_judge_* the living and the dead.
 * `Rev 6:10` And they cried with a loud voice, saying, "How long, O Lord, holy and true, do you not *_judge_* and avenge our blood on those who dwell on the earth?"
 
-_172 verses containing JUDGE_
+_171 verses containing JUDGE_
 
 == JUDGED
 
@@ -2554,6 +2553,7 @@ _172 verses containing JUDGE_
 * `1Co 11:31` For if we would judge ourselves, we should not be *_judged_*.
 * `1Co 11:32` But when we are *_judged_*, we are chastened by the Lord so that we should not be condemned with the world.
 * `1Co 14:24` But if all prophesy, and someone who does not believe or someone unlearned comes in, he is convinced by all and he is *_judged_* by all.
+* `2Co 5:14` For the love of Christ constrains us, having *_judged_* this: that if one died for all, then all were dead,
 * `Heb 11:11` Through faith, Sarah herself also received strength to conceive offspring, and delivered a child when she was past age, since she *_judged_* him faithful who had promised.
 * `Jms 2:12` Speak in such a manner and do in such a manner as those who are *_judged_* by the law of liberty.
 * `1Pe 4:6` For this cause the gospel was also preached to those who are dead so that they might be *_judged_* according to men in the flesh, but live according to God in the spirit.
@@ -2563,7 +2563,7 @@ _172 verses containing JUDGE_
 * `Rev 20:12` And I saw the dead, small and great, stand before God. And the books were opened. And another book was opened, which is the book of life. And the dead were *_judged_* out of the things which were written in the books, according to their works.
 * `Rev 20:13` And the sea gave up the dead which were in it, and death and hell delivered up the dead which were in them. And they were each *_judged_* according to their works.
 
-_62 verses containing JUDGED_
+_63 verses containing JUDGED_
 
 == JUDGES
 

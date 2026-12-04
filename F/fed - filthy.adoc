@@ -779,7 +779,7 @@ _1 verse containing FELLING_
 * `Jhn 11:16` Then Thomas, who is called Didymus, said to his *_fellow_*-disciples, "Let us also go so that we may die with him."
 * `Rom 16:7` Salute Andronicus and Junia my kinsmen and my *_fellow_*-prisoners, who are of note among the apostles, who were also in Christ before me.
 * `Rom 16:21` Timothy my *_fellow_* worker, and Lucius, Jason, and Sosipater my kinsmen salute you.
-* `2Co 8:23` If any ask about Titus, he is my partner and *_fellow_*-worker concerning you, or about our brothers, they are the messengers of the churches and the glory of Christ.
+* `2Co 8:23` If any ask about Titus, he is my partner and *_fellow_*-worker concerning you, or if any ask about our brothers, they are the messengers of the churches, the glory of Christ.
 * `Eph 2:19` Now therefore, you are no longer strangers and foreigners, but *_fellow_*-citizens with the saints and of the household of God,
 * `Eph 3:6` That the Gentiles should be *_fellow_*-heirs, *_fellow_*-members of the body, and *_fellow_*-partakers of his promise in Christ by the Gospel,
 * `Phl 2:25` Yet I supposed it necessary to send to you Epaphroditus, my brother, companion in labor, and *_fellow_*-soldier, but your messenger, and he who ministered to my needs.
@@ -893,7 +893,7 @@ _2 verses containing FELLOW-SOLDIER_
 
 == FELLOW-WORKER
 
-* `2Co 8:23` If any ask about Titus, he is my partner and *_fellow-worker_* concerning you, or about our brothers, they are the messengers of the churches and the glory of Christ.
+* `2Co 8:23` If any ask about Titus, he is my partner and *_fellow-worker_* concerning you, or if any ask about our brothers, they are the messengers of the churches, the glory of Christ.
 
 _1 verse containing FELLOW-WORKER_
 
@@ -2223,7 +2223,7 @@ _3 verses containing FIGHTING_
 
 == FIGHTINGS
 
-* `2Co 7:5` For, when we had come into Macedonia, our flesh had no rest, but we were troubled on every side: outside were *_fightings_*, inside were fears.
+* `2Co 7:5` For when we had come into Macedonia, our flesh had no rest, but we were troubled on every side: outside were *_fightings_*, inside were fears.
 * `Jms 4:1` Where do wars and *_fightings_* among you come from? Do they not come from here, even from your lusts that war in your members?
 
 _2 verses containing FIGHTINGS_
