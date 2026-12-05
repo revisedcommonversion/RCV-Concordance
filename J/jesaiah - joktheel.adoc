@@ -962,7 +962,7 @@ _1 verse containing JESURUN_
 * `Gal 4:14` And that which was a trial to you in my flesh you did not despise or reject, but received me as an angel of God, even as Christ *_Jesus_*.
 * `Gal 5:6` For in *_Jesus_* Christ neither circumcision avails anything, nor uncircumcision, but faith which works by love.
 * `Gal 6:14` But may it never be that I should glory, except in the cross of our Lord *_Jesus_* Christ, by whom the world is crucified to me and I to the world.
-* `Gal 6:15` For in Christ *_Jesus_*, neither circumcision avails anything, nor uncircumcision, but a new creature.
+* `Gal 6:15` For in Christ *_Jesus_*, neither circumcision nor uncircumcision avails anything, but a new creature.
 * `Gal 6:17` From now on let no man trouble me, for I bear in my body the marks of the Lord *_Jesus_*.
 * `Gal 6:18` Brothers, may the grace of our Lord *_Jesus_* Christ be with your spirit. Amen.
 * `Eph 1:1` Paul, an apostle of *_Jesus_* Christ by the will of God, to the saints who are at Ephesus and to the faithful in Christ *_Jesus_*:
@@ -1536,8 +1536,8 @@ _4 verses containing JEWISH_
 * `1Co 10:32` Give no offense, neither to the *_Jews_*, to the Gentiles, nor to the church of God,
 * `1Co 12:13` For by one Spirit we are all baptized into one body, whether *_Jews_* or Gentiles, whether bond or free, and have all been made to drink into one Spirit.
 * `2Co 11:24` Five times from the *_Jews_* I received forty stripes minus one.
-* `Gal 1:13` For you have heard of my manner of life in time past in the *_Jews_*' religion, that beyond measure I persecuted the church of God and wasted it,
-* `Gal 1:14` And profited in the *_Jews_*' religion above many of my equals in my own nation, being more exceedingly zealous of the traditions of my fathers.
+* `Gal 1:13` For you have heard of my manner of life in time past in the *_Jews_*' religion, that beyond measure I persecuted the church of God and wasted it.
+* `Gal 1:14` I profited in the *_Jews_*' religion above many of my equals in my own nation, being more exceedingly zealous of the traditions of my fathers.
 * `Gal 2:13` And the other *_Jews_* dissembled likewise with him so that Barnabas was also carried away with their dissimulation.
 * `Gal 2:14` But when I saw that they did not walk uprightly according to the truth of the gospel, I said to Peter before them all, "If you, being a Jew, live after the manner of Gentiles and not as the *_Jews_* do, why do you compel the Gentiles to live as the *_Jews_* do?
 * `Gal 2:15` "We who are *_Jews_* by nature and not sinners of the Gentiles,

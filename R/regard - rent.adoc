@@ -135,7 +135,7 @@ _18 verses containing REGION_
 * `Act 8:1` And Saul was consenting to his death. And at that time there was a great persecution against the church which was at Jerusalem, and they were all dispersed throughout the *_regions_* of Judea and Samaria, except the apostles.
 * `2Co 10:16` To preach the gospel in the *_regions_* beyond you, and not to boast in another man's line of things already prepared.
 * `2Co 11:10` As the truth of Christ is in me, no man shall stop me from this boasting in the *_regions_* of Achaia.
-* `Gal 1:21` Afterward, I came into the *_regions_* of Syria and Cilicia,
+* `Gal 1:21` Afterward, I came into the *_regions_* of Syria and Cilicia.
 
 _5 verses containing REGIONS_
 
@@ -1110,8 +1110,8 @@ _1 verse containing RELIEVES_
 == RELIGION
 
 * `Act 26:5` Who knew me from the beginning (if they would testify), that after the strictest sect of our *_religion_* I lived a Pharisee.
-* `Gal 1:13` For you have heard of my manner of life in time past in the Jews' *_religion_*, that beyond measure I persecuted the church of God and wasted it,
-* `Gal 1:14` And profited in the Jews' *_religion_* above many of my equals in my own nation, being more exceedingly zealous of the traditions of my fathers.
+* `Gal 1:13` For you have heard of my manner of life in time past in the Jews' *_religion_*, that beyond measure I persecuted the church of God and wasted it.
+* `Gal 1:14` I profited in the Jews' *_religion_* above many of my equals in my own nation, being more exceedingly zealous of the traditions of my fathers.
 * `Jms 1:26` If any man among you seems to be religious and does not bridle his tongue, but deceives his own heart, this man's *_religion_* is vain.
 * `Jms 1:27` Pure and undefiled *_religion_* before our God and Father is this: to visit the fatherless and widows in their affliction and to keep oneself unspotted from the world.
 

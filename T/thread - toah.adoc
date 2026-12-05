@@ -3193,7 +3193,7 @@ _1 verse containing TIMBREL_
 * `2Co 12:14` Behold, the third *_time_* I am ready to come to you and I will not be burdensome to you, for I do not seek what is yours, but you. For the children ought not to lay up for the parents, but the parents for the children.
 * `2Co 13:1` This is the third *_time_* I am coming to you. "By the mouth of two or three witnesses every word shall be established."
 * `2Co 13:2` I have told you before and tell you again, as when I was present the second *_time_*. So now being absent, I write to those who before have sinned and to all the rest, that, if I come again I will not spare,
-* `Gal 1:13` For you have heard of my manner of life in *_time_* past in the Jews' religion, that beyond measure I persecuted the church of God and wasted it,
+* `Gal 1:13` For you have heard of my manner of life in *_time_* past in the Jews' religion, that beyond measure I persecuted the church of God and wasted it.
 * `Gal 4:2` But is under guardians and governors until the *_time_* appointed by the father.
 * `Gal 4:4` But when the fullness of the *_time_* had come, God sent forth his Son, born of a woman, born under the law,
 * `Gal 5:21` Envyings, murders, drunkenness, revelings, and such like these, of which I tell you before, as I have also told you in *_time_* past, that those who do such things shall not inherit the kingdom of God.
@@ -3396,6 +3396,7 @@ _581 verses containing TIME_
 * `2Co 12:8` For this thing I implored the Lord three *_times_* that it might depart from me.
 * `Gal 1:23` But they had only heard: "He who persecuted us in *_times_* past now preaches the faith which he once destroyed."
 * `Gal 4:10` You observe days, months, *_times_*, and years.
+* `Gal 4:18` But it is good to be zealously affected in a good thing at all *_times_*, and not only when I am present with you.
 * `Eph 1:10` So that in the dispensation of the fullness of *_times_* he might collect in one all things in Christ, both which are in heaven and which are on earth, even in him;
 * `Eph 2:3` Among whom also we all had our manner of life in *_times_* past in the lusts of our flesh, fulfilling the desires of the flesh and of the mind and were by nature the children of wrath, even as others.
 * `1Th 5:1` But of the *_times_* and the seasons, brothers, you have no need that I write to you.
@@ -3409,7 +3410,7 @@ _581 verses containing TIME_
 * `Rev 5:11` And I beheld, and I heard the voice of many angels around the throne, the living beings, and the elders. And their number was ten thousand *_times_* ten thousand, and thousands of thousands,
 * `Rev 12:14` And two wings of a great eagle were given to the woman so that she might fly into the wilderness, into her place where she is nourished for a time, *_times_*, and half a time from the face of the serpent.
 
-_156 verses containing TIMES_
+_157 verses containing TIMES_
 
 == TIMEUS
 

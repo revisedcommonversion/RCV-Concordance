@@ -913,7 +913,7 @@ _1 verse containing NEIGHINGS_
 * `Gal 2:3` But *_neither_* Titus, who was with me, being a Greek, was compelled to be circumcised.
 * `Gal 3:28` There is *_neither_* Jew nor Greek, there is *_neither_* bond nor free, there is *_neither_* male nor female, for you are all one in Christ Jesus.
 * `Gal 5:6` For in Jesus Christ *_neither_* circumcision avails anything, nor uncircumcision, but faith which works by love.
-* `Gal 6:15` For in Christ Jesus, *_neither_* circumcision avails anything, nor uncircumcision, but a new creature.
+* `Gal 6:15` For in Christ Jesus, *_neither_* circumcision nor uncircumcision avails anything, but a new creature.
 * `Eph 4:27` *_Neither_* give place to the devil.
 * `Eph 5:4` *_Neither_* filthiness, foolish talking, nor jesting, which are not appropriate, but rather giving of thanks.
 * `Eph 6:9` And masters, do the same things to them, forbearing threatening, knowing that your Master also is in heaven, *_neither_* is there respect of persons with him.
@@ -1657,7 +1657,7 @@ _102 verses containing NEVERTHELESS_
 * `1Co 11:25` After the same manner, he also took the cup after supper, saying, "This cup is the *_new_* testament in my blood. Do this as often as you drink it in remembrance of me."
 * `2Co 3:6` Who also has made us able ministers of the *_new_* testament, not of the letter, but of the Spirit. For the letter kills, but the Spirit gives life.
 * `2Co 5:17` Therefore, if any man is in Christ, he is a *_new_* creature. Old things have passed away. Behold, all things have become *_new_*.
-* `Gal 6:15` For in Christ Jesus, neither circumcision avails anything, nor uncircumcision, but a *_new_* creature.
+* `Gal 6:15` For in Christ Jesus, neither circumcision nor uncircumcision avails anything, but a *_new_* creature.
 * `Eph 2:15` Having abolished in his flesh the enmity, even the law of commandments contained in ordinances, to make in himself one *_new_* man of the two, so making peace,
 * `Eph 4:24` And that you put on the *_new_* man, which after God is created in righteousness and true holiness.
 * `Col 2:16` Let no man therefore judge you in food, in drink, in respect of a holy-day, of the *_new_*-moon, or of the sabbaths,
