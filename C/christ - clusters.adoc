@@ -302,11 +302,11 @@
 * `Eph 1:1` Paul, an apostle of Jesus *_Christ_* by the will of God, to the saints who are at Ephesus and to the faithful in *_Christ_* Jesus:
 * `Eph 1:2` Grace be to you and peace from God our Father and from the Lord Jesus *_Christ_*.
 * `Eph 1:3` Blessed be the God and Father of our Lord Jesus *_Christ_*, who has blessed us with all spiritual blessings in heavenly places in *_Christ_*,
-* `Eph 1:5` Having predestined us to the adoption of children to himself by Jesus *_Christ_* according to the good pleasure of his will,
+* `Eph 1:5` Having predestined us to the adoption of children to himself by Jesus *_Christ_*, according to the good pleasure of his will,
 * `Eph 1:10` So that in the dispensation of the fullness of times he might collect in one all things in *_Christ_*, both which are in heaven and which are on earth, even in him;
 * `Eph 1:12` So that we should be to the praise of his glory, who first trusted in *_Christ_*;
 * `Eph 1:17` So that the God of our Lord Jesus *_Christ_*, the Father of glory, may give to you the spirit of wisdom and revelation in the knowledge of him,
-* `Eph 1:20` Which he wrought in *_Christ_* when he raised him from the dead and set him at his own right hand in the heavenly places,
+* `Eph 1:20` Which he wrought in *_Christ_* when he raised him from the dead and set him at his own right hand in the heavenly places
 * `Eph 2:5` Even when we were dead in sins, has made us alive together with *_Christ_* (by grace you are saved),
 * `Eph 2:6` And has raised us up together and made us sit together in heavenly places in *_Christ_* Jesus,
 * `Eph 2:7` So that in the ages to come he might show the exceeding riches of his grace in his kindness toward us through *_Christ_* Jesus.
@@ -317,7 +317,7 @@
 * `Eph 3:1` For this cause, I, Paul, the prisoner of Jesus *_Christ_* for you Gentiles,
 * `Eph 3:4` By which when you read, you may understand my knowledge in the mystery of *_Christ_*,
 * `Eph 3:6` That the Gentiles should be fellow-heirs, fellow-members of the body, and fellow-partakers of his promise in *_Christ_* by the Gospel,
-* `Eph 3:8` To me, who am less than the least of all saints, this grace was given so that I should preach among the Gentiles the unsearchable riches of *_Christ_*,
+* `Eph 3:8` To me, who am less than the least of all saints, this grace was given so that I should preach among the Gentiles the unsearchable riches of *_Christ_*
 * `Eph 3:9` And to make all men see what is the fellowship of the mystery, which from the beginning of the world has been hid in God, who created all things by Jesus *_Christ_*,
 * `Eph 3:11` According to the eternal purpose which he purposed in *_Christ_* Jesus our Lord.
 * `Eph 3:14` For this cause I bow my knees to the Father of our Lord Jesus *_Christ_*,
@@ -331,7 +331,7 @@
 * `Eph 4:20` But you have not learned *_Christ_* in this way,
 * `Eph 4:32` And be kind to one another, tender-hearted, forgiving one another, even as God for *_Christ_*'s sake has forgiven you.
 * `Eph 5:2` And walk in love, as *_Christ_* also has loved us and has given himself for us as an offering and a sacrifice to God for a sweet-smelling savor.
-* `Eph 5:5` For this you know, that no lewd person, unclean person, or covetous man, who is an idolater, has any inheritance in the kingdom of *_Christ_* and of God.
+* `Eph 5:5` For this you know, that no person who is lewd, unclean, or covetous (that is, an idolater) has any inheritance in the kingdom of *_Christ_* and of God.
 * `Eph 5:14` Therefore, he says, "Awake, you who sleep, and arise from the dead, and *_Christ_* will give you light."
 * `Eph 5:20` Giving thanks always for all things to God and the Father, in the name of our Lord Jesus *_Christ_*,
 * `Eph 5:23` For the husband is the head of the wife, even as *_Christ_* is the head of the church, and he is the Savior of the body.
@@ -668,8 +668,8 @@ _1 verse containing CHUN_
 * `Eph 5:23` For the husband is the head of the wife, even as Christ is the head of the *_church_*, and he is the Savior of the body.
 * `Eph 5:24` Therefore, as the *_church_* is subject to Christ, so let wives be to their own husbands in everything.
 * `Eph 5:25` Husbands, love your wives, even as Christ also loved the *_church_* and gave himself for it
-* `Eph 5:27` And that he might present it to himself a glorious *_church_*, not having spot or wrinkle, or any such thing, but that it should be holy and without blemish.
-* `Eph 5:29` For no man ever yet hated his own flesh, but nourishes and cherishes it, even as the Lord the *_church_*.
+* `Eph 5:27` And that he might present it to himself a glorious *_church_*, not having spot or wrinkle or any such thing, but that it should be holy and without blemish.
+* `Eph 5:29` For no man ever hated his own flesh, but nourishes and cherishes it, even as the Lord the *_church_*.
 * `Eph 5:32` This is a great mystery, but I speak concerning Christ and the *_church_*.
 * `Phl 3:6` Concerning zeal, persecuting the *_church_*; with respect to the righteousness which is by the law, found blameless.
 * `Phl 4:15` Now, Philippians, know also, that in the beginning of the gospel, when I departed from Macedonia, no *_church_* had fellowship with me concerning giving and receiving, but you only.
