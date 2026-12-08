@@ -7637,10 +7637,10 @@ _1 verse containing LOP_
 * `Phl 2:24` But I trust in the *_Lord_* that I also myself shall come shortly.
 * `Phl 2:29` Receive him therefore in the *_Lord_* with all gladness, and hold such in reputation,
 * `Phl 3:1` Finally, my brothers, rejoice in the *_Lord_*. To write the same things to you, to me indeed is not grievous, but for you it is safe.
-* `Phl 3:8` Indeed, I even count all things to be loss for the excellence of the knowledge of Christ Jesus my *_Lord_*. For him I have suffered the loss of all things and count them to be dung so that I may win Christ,
+* `Phl 3:8` Indeed, I even count all things to be loss for the excellence of the knowledge of Christ Jesus my *_Lord_*. For him I have suffered the loss of all things and count them to be dung so that I may win Christ
 * `Phl 3:20` For our citizenship is in heaven, from where we also look for the Savior, the *_Lord_* Jesus Christ,
 * `Phl 4:1` Therefore, my brothers dearly beloved and longed for, my joy and crown, likewise stand firm in the *_Lord_*, my dearly beloved.
-* `Phl 4:2` I exhort Euodias and exhort Syntyche that they be of the same mind in the *_Lord_*.
+* `Phl 4:2` I exhort Euodias and I exhort Syntyche that they be of the same mind in the *_Lord_*.
 * `Phl 4:4` Rejoice in the *_Lord_* always. And again I say, rejoice.
 * `Phl 4:5` Let your gentleness be known to all men. The *_Lord_* is at hand.
 * `Phl 4:10` But I rejoiced in the *_Lord_* greatly that now at last your concern for me has flourished again. You were indeed concerned for me, but you lacked opportunity.
@@ -7916,7 +7916,7 @@ _8 verses containing LOSES_
 * `1Co 3:15` If any man's work is burned, he will suffer *_loss_*, but he himself shall be saved, but in the manner as by fire.
 * `2Co 7:9` Now I rejoice, not that you were made sorry, but that you sorrowed to repentance. For you were made sorry after a godly manner so that you might suffer *_loss_* in nothing by us.
 * `Phl 3:7` But what things were gain to me, those I counted as *_loss_* for Christ.
-* `Phl 3:8` Indeed, I even count all things to be *_loss_* for the excellence of the knowledge of Christ Jesus my Lord. For him I have suffered the *_loss_* of all things and count them to be dung so that I may win Christ,
+* `Phl 3:8` Indeed, I even count all things to be *_loss_* for the excellence of the knowledge of Christ Jesus my Lord. For him I have suffered the *_loss_* of all things and count them to be dung so that I may win Christ
 
 _12 verses containing LOSS_
 
