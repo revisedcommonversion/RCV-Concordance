@@ -2227,9 +2227,9 @@
 * `Col 2:8` Beware lest any *_man_* make a prey of you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 * `Col 2:16` Let no *_man_* therefore judge you in food, in drink, in respect of a holy-day, of the new-moon, or of the sabbaths,
 * `Col 2:18` Let no *_man_* beguile you of your reward in a voluntary humility and worshiping of angels, intruding into those things which he has not seen, vainly puffed up by his fleshly mind,
-* `Col 3:9` Do not lie to one another, seeing you have put off the old *_man_* with his deeds,
+* `Col 3:9` Do not lie to one another, seeing you have put off the old *_man_* with his deeds
 * `Col 3:10` And have put on the new *_man_*, which is renewed in knowledge after the image of him who created him,
-* `Col 3:13` Forbearing one another, and forgiving one another, if any *_man_* has a quarrel against any. Just as Christ forgave you, so also should you.
+* `Col 3:13` Forbearing one another and forgiving one another if any *_man_* has a quarrel against any. Just as Christ forgave you, so also should you.
 * `Col 4:6` Let your speech always be with grace, seasoned with salt, so that you may know how you ought to answer every *_man_*.
 * `1Th 3:3` So that no *_man_* should be moved by these afflictions. For you yourselves know that we are appointed to it.
 * `1Th 4:6` And that no *_man_* go beyond and defraud his brother in any matter, because the Lord is the avenger of all such, as we also have forewarned you and testified.
@@ -3491,7 +3491,7 @@ _1 verse containing MANTLES_
 * `Phl 1:14` And that *_many_* of the brothers in the Lord, becoming confident by my bonds, are much more bold to speak the word without fear.
 * `Phl 3:15` Let us therefore, as *_many_* as are perfect, be thus minded. And if in anything you are otherwise minded, God will reveal even this to you.
 * `Phl 3:18` (For *_many_* walk, of whom I have told you often and now tell you even weeping, that they are the enemies of the cross of Christ,
-* `Col 2:1` For I wish that you knew what great conflict I have for you and for those at Laodicea, and for as *_many_* as have not seen my face in the flesh,
+* `Col 2:1` For I wish that you knew what great conflict I have for you and for those at Laodicea and for as *_many_* as have not seen my face in the flesh,
 * `1Ti 6:1` Let as *_many_* servants as are under the yoke count their own masters worthy of all honor so that the name of God and his doctrine may not be blasphemed.
 * `1Ti 6:9` But those who wish to be rich fall into temptation, a snare, and into *_many_* foolish and hurtful lusts which drown men in destruction and perdition.
 * `1Ti 6:10` For the love of money is the root of all evil, which, while some have coveted, they have erred from the faith and pierced themselves through with *_many_* sorrows.
@@ -5818,6 +5818,7 @@ _1 verse containing MAUL_
 * `Col 4:6` Let your speech always be with grace, seasoned with salt, so that you *_may_* know how you ought to answer every man.
 * `Col 4:8` Whom I have sent to you for the same purpose so that you *_may_* know our state and that he *_may_* comfort your hearts,
 * `Col 4:12` Epaphras, who is one of you, a servant of Christ, salutes you, always laboring fervently for you in prayers, that you *_may_* stand perfect and complete in all the will of God.
+* `Col 4:17` And say to Archippus, "Take heed to the ministry which you have received in the Lord, so that you *_may_* fulfill it."
 * `Col 4:18` The salutation by the hand of me, Paul. Remember my bonds. *_May_* grace be with you. Amen.
 * `1Th 2:16` Forbidding us to speak to the Gentiles so that they *_may_* be saved—so as to always fill up the measure of their sins. But the wrath has come upon them to the uttermost.
 * `1Th 3:5` For this cause, when I could no longer forbear, I sent to know your faith, lest by some means the tempter *_may_* have tempted you and our labor be in vain.
@@ -5921,7 +5922,7 @@ _1 verse containing MAUL_
 * `Rev 22:14` "Blessed are those who do his commandments so that they *_may_* have right to the tree of life and *_may_* enter in through the gates into the city.
 * `Rev 22:21` *_May_* the grace of our Lord Jesus Christ be with you all. Amen.
 
-_1302 verses containing MAY_
+_1303 verses containing MAY_
 
 == MAZZAROTH
 

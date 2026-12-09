@@ -4582,7 +4582,7 @@ _3 verses containing SAINT_
 * `Phl 1:1` Paul and Timothy, the servants of Jesus Christ, to all the *_saints_* in Christ Jesus who are at Philippi, with the overseers and deacons:
 * `Phl 4:22` All the *_saints_* salute you, chiefly those who are of Caesar's household.
 * `Col 1:2` To the *_saints_* and faithful brothers in Christ who are at Colossae: Grace to you and peace from God our Father and the Lord Jesus Christ.
-* `Col 1:4` Since we heard of your faith in Christ Jesus and of the love which you have to all the *_saints_*,
+* `Col 1:4` Having heard of your faith in Christ Jesus and of the love which you have to all the *_saints_*,
 * `Col 1:12` Giving thanks to the Father, who has made us fit to be partakers of the inheritance of the *_saints_* in light.
 * `Col 1:26` Even the mystery which has been hid from ages and from generations, but now is made manifest to his *_saints_*,
 * `1Th 3:13` To the end he may establish your hearts blameless in holiness before God, even our Father, at the coming of our Lord Jesus Christ with all his *_saints_*.
@@ -5002,7 +5002,7 @@ _1 verse containing SALUTATIONS_
 * `2Co 13:13` All the saints *_salute_* you.
 * `Phl 4:21` *_Salute_* every saint in Christ Jesus. The brothers who are with me greet you.
 * `Phl 4:22` All the saints *_salute_* you, chiefly those who are of Caesar's household.
-* `Col 4:15` *_Salute_* the brothers who are in Laodicea and also Nymphas and the church that is in his house.
+* `Col 4:15` *_Salute_* the brothers who are in Laodicea, and also Nymphas and the church that is in his house.
 * `2Ti 4:19` *_Salute_* Prisca and Aquila, and the household of Onesiphorus.
 * `Tit 3:15` All who are with me *_salute_* you. Greet those who love us in the faith. Grace be with you all. Amen.
 * `Heb 13:24` *_Salute_* all of your leaders and all the saints. Those of Italy *_salute_* you.
@@ -5648,7 +5648,7 @@ _7 verses containing SAMARITANS_
 * `Phl 3:16` Nevertheless, to what we have already attained, let us walk by the *_same_* rule, let us mind the *_same_* thing.
 * `Phl 4:2` I exhort Euodias and I exhort Syntyche that they be of the *_same_* mind in the Lord.
 * `Col 4:2` Continue in prayer and watch in the *_same_* with thanksgiving,
-* `Col 4:3` At the *_same_* time also praying for us, that God would open to us a door of utterance to speak the mystery of Christ, for which I am also in bonds,
+* `Col 4:3` At the *_same_* time also praying for us that God would open to us a door of utterance to speak the mystery of Christ, for which I am also in bonds,
 * `Col 4:8` Whom I have sent to you for the *_same_* purpose so that you may know our state and that he may comfort your hearts,
 * `1Ti 5:13` And at the *_same_* time, they learn to be idle, wandering around from house to house, and not only idle, but tattlers also, and busy-bodies, speaking things which they ought not.
 * `2Ti 2:2` And the things that you have heard from me among many witnesses, commit the *_same_* to faithful men who will be able to teach others also.

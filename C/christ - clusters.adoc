@@ -381,7 +381,7 @@
 * `Col 1:1` Paul, an apostle of Jesus *_Christ_* by the will of God, and Timothy our brother,
 * `Col 1:2` To the saints and faithful brothers in *_Christ_* who are at Colossae: Grace to you and peace from God our Father and the Lord Jesus *_Christ_*.
 * `Col 1:3` We give thanks to God, the Father of our Lord Jesus *_Christ_*, praying always for you,
-* `Col 1:4` Since we heard of your faith in *_Christ_* Jesus and of the love which you have to all the saints,
+* `Col 1:4` Having heard of your faith in *_Christ_* Jesus and of the love which you have to all the saints,
 * `Col 1:7` As you also learned from Epaphras our dear fellow-servant, who is for you a faithful minister of *_Christ_*,
 * `Col 1:24` I now rejoice in my sufferings for you and fill up that which is lacking of the afflictions of *_Christ_* in my flesh for his body's sake, which is the church,
 * `Col 1:27` To whom God chose to make known what is the riches of the glory of this mystery among the Gentiles, which is *_Christ_* in you, the hope of glory.
@@ -397,10 +397,10 @@
 * `Col 3:3` For you are dead and your life is hid with *_Christ_* in God.
 * `Col 3:4` When *_Christ_*, who is our life, appears, you will also appear with him in glory.
 * `Col 3:11` Where there is neither Greek nor Jew, circumcision nor uncircumcision, Barbarian, Scythian, bond nor free. But *_Christ_* is all and in all.
-* `Col 3:13` Forbearing one another, and forgiving one another, if any man has a quarrel against any. Just as *_Christ_* forgave you, so also should you.
+* `Col 3:13` Forbearing one another and forgiving one another if any man has a quarrel against any. Just as *_Christ_* forgave you, so also should you.
 * `Col 3:16` Let the word of *_Christ_* dwell in you richly in all wisdom, teaching and admonishing one another in psalms, hymns, and spiritual songs, singing with grace in your hearts to the Lord.
 * `Col 3:24` Knowing that from the Lord you will receive the reward of the inheritance, for you serve the Lord *_Christ_*.
-* `Col 4:3` At the same time also praying for us, that God would open to us a door of utterance to speak the mystery of *_Christ_*, for which I am also in bonds,
+* `Col 4:3` At the same time also praying for us that God would open to us a door of utterance to speak the mystery of *_Christ_*, for which I am also in bonds,
 * `Col 4:12` Epaphras, who is one of you, a servant of *_Christ_*, salutes you, always laboring fervently for you in prayers, that you may stand perfect and complete in all the will of God.
 * `1Th 1:1` Paul, Silvanus, and Timothy, to the church of the Thessalonians which is in God the Father and in the Lord Jesus *_Christ_*: Grace to you and peace from God our Father and the Lord Jesus *_Christ_*.
 * `1Th 1:3` Remembering without ceasing your work of faith, labor of love, and patience of hope in our Lord Jesus *_Christ_* in the sight of God and our Father,
@@ -675,8 +675,8 @@ _1 verse containing CHUN_
 * `Phl 4:15` Now, Philippians, know also, that in the beginning of the gospel, when I departed from Macedonia, no *_church_* had fellowship with me concerning giving and receiving, but you only.
 * `Col 1:18` And he is the head of the body, the *_church_*, who is the beginning, the first-born from the dead, so that in all things he may have the pre-eminence.
 * `Col 1:24` I now rejoice in my sufferings for you and fill up that which is lacking of the afflictions of Christ in my flesh for his body's sake, which is the *_church_*,
-* `Col 4:15` Salute the brothers who are in Laodicea and also Nymphas and the *_church_* that is in his house.
-* `Col 4:16` And when this epistle is read among you, see to it that it also be read in the *_church_* of the Laodiceans and that you likewise read the epistle from Laodicea.
+* `Col 4:15` Salute the brothers who are in Laodicea, and also Nymphas and the *_church_* that is in his house.
+* `Col 4:16` And when this epistle is read among you, see to it that it is also read in the *_church_* of the Laodiceans and that you likewise read the epistle from Laodicea.
 * `1Th 1:1` Paul, Silvanus, and Timothy, to the *_church_* of the Thessalonians which is in God the Father and in the Lord Jesus Christ: Grace to you and peace from God our Father and the Lord Jesus Christ.
 * `2Th 1:1` Paul, Silvanus, and Timothy, to the *_church_* of the Thessalonians in God our Father and the Lord Jesus Christ:
 * `1Ti 3:5` (For if a man does not know how to rule his own house, how shall he take care of the *_church_* of God?),
@@ -921,7 +921,7 @@ _2 verses containing CIRCUMCISING_
 * `Phl 3:3` For we are the *_circumcision_*, who worship God in the Spirit, rejoice in Christ Jesus, and have no confidence in the flesh,
 * `Col 2:11` In him you are also circumcised with the *_circumcision_* made without hands, in putting off the body of the sins of the flesh by the *_circumcision_* of Christ,
 * `Col 3:11` Where there is neither Greek nor Jew, *_circumcision_* nor uncircumcision, Barbarian, Scythian, bond nor free. But Christ is all and in all.
-* `Col 4:11` And Jesus, who is called Justus, who are of the *_circumcision_*. These are my only fellow-workers to the kingdom of God, who have been a comfort to me.
+* `Col 4:11` And Jesus, who is called Justus, who are of the *_circumcision_*. These are my only fellow-workers for the kingdom of God, who have been a comfort to me.
 * `Tit 1:10` For there are many disorderly and vain talkers and deceivers, especially those of the *_circumcision_*.
 
 _32 verses containing CIRCUMCISION_
