@@ -1743,7 +1743,7 @@ _1 verse containing PAU_
 * `1Th 1:1` *_Paul_*, Silvanus, and Timothy, to the church of the Thessalonians which is in God the Father and in the Lord Jesus Christ: Grace to you and peace from God our Father and the Lord Jesus Christ.
 * `1Th 2:18` Therefore, we would have come to you, even I, *_Paul_*, once and again, but Satan hindered us.
 * `2Th 1:1` *_Paul_*, Silvanus, and Timothy, to the church of the Thessalonians in God our Father and the Lord Jesus Christ:
-* `2Th 3:17` The salutation of *_Paul_* with my own hand, which is the token in every epistle. Thus I write.
+* `2Th 3:17` The salutation of *_Paul_* with my own hand, which is a sign in every epistle. Thus I write.
 * `1Ti 1:1` *_Paul_*, an apostle of Jesus Christ by the commandment of God our Savior and Lord Jesus Christ, who is our hope,
 * `2Ti 1:1` *_Paul_*, an apostle of Jesus Christ by the will of God, according to the promise of life which is in Christ Jesus,
 * `Tit 1:1` *_Paul_*, a servant of God and an apostle of Jesus Christ, according to the faith of God's elect and the acknowledging of the truth which is according to godliness,
