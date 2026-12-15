@@ -559,10 +559,9 @@ _1 verse containing CONCERNED_
 * `1Th 4:13` But I do not wish to have you to be ignorant, brothers, *_concerning_* those who are asleep, so that you do not sorrow, even as others who have no hope.
 * `1Th 5:18` In everything give thanks, for this is the will of God in Christ Jesus *_concerning_* you.
 * `2Th 3:4` And we have confidence in the Lord *_concerning_* you, that you both do and will do the things which we command you.
-* `1Ti 1:7` Desiring to be teachers of the law, understanding neither what they say, nor *_concerning_* what they affirm.
 * `1Ti 1:19` Holding faith and a good conscience, which some having thrust away, have made shipwreck *_concerning_* faith,
 * `1Ti 6:21` Which some, professing, have erred *_concerning_* the faith. Grace be with you. Amen.
-* `2Ti 2:18` Who have erred *_concerning_* the truth, saying that the resurrection is past already, and they overthrow the faith of some.
+* `2Ti 2:18` Who have erred *_concerning_* the truth, saying that the resurrection has already taken place, and they overthrow the faith of some.
 * `2Ti 3:8` Now as Jannes and Jambres withstood Moses, so do these also resist the truth—men corrupted in mind, reprobate *_concerning_* the faith.
 * `Tit 2:8` Sound speech that cannot be condemned, so that he who is of the contrary part may be ashamed, having no evil thing to say *_concerning_* you.
 * `Heb 2:5` For to the angels he has not put in subjection the world to come, *_concerning_* which we speak.
@@ -579,7 +578,7 @@ _1 verse containing CONCERNED_
 * `1Jn 2:27` But the anointing which you have received from him abides in you, and you do not need that any man should teach you. But as the same anointing teaches you *_concerning_* all things, and is truth and no lie—even as it has taught you, you shall abide in him.
 * `Jde 1:3` Beloved, when I gave all diligence to write to you *_concerning_* the common salvation, it was needful for me to write to you and exhort you that you should earnestly contend for the faith, which was once delivered to the saints.
 
-_308 verses containing CONCERNING_
+_307 verses containing CONCERNING_
 
 == CONCERNS
 
@@ -1039,9 +1038,10 @@ _8 verses containing CONFIDENT_
 
 * `Luk 22:59` And about an hour later, another *_confidently_* affirmed, saying, "In truth this man was also with him, for he is a Galilean."
 * `Act 12:15` And they said to her, "You are insane." But she *_confidently_* affirmed that it was even so. Then they said, "It is his angel."
+* `1Ti 1:7` Desiring to be teachers of the law, understanding neither what they say nor that which they *_confidently_* affirm.
 * `Tit 3:8` This is a faithful saying, and these things I wish that you affirm *_confidently_* so that those who have believed in God may be careful to maintain good works. These things are good and profitable to men.
 
-_3 verses containing CONFIDENTLY_
+_4 verses containing CONFIDENTLY_
 
 == CONFINED
 
