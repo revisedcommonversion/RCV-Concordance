@@ -566,7 +566,7 @@ _7 verses containing HAVILAH_
 * `Rev 9:17` And thus I saw the horses in the vision and those who sat on them, *_having_* breast-plates of fire, of jacinth, and brimstone. And the heads of the horses were like the heads of lions, and out of their mouths issued fire, smoke, and brimstone.
 * `Rev 12:3` And there appeared another wonder in heaven, and behold, a great red dragon *_having_* seven heads and ten horns and seven crowns upon his heads.
 * `Rev 12:12` Therefore, rejoice, you heavens and you who dwell in them. Woe to the earth and to the sea! For the devil has come down to you *_having_* great wrath because he knows that he has only a short time."
-* `Rev 13:1` And I stood upon the sand of the sea and saw a beast rise up out of the sea *_having_* seven heads and ten horns, and upon his horns ten crowns and upon his heads the name of blasphemy.
+* `Rev 13:1` And I stood upon the sand of the sea and saw a beast rise up out of the sea *_having_* seven heads and ten horns. And upon his horns were ten crowns, and upon his heads the name of blasphemy.
 * `Rev 14:1` And I looked, and behold, a Lamb stood on mount Zion, and with him one hundred and forty-four thousand, *_having_* his Father's name written on their foreheads.
 * `Rev 14:6` And I saw another angel fly in the midst of heaven, *_having_* the everlasting gospel to preach to those who dwell on the earth and to every nation, kindred, language, and people,
 * `Rev 14:14` And I looked, and behold, a white cloud, and someone like the Son of man sat upon the cloud *_having_* a golden crown on his head and a sharp sickle in his hand.
@@ -1281,7 +1281,7 @@ _4 verses containing HEADLONG_
 * `Rev 9:17` And thus I saw the horses in the vision and those who sat on them, having breast-plates of fire, of jacinth, and brimstone. And the *_heads_* of the horses were like the *_heads_* of lions, and out of their mouths issued fire, smoke, and brimstone.
 * `Rev 9:19` For their power is in their mouth and in their tails. For their tails are like serpents and have *_heads_*, and with them they do harm.
 * `Rev 12:3` And there appeared another wonder in heaven, and behold, a great red dragon having seven *_heads_* and ten horns and seven crowns upon his *_heads_*.
-* `Rev 13:1` And I stood upon the sand of the sea and saw a beast rise up out of the sea having seven *_heads_* and ten horns, and upon his horns ten crowns and upon his *_heads_* the name of blasphemy.
+* `Rev 13:1` And I stood upon the sand of the sea and saw a beast rise up out of the sea having seven *_heads_* and ten horns. And upon his horns were ten crowns, and upon his *_heads_* the name of blasphemy.
 * `Rev 13:3` And I saw one of his *_heads_* as if it were wounded to death, and his deadly wound was healed. And all the world wondered after the beast.
 * `Rev 17:3` So he carried me away in the Spirit into the wilderness. And I saw a woman sit upon a scarlet-colored beast that was full of names of blasphemy and had seven *_heads_* and ten horns.
 * `Rev 17:7` And the angel said to me, "Why did you wonder? I will tell you the mystery of the woman and of the beast that carries her which has the seven *_heads_* and ten horns.
@@ -2716,7 +2716,7 @@ _523 verses containing HEAR_
 * `Rev 9:13` And the sixth angel sounded, and I *_heard_* a voice from the four horns of the golden altar which is before God,
 * `Rev 9:16` And the number of the army of the horsemen was two hundred million. And I *_heard_* their number.
 * `Rev 10:4` And when the seven thunders had uttered their voices, I was about to write, but I *_heard_* a voice from heaven saying to me, "Seal up those things which the seven thunders uttered and do not write them."
-* `Rev 10:8` And the voice which I *_heard_* from heaven spoke to me again, and said, "Go, and take the little book which is open in the hand of the angel which stands upon the sea and upon the earth."
+* `Rev 10:8` And the voice which I *_heard_* from heaven spoke to me again and said, "Go, take the little book which is open in the hand of the angel which stands upon the sea and upon the earth."
 * `Rev 11:12` And they *_heard_* a great voice from heaven saying to them, "Come up here." And they ascended to heaven in a cloud, and their enemies beheld them.
 * `Rev 12:10` And I *_heard_* a loud voice saying in heaven, "Now salvation, strength, the kingdom of our God, and the power of his Christ have come. For the accuser of our brothers is cast down, who accused them before our God day and night.
 * `Rev 14:2` And I *_heard_* a voice from heaven, like the voice of many waters and like the voice of a great thunder. And I *_heard_* the voice of harpers harping with their harps.
@@ -4558,7 +4558,7 @@ _1 verse containing HEAVED_
 * `Rev 10:4` And when the seven thunders had uttered their voices, I was about to write, but I heard a voice from *_heaven_* saying to me, "Seal up those things which the seven thunders uttered and do not write them."
 * `Rev 10:5` And the angel which I saw stand upon the sea and upon the earth lifted up his hand to *_heaven_*
 * `Rev 10:6` And swore by him who lives forever and ever, who "created *_heaven_* and the things that are in it, the earth and the things that are in it, and the sea and the things which are in it," that there should be time no longer.
-* `Rev 10:8` And the voice which I heard from *_heaven_* spoke to me again, and said, "Go, and take the little book which is open in the hand of the angel which stands upon the sea and upon the earth."
+* `Rev 10:8` And the voice which I heard from *_heaven_* spoke to me again and said, "Go, take the little book which is open in the hand of the angel which stands upon the sea and upon the earth."
 * `Rev 11:6` These have power to shut *_heaven_* so that it may not rain in the days of their prophecy, and they have power over waters to turn them to blood and to smite the earth with all plagues, as often as they desire.
 * `Rev 11:12` And they heard a great voice from *_heaven_* saying to them, "Come up here." And they ascended to *_heaven_* in a cloud, and their enemies beheld them.
 * `Rev 11:13` And the same hour there was a great earthquake, and the tenth part of the city fell. And seven thousand men were killed in the earthquake. And the remnant were terrified and gave glory to the God of *_heaven_*.

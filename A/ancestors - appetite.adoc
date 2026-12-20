@@ -285,15 +285,15 @@ _1 verse containing ANETOTHITE_
 * `Rev 10:1` And I saw another mighty *_angel_* come down from heaven clothed with a cloud and a rainbow upon his head. His face was like the sun and his feet like pillars of fire.
 * `Rev 10:5` And the *_angel_* which I saw stand upon the sea and upon the earth lifted up his hand to heaven
 * `Rev 10:7` But in the days of the voice of the seventh *_angel_*, when he is about to sound, then the mystery of God is finished, as he has declared to his servants the prophets.
-* `Rev 10:8` And the voice which I heard from heaven spoke to me again, and said, "Go, and take the little book which is open in the hand of the *_angel_* which stands upon the sea and upon the earth."
-* `Rev 10:9` And I went to the *_angel_* and said to him, "Give me the little book." And he said to me, "Take it and eat it. It shall make your belly bitter, but it shall be in your mouth sweet as honey."
-* `Rev 10:10` And I took the little book out of the *_angel_*'s hand and ate it. And it was in my mouth sweet as honey, but as soon as I had eaten it, my belly was bitter.
-* `Rev 11:1` And there was given to me a reed like a rod. And the *_angel_* stood, saying, "Rise, and measure the temple of God, the altar, and those who worship in it.
+* `Rev 10:8` And the voice which I heard from heaven spoke to me again and said, "Go, take the little book which is open in the hand of the *_angel_* which stands upon the sea and upon the earth."
+* `Rev 10:9` And I went to the *_angel_* and said to him, "Give me the little book." And he said to me, "Take it and eat it. It shall make your belly bitter, but it shall be in your mouth as sweet as honey."
+* `Rev 10:10` And I took the little book out of the *_angel_*'s hand and ate it. And it was in my mouth as sweet as honey, but as soon as I had eaten it, my belly was bitter.
+* `Rev 11:1` And there was given to me a reed like a rod. And the *_angel_* stood, saying, "Rise and measure the temple of God, the altar, and those who worship in it.
 * `Rev 11:15` And the seventh *_angel_* sounded, and there were great voices in heaven, saying, "The kingdoms of this world have become the kingdoms of our Lord and of his Christ, and he will reign forever and ever."
 * `Rev 14:6` And I saw another *_angel_* fly in the midst of heaven, having the everlasting gospel to preach to those who dwell on the earth and to every nation, kindred, language, and people,
 * `Rev 14:8` And there followed another *_angel_*, saying, "Fallen, fallen is Babylon that great city, who made all nations drink of the wine of the wrath of her lewdness."
 * `Rev 14:9` And the third *_angel_* followed them, saying with a loud voice, "If any man worships the beast and his image and receives his mark on his forehead or on his hand,
-* `Rev 14:15` And another *_angel_* came out of the temple, crying with a loud voice to him who sat on the cloud, "Thrust in your sickle and reap, for the time has come for you to reap, because the harvest of the earth is ripe."
+* `Rev 14:15` And another *_angel_* came out of the temple, crying with a loud voice to him who sat on the cloud, "Thrust in your sickle and reap, for the time has come for you to reap, for the harvest of the earth is ripe."
 * `Rev 14:17` And another *_angel_* came out of the temple which is in heaven, he also having a sharp sickle.
 * `Rev 14:18` And another *_angel_* came out from the altar, who had power over fire, and cried with a loud cry to him who had the sharp sickle, saying, "Thrust in your sharp sickle and gather the clusters of the vine of the earth, for her grapes are fully ripe."
 * `Rev 14:19` And the *_angel_* thrust in his sickle into the earth, gathered the vine of the earth, and cast it into the great wine-press of the wrath of God.
@@ -400,7 +400,7 @@ _194 verses containing ANGEL_
 * `Rev 9:14` Saying to the sixth angel who had the trumpet, "Release the four *_angels_* who are bound in the great Euphrates River."
 * `Rev 9:15` And the four *_angels_* were released who were prepared for that hour, day, month, and year to slay the third part of men.
 * `Rev 12:7` And there was war in heaven. Michael and his *_angels_* fought against the dragon. And the dragon and his *_angels_* fought
-* `Rev 12:9` And the great dragon was cast out, that old serpent called the Devil and Satan, which deceives the whole world. He was cast out upon the earth and his *_angels_* were cast out with him.
+* `Rev 12:9` And the great dragon was cast out, that old serpent called the Devil and Satan, which deceives the whole world. He was cast out upon the earth, and his *_angels_* were cast out with him.
 * `Rev 14:10` The same shall drink of the wine of the wrath of God which is poured out without mixture into the cup of his indignation, and he shall be tormented with fire and brimstone in the presence of the holy *_angels_* and in the presence of the Lamb.
 * `Rev 15:1` And I saw another great and marvelous sign in heaven: seven *_angels_* having the seven last plagues, for the wrath of God is filled up in them.
 * `Rev 15:6` And the seven *_angels_* came out of the temple, having the seven plagues, clothed in pure and white linen, and having their chests girded with golden girdles.
@@ -1478,10 +1478,10 @@ _1 verse containing ANOINTS_
 * `Rev 10:1` And I saw *_another_* mighty angel come down from heaven clothed with a cloud and a rainbow upon his head. His face was like the sun and his feet like pillars of fire.
 * `Rev 11:10` And those who dwell upon the earth shall rejoice over them and make merry and shall send gifts to one *_another_* because these two prophets tormented those who dwelt on the earth.
 * `Rev 12:3` And there appeared *_another_* wonder in heaven, and behold, a great red dragon having seven heads and ten horns and seven crowns upon his heads.
-* `Rev 13:11` And I beheld *_another_* beast coming up out of the earth, and he had two horns like a lamb and he spoke like a dragon.
+* `Rev 13:11` And I beheld *_another_* beast coming up out of the earth. And he had two horns like a lamb, and he spoke like a dragon.
 * `Rev 14:6` And I saw *_another_* angel fly in the midst of heaven, having the everlasting gospel to preach to those who dwell on the earth and to every nation, kindred, language, and people,
 * `Rev 14:8` And there followed *_another_* angel, saying, "Fallen, fallen is Babylon that great city, who made all nations drink of the wine of the wrath of her lewdness."
-* `Rev 14:15` And *_another_* angel came out of the temple, crying with a loud voice to him who sat on the cloud, "Thrust in your sickle and reap, for the time has come for you to reap, because the harvest of the earth is ripe."
+* `Rev 14:15` And *_another_* angel came out of the temple, crying with a loud voice to him who sat on the cloud, "Thrust in your sickle and reap, for the time has come for you to reap, for the harvest of the earth is ripe."
 * `Rev 14:17` And *_another_* angel came out of the temple which is in heaven, he also having a sharp sickle.
 * `Rev 14:18` And *_another_* angel came out from the altar, who had power over fire, and cried with a loud cry to him who had the sharp sickle, saying, "Thrust in your sharp sickle and gather the clusters of the vine of the earth, for her grapes are fully ripe."
 * `Rev 15:1` And I saw *_another_* great and marvelous sign in heaven: seven angels having the seven last plagues, for the wrath of God is filled up in them.
